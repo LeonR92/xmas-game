@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from app.game import rules, service_layer
+from app.game import rules, service_layer, views
 from tests.support import Table, assert_no_song_data
 
 CARDS = {"sleigh_boost", "double_dip", "encore"}
@@ -75,7 +75,9 @@ def patched_board(monkeypatch: pytest.MonkeyPatch, *gift_squares: int) -> None:
     board = list(rules.build_board())
     for square in gift_squares:
         board[square] = "gift_box"
+    # The engine and the state views must see the same board.
     monkeypatch.setattr(service_layer, "BOARD", tuple(board))
+    monkeypatch.setattr(views, "BOARD", tuple(board))
 
 
 def test_a_card_move_that_ends_on_a_gift_box_opens_no_second_card(
@@ -91,6 +93,7 @@ def test_a_card_move_that_ends_on_a_gift_box_opens_no_second_card(
     assert reply["phase"] == "gift"
     assert reply["gift_card"] == "sleigh_boost"
     assert table.position(guesser) == 6  # on a Gift box square after the card move
+    assert reply["players"][guesser]["square_category"] == "gift_box"
     assert len(table.game.deck) == 2  # exactly one card was drawn
     assert reply["song"] is None
     reply = table.finish_turn()

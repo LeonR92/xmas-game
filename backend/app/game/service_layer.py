@@ -92,7 +92,7 @@ class GameService:
         game = GameState(
             players=[Player(), Player()],
             deck=self.fresh_deck(),
-            turn=Turn(number=1, guesser=guesser),
+            turn=Turn(number=1, guesser=guesser, square_category=BOARD[rules.START_SQUARE]),
             used_song_ids=used_song_ids,
         )
         await self.begin_turn(game, 1, guesser)
@@ -154,7 +154,6 @@ class GameService:
         if message.result not in rules.JUDGE_OPTIONS:
             raise InvalidResult
         turn = game.turn
-        assert turn.square_category is not None
         player = game.players[turn.guesser]
         outcome = rules.compute_move(
             turn.square_category, message.result, double_dip=player.double_dip
@@ -220,13 +219,14 @@ class GameService:
         """Start a turn on the guesser's square: draw the song and go straight to the clip."""
         square = BOARD[game.players[guesser].position]
         turn = Turn(number=number, guesser=guesser, square_category=square)
-        game.turn = turn
         song = await self.draw_song(game, christmas=square == Category.CHRISTMAS_BONUS)
         if song is None:
             turn.phase = Phase.REVEAL
             turn.notice = NO_SONGS_NOTICE
-            return
         turn.song = song
+        # Publish the turn only when it is complete. A connect can broadcast during the draw
+        # without the room lock, and must not show a clip turn without a song.
+        game.turn = turn
 
     async def draw_song(self, game: GameState, *, christmas: bool) -> SongInfo | None:
         """Pick an unused eligible song. Reset the used list once when none is left (G18)."""

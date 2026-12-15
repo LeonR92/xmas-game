@@ -98,21 +98,30 @@ describe('the dialog explains the game in the right order (T93)', () => {
 
 describe('the numbers come from one constant (T94, A4)', () => {
   it('shows changed numbers', async () => {
-    RULES.scoring.both = 7
-    RULES.scoring.one = 5
-    RULES.scoring.none = 4
-    RULES.christmasExtra = 9
-    RULES.sleighBoost = 6
+    // Distinct two-digit values, so a hardcoded "3", "2" or "1" cannot pass by chance.
+    RULES.scoring.both = 17
+    RULES.scoring.one = 13
+    RULES.scoring.none = 11
+    RULES.christmasExtra = 19
+    RULES.sleighBoost = 23
     RULES.treeSquare = 44
     const wrapper = await mountApp('/')
     await openRules(wrapper)
-    const items = Array.from(dialog()!.querySelectorAll('[data-testid="rules-scoring"] li')).map((li) => li.textContent ?? '')
-    expect(items[0]).toContain('7')
-    expect(items[1]).toContain('5')
-    expect(items[2]).toContain('4')
-    expect(items[3]).toContain('9')
-    expect(dialog()!.querySelector('[data-testid="rules-goal"]')!.textContent).toContain('44')
-    expect(dialog()!.querySelector('[data-testid="rules-gift"]')!.textContent).toContain('6')
+    const plural = (message: string, value: number) => message.split(' | ')[1]!.replace('{steps}', String(value))
+    const scoring = LOCALES.en.rules.scoring
+    const items = Array.from(dialog()!.querySelectorAll('[data-testid="rules-scoring"] li')).map((li) => li.textContent?.trim())
+    expect(items).toEqual([
+      plural(scoring.both, 17),
+      plural(scoring.one, 13),
+      plural(scoring.none, 11),
+      plural(scoring.christmas, 19),
+    ])
+    expect(dialog()!.querySelector('[data-testid="rules-goal"] p')!.textContent?.trim()).toBe(
+      LOCALES.en.rules.goal.text.replace('{tree}', '44'),
+    )
+    expect(dialog()!.querySelector('[data-testid="rules-gift"]')!.textContent).toContain(
+      LOCALES.en.gift.cards.sleigh_boost.description.replace('{steps}', '23'),
+    )
   })
 
   it.each(['de', 'en', 'hu'] as const)('has no digit in the %s rules, card and help texts', (code) => {
@@ -144,6 +153,14 @@ describe('closing the dialog (T96, T99)', () => {
     dialog()!.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
     await settle()
     expect(dialog()).toBeNull()
+  })
+
+  it('names the dialog only once: no inner element repeats the title as a label', async () => {
+    const wrapper = await mountApp('/')
+    const modal = await openRules(wrapper)
+    const labels = Array.from(modal!.querySelectorAll('[aria-label]')).map((node) => node.getAttribute('aria-label'))
+    expect(labels).not.toContain(LOCALES.en.rules.title)
+    expect(modal!.querySelector('[data-testid="rules-scroll"]')!.getAttribute('tabindex')).toBe('0')
   })
 
   it('has a title and a description for screen readers', async () => {

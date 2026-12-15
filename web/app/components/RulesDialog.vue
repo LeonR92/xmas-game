@@ -39,8 +39,16 @@ function scoring() {
     </UButton>
 
     <template #body>
-      <!-- The text scrolls inside the dialog. The region takes the focus, so the keyboard can scroll it. -->
-      <div tabindex="0" role="region" :aria-label="$t('rules.title')" class="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto p-2">
+      <!--
+        The text scrolls inside the dialog. The box takes the focus, so the keyboard can scroll it.
+        It has no own label: the dialog title already names it, and a second label repeats the title.
+        The scrollbar uses the theme tokens, so it is not a light bar on a dark theme.
+      -->
+      <div
+        tabindex="0"
+        data-testid="rules-scroll"
+        class="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto p-2 [scrollbar-color:var(--ui-border-accented)_transparent]"
+      >
         <section data-testid="rules-goal" class="flex flex-col gap-1">
           <h3 class="text-xl text-secondary">{{ $t('rules.goal.title') }}</h3>
           <p>{{ $t('rules.goal.text', { tree: formatNumber(RULES.treeSquare) }) }}</p>

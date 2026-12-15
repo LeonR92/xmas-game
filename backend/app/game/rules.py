@@ -22,8 +22,8 @@ NORMAL_CLIP_SECONDS = 30
 GIFT_SQUARES = (4, 11, 18, 24)
 CHRISTMAS_SQUARES = (7, 14, 21, 27)
 
-JUDGE_OPTIONS = ("both", "one", "none")
 BASE_STEPS = {"both": 3, "one": 2, "none": 1}
+JUDGE_OPTIONS = tuple(BASE_STEPS)
 CHRISTMAS_EXTRA_STEPS = 1
 
 

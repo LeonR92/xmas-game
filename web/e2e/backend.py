@@ -28,7 +28,7 @@ class ScriptedRandom(random.Random):
 
 
 rng = ScriptedRandom()
-app = create_app(Settings(), rng=rng)
+app = create_app(Settings(_env_file=None), rng=rng)
 
 
 @app.post("/test/first")

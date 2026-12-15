@@ -43,8 +43,8 @@ class MoveResult:
 class Turn:
     number: int
     guesser: int
+    square_category: str
     phase: Phase = Phase.CLIP
-    square_category: str | None = None
     song: SongInfo | None = None
     card: Card | None = None
     result: MoveResult | None = None

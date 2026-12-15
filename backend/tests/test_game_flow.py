@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+from typing import Any
+
 import pytest
 
 from app.game import rules
+from app.songs import service_layer as songs_service
 from tests.conftest import TableFactory
 from tests.support import (
     CHRISTMAS_TITLES,
@@ -432,3 +435,23 @@ def test_rematch_starts_a_new_game_after_both_agree(table: Table) -> None:
 
 def test_rematch_is_refused_during_a_game(table: Table) -> None:
     table.assert_refused(0, "rematch", "wrong_phase")
+
+
+def test_a_new_turn_is_visible_only_together_with_its_song(
+    table: Table, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """QA finding: a reconnect during the song draw must not see a clip turn without a song."""
+    seen: list[tuple[str, bool]] = []
+    pick = songs_service.pick_song
+
+    async def watching_pick(*args: Any, **kwargs: Any) -> Any:
+        turn = table.game.turn
+        seen.append((turn.phase.value, turn.song is not None))
+        return await pick(*args, **kwargs)
+
+    monkeypatch.setattr(songs_service, "pick_song", watching_pick)
+    table.judge("none")
+    reply = table.finish_turn()
+    assert reply["phase"] == "clip"
+    assert seen, "the next turn drew a song"
+    assert ("clip", False) not in seen

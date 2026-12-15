@@ -3,10 +3,13 @@
 from __future__ import annotations
 
 import itertools
+import re
+from pathlib import Path
 
 import pytest
 
 from app.game import rules
+from app.game.service_layer import SLEIGH_BOOST_STEPS
 
 GIFT_SQUARES = (4, 11, 18, 24)
 CHRISTMAS_SQUARES = (7, 14, 21, 27)
@@ -95,3 +98,20 @@ def test_the_deck_has_exactly_the_three_cards() -> None:
     deck = rules.build_deck()
     assert sorted(deck) == ["double_dip", "encore", "sleigh_boost"]
     assert len(deck) == 3
+
+
+def test_the_rules_dialog_numbers_match_the_server() -> None:
+    """A4: the web rules dialog reads web/app/utils/rules.ts. Those numbers must be the ones
+    the server applies, or the dialog explains a different game."""
+    source = (Path(__file__).parents[2] / "web/app/utils/rules.ts").read_text()
+    constant = source[source.index("export const RULES") :]
+
+    def number(name: str) -> int:
+        match = re.search(rf"\b{name}: (\d+)", constant)
+        assert match, f"{name} is missing in RULES"
+        return int(match.group(1))
+
+    assert {result: number(result) for result in rules.BASE_STEPS} == rules.BASE_STEPS
+    assert number("christmasExtra") == rules.CHRISTMAS_EXTRA_STEPS
+    assert number("sleighBoost") == SLEIGH_BOOST_STEPS
+    assert "treeSquare: TREE_SQUARE" in constant
