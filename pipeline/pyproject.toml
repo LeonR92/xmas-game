@@ -1,0 +1,48 @@
+[project]
+name = "xmas-game-pipeline"
+version = "0.1.0"
+description = "Song pipeline for the 80s music Christmas game"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "playwright>=1.50.0",
+    "ytmusicapi>=1.10.0",
+]
+
+[project.scripts]
+pipeline = "xmas_pipeline.cli:run_cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xmas_pipeline"]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PL", "RUF"]
+ignore = ["PLR2004", "PLR0913", "PLR0911", "PLR0912", "PLR0915", "RUF012"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR", "B011"]
+"src/xmas_pipeline/cli.py" = ["PLC0415"]  # real clients are imported lazily per step
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["src", "tests"]

@@ -1,0 +1,232 @@
+{
+  "app": {
+    "title": "Xmas 80s",
+    "skip": "Skip to the game",
+    "tagline": "The 80s music board game for Christmas"
+  },
+  "start": {
+    "title": "Xmas 80s",
+    "subtitle": "Two players. One board. Hit songs from the 80s.",
+    "nameLabel": "Your name",
+    "namePlaceholder": "For example Anna",
+    "newRoom": "New room",
+    "newRoomHint": "You get a 4-letter code for the other player.",
+    "joinHeading": "Join a room",
+    "codeLabel": "Room code",
+    "codeHint": "4 letters, for example WXYZ",
+    "join": "Join",
+    "or": "or",
+    "working": "One moment…"
+  },
+  "lobby": {
+    "title": "Waiting room",
+    "codeLabel": "Room code",
+    "waitingForSecond": "Waiting for the second player. Share the code or the link.",
+    "bothHere": "Both players are here. The game starts now.",
+    "players": "Players",
+    "you": "you",
+    "offline": "offline",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "share": "Share this room"
+  },
+  "settings": {
+    "button": "Settings",
+    "title": "Settings",
+    "theme": "Theme",
+    "language": "Language",
+    "themes": {
+      "bordeaux": "Bordeaux Christmas",
+      "pine": "Pine and Gold",
+      "candy": "Candy Cane",
+      "neon": "Neon Snow"
+    },
+    "close": "Close settings"
+  },
+  "connection": {
+    "connecting": "Connecting to the game…",
+    "reconnecting": "Connection lost. Reconnecting…",
+    "offline": "You are offline. The game continues when the network is back.",
+    "retry": "Try now",
+    "peerOffline": "{name} is offline. The game waits.",
+    "reconnectHere": "Play on this device"
+  },
+  "errors": {
+    "name_required": "Enter your name.",
+    "name_too_long": "Use at most 20 characters for your name.",
+    "room_not_found": "Room not found.",
+    "room_full": "Room is full.",
+    "network": "The server cannot be reached. Check your connection and try again.",
+    "bad_token": "This device is not part of the room any more. Start a new room or join again.",
+    "replaced": "The game is open in another tab or window. Play on this device instead?",
+    "wrong_phase": "That action is not possible right now.",
+    "wrong_role": "That action is for the other player.",
+    "stale_turn": "The game moved on. Look at the new screen.",
+    "generic": "Something went wrong. Try again.",
+    "newRoom": "Start a new room"
+  },
+  "roles": {
+    "guesser": "Guesser",
+    "dj": "DJ",
+    "guesserHint": "You guess the song.",
+    "djHint": "You play the clip and judge."
+  },
+  "categories": {
+    "artist": "Artist",
+    "title": "Title",
+    "year": "Year",
+    "intro_sprint": "Intro sprint",
+    "christmas_bonus": "Christmas bonus",
+    "blizzard": "Blizzard",
+    "gift_box": "Gift box",
+    "start": "Start",
+    "tree": "Christmas tree"
+  },
+  "categoryHelp": {
+    "artist": "Name the artist.",
+    "title": "Name the song title.",
+    "year": "Name the year the song came out.",
+    "intro_sprint": "Name the song from the first seconds.",
+    "christmas_bonus": "Name the Christmas song. A correct answer gives 1 extra square.",
+    "blizzard": "The DJ picks the category.",
+    "gift_box": "You get a gift card."
+  },
+  "board": {
+    "title": "The village road",
+    "start": "Start",
+    "legend": "Squares",
+    "playerAt": "{name}: square {square} of {total}, {category}",
+    "playerAtStart": "{name}: {start}",
+    "treeLabel": "Christmas tree with a star at square 30",
+    "presentLabel": "Gift box",
+    "sleighLabel": "{name}'s sleigh",
+    "reindeerLabel": "{name}'s reindeer"
+  },
+  "game": {
+    "turn": "Turn {turn}",
+    "guessing": "{name} is guessing",
+    "role": "You are the",
+    "roll": "Roll the die",
+    "rolling": "Rolling…",
+    "waitingForRoll": "Waiting for {name} to roll the die.",
+    "lastRoll": "Rolled {roll}",
+    "cassettes": "Cassettes",
+    "cassetteCount": "{name} has {count} cassettes",
+    "bet": "Bet a cassette",
+    "betHint": "A correct answer doubles the move. A wrong answer costs the cassette.",
+    "betPlaced": "Cassette bet placed",
+    "waitForDj": "Waiting for {name} to start the clip.",
+    "blizzardWait": "Blizzard! {name} picks the category.",
+    "blizzardPick": "Blizzard! Pick the category",
+    "blizzardHint": "The guesser lands on a Blizzard square. You decide what they must guess.",
+    "doubleDip": "Double dip is active",
+    "sending": "Sending…",
+    "continue": "Continue",
+    "nextTurn": "Next turn",
+    "actions": "Your action"
+  },
+  "listening": {
+    "title": "Listening",
+    "hint": "Say your answer out loud. {name} judges it.",
+    "stage": "Stage {stage} of {total}"
+  },
+  "deck": {
+    "title": "Cassette deck",
+    "play": "Play",
+    "replay": "Replay",
+    "nextStage": "Next stage",
+    "stage": "Stage {stage} of {total}",
+    "peek": "Peek at the song",
+    "hidePeek": "Hide the song",
+    "judge": "Judge the answer",
+    "judgeHint": "{name} says the answer out loud.",
+    "betPlaced": "{name} bet a cassette",
+    "trouble": "Song does not play?",
+    "playerError": "YouTube could not play this song.",
+    "fallback": "Open in YouTube Music",
+    "nextSong": "Next song",
+    "stateStopped": "Stopped",
+    "statePlaying": "Playing",
+    "clipLength": "Clip: {seconds} seconds"
+  },
+  "judge": {
+    "correct": "Correct",
+    "wrong": "Wrong",
+    "exact": "Exact year",
+    "within_one": "Within 1 year"
+  },
+  "reveal": {
+    "title": "The song was",
+    "by": "by",
+    "year": "Year",
+    "moved": "{name} moves 1 square: {start} to {end}. | {name} moves {steps} squares: {start} to {end}.",
+    "stays": "{name} stays on square {end}.",
+    "cassetteLost": "The bet cassette is gone.",
+    "doubled": "Doubled!",
+    "results": {
+      "correct": "Correct",
+      "wrong": "Wrong",
+      "exact": "Exact year",
+      "within_one": "Within 1 year"
+    }
+  },
+  "gift": {
+    "title": "Gift box",
+    "intro": "A gift card for {name}",
+    "cards": {
+      "sleigh_boost": {
+        "title": "Sleigh boost",
+        "description": "The sleigh speeds ahead: move 2 squares forward."
+      },
+      "slippery_ice": {
+        "title": "Slippery ice",
+        "description": "Slide back 2 squares. Never below Start."
+      },
+      "swap_seats": {
+        "title": "Swap seats",
+        "description": "Both players swap places on the board."
+      },
+      "mixtape_thief": {
+        "title": "Mixtape thief",
+        "description": "Take 1 cassette from the other player."
+      },
+      "snowed_in": {
+        "title": "Snowed in",
+        "description": "The other player misses the next turn. The same guesser plays again."
+      },
+      "double_dip": {
+        "title": "Double dip",
+        "description": "The next correct answer moves double."
+      },
+      "rewind": {
+        "title": "Rewind",
+        "description": "One more try on the last missed song. No missed song? Move 1 square."
+      }
+    }
+  },
+  "over": {
+    "title": "Game over",
+    "winner": "{name} wins!",
+    "reached": "{name} reached the Christmas tree.",
+    "rematch": "Rematch",
+    "rematchWaiting": "Waiting for {name} to join the rematch.",
+    "newRoom": "Leave the room"
+  },
+  "notices": {
+    "no_songs": "No songs left for this turn. The turn passes."
+  },
+  "announce": {
+    "yourTurn": "Your turn. Roll the die.",
+    "turnOf": "{name} is guessing. You are the DJ.",
+    "category": "Rolled {roll}. Category: {category}.",
+    "blizzardGuesser": "Blizzard! {name} picks the category.",
+    "blizzardDj": "Blizzard! Pick the category.",
+    "clipStarted": "The clip is playing. Listen closely.",
+    "clipDj": "The clip is on. Judge the answer when you are ready.",
+    "gift": "Gift card: {title}. {description}",
+    "reveal": "{title} by {artist}, {year}. {result}",
+    "gameOver": "Game over. {name} wins!",
+    "peerOffline": "{name} went offline.",
+    "peerOnline": "{name} is back."
+  }
+}

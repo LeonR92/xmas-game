@@ -1,0 +1,2056 @@
+{
+  "Queen|Another One Bites the Dust": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1980,
+    "mb_length_seconds": 183
+  },
+  "Blondie|Call Me": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1980,
+    "mb_length_seconds": 210
+  },
+  "AC/DC|Back in Black": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1980,
+    "mb_length_seconds": 253
+  },
+  "Dolly Parton|9 to 5": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 165,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kool & the Gang|Celebration": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1980,
+    "mb_length_seconds": 220
+  },
+  "Diana Ross|Upside Down": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 245,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Police|Don't Stand So Close to Me": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 242,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Pat Benatar|Hit Me with Your Best Shot": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 170,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Joy Division|Love Will Tear Us Apart": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 191,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Blondie|The Tide Is High": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Irene Cara|Fame": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 228,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Lipps Inc.|Funkytown": {
+    "year_status": "mismatch",
+    "mb_year": 1979,
+    "mb_length_seconds": 238,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Visage|Fade to Grey": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 376,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Orchestral Manoeuvres in the Dark|Enola Gay": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 211,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Jam|Going Underground": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 174,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Jona Lewie|Stop the Cavalry": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 176,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kim Carnes|Bette Davis Eyes": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 227,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Soft Cell|Tainted Love": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 159,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Human League|Don't You Want Me": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 237,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Journey|Don't Stop Believin'": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 248,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Olivia Newton-John|Physical": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 223
+  },
+  "Rick Springfield|Jessie's Girl": {
+    "year_status": "mismatch",
+    "mb_year": 1980,
+    "mb_length_seconds": 194,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Phil Collins|In the Air Tonight": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 298
+  },
+  "Queen & David Bowie|Under Pressure": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 243,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Joan Jett & the Blackhearts|I Love Rock 'n' Roll": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 175
+  },
+  "Ultravox|Vienna": {
+    "year_status": "mismatch",
+    "mb_year": 1980,
+    "mb_length_seconds": 294,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Tommy Tutone|867-5309/Jenny": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 227
+  },
+  "Depeche Mode|Just Can't Get Enough": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 223,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Duran Duran|Girls on Film": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 209
+  },
+  "The Specials|Ghost Town": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 358
+  },
+  "Daryl Hall & John Oates|I Can't Go for That (No Can Do)": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 307
+  },
+  "Kim Wilde|Kids in America": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 206
+  },
+  "Men at Work|Down Under": {
+    "year_status": "mismatch",
+    "mb_year": 1980,
+    "mb_length_seconds": 219,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "The Waitresses|Christmas Wrapping": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 315
+  },
+  "Survivor|Eye of the Tiger": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 228,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Dexys Midnight Runners|Come On Eileen": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Toto|Africa": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 262,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Toto|Rosanna": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 332,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "A Flock of Seagulls|I Ran (So Far Away)": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 212,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Clash|Should I Stay or Should I Go": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 188,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Duran Duran|Hungry Like the Wolf": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 314,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Duran Duran|Rio": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 337,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Asia|Heat of the Moment": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 230,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Marvin Gaye|Sexual Healing": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 240,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Yazoo|Only You": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 191,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Culture Club|Do You Really Want to Hurt Me": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 264,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Daryl Hall & John Oates|Maneater": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 272,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "John Cougar|Jack & Diane": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 256,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Laura Branigan|Gloria": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 355,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Tears for Fears|Mad World": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 213,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Men Without Hats|The Safety Dance": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 165,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Madness|Our House": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 202,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Billy Idol|White Wedding": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 510,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 1
+  },
+  "ABC|The Look of Love": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 210,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Haircut 100|Love Plus One": {
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": 216,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 16
+  },
+  "Michael Jackson|Billie Jean": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 295,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Michael Jackson|Beat It": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 258,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Michael Jackson|Thriller": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 358,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "The Police|Every Breath You Take": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 253,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Eurythmics|Sweet Dreams (Are Made of This)": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 293,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Irene Cara|Flashdance... What a Feeling": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 233,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "David Bowie|Let's Dance": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 457,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Cyndi Lauper|Girls Just Want to Have Fun": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Culture Club|Karma Chameleon": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 253,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Spandau Ballet|True": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 332,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Spandau Ballet|Gold": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kajagoogoo|Too Shy": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 222,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Bonnie Tyler|Total Eclipse of the Heart": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 325,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Lionel Richie|All Night Long (All Night)": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 383,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Yes|Owner of a Lonely Heart": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 230,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "New Order|Blue Monday": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 449,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Billy Joel|Uptown Girl": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 196,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "UB40|Red Red Wine": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 321,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Elton John|I'm Still Standing": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 183,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bananarama|Cruel Summer": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 295,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Madonna|Holiday": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 368,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Journey|Separate Ways (Worlds Apart)": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 328,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Pat Benatar|Love Is a Battlefield": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Billy Idol|Rebel Yell": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 223,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Frankie Goes to Hollywood|Relax": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 264,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Talking Heads|Burning Down the House": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 242,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Big Country|In a Big Country": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 285,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Wham!|Wake Me Up Before You Go-Go": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Wham!|Last Christmas": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 287,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Band Aid|Do They Know It's Christmas?": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 225,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Prince|When Doves Cry": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 229,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Prince|Purple Rain": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 273,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bruce Springsteen|Dancing in the Dark": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 369,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bruce Springsteen|Born in the U.S.A.": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 440,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Van Halen|Jump": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 244,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Kenny Loggins|Footloose": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 227,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Ray Parker Jr.|Ghostbusters": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 226,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Cyndi Lauper|Time After Time": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 240,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Frankie Goes to Hollywood|Two Tribes": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 236,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Madonna|Like a Virgin": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 219,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Tina Turner|What's Love Got to Do with It": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 228,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Stevie Wonder|I Just Called to Say I Love You": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 376,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Lionel Richie|Hello": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 249,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Duran Duran|The Reflex": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 330,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Phil Collins|Against All Odds (Take a Look at Me Now)": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 205,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Billy Ocean|Caribbean Queen (No More Love on the Run)": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 246,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Twisted Sister|We're Not Gonna Take It": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 186,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Alphaville|Forever Young": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 226,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Alphaville|Big in Japan": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 284,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Nena|99 Red Balloons": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 231,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Bronski Beat|Smalltown Boy": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 540,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Queen|Radio Ga Ga": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 346,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Queen|I Want to Break Free": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 200,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Rockwell|Somebody's Watching Me": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 296,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Chaka Khan|I Feel for You": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 246
+  },
+  "Foreigner|I Want to Know What Love Is": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 377,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "George Michael|Careless Whisper": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 392
+  },
+  "Murray Head|One Night in Bangkok": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 338,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Sade|Smooth Operator": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 298
+  },
+  "Tears for Fears|Shout": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 361,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bonnie Tyler|Holding Out for a Hero": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 350
+  },
+  "Dead or Alive|You Spin Me Round (Like a Record)": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 195,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Scorpions|Still Loving You": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 388
+  },
+  "Modern Talking|You're My Heart, You're My Soul": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 228,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "a-ha|Take On Me": {
+    "year_status": "mismatch",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 1984,
+    "mb_length_seconds": 198
+  },
+  "Tears for Fears|Everybody Wants to Rule the World": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 251,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Simple Minds|Don't You (Forget About Me)": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1985,
+    "mb_length_seconds": 261
+  },
+  "Dire Straits|Money for Nothing": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 424,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Dire Straits|Walk of Life": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Madonna|Material Girl": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 241,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Madonna|Into the Groove": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 284,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "USA for Africa|We Are the World": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 382,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Starship|We Built This City": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 257,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Mr. Mister|Broken Wings": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Phil Collins|Sussudio": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 263,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Paul Hardcastle|19": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 218,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Opus|Live Is Life": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 253,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 3
+  },
+  "Whitney Houston|Saving All My Love for You": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 237,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Whitney Houston|How Will I Know": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 275,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Huey Lewis and the News|The Power of Love": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 430,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Eurythmics|There Must Be an Angel (Playing with My Heart)": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 323,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kate Bush|Running Up That Hill": {
+    "year_status": "mismatch",
+    "mb_year": 2019,
+    "mb_length_seconds": 297,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 34
+  },
+  "Baltimora|Tarzan Boy": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 205,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Bryan Adams|Summer of '69": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 215,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Bryan Adams|Heaven": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 243,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Prince|Raspberry Beret": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 396,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Duran Duran|A View to a Kill": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 215,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Billy Ocean|When the Going Gets Tough, the Tough Get Going": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 248,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Paul Young|Every Time You Go Away": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 251,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Simple Minds|Alive and Kicking": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 327,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Pet Shop Boys|West End Girls": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 252,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Simply Red|Holding Back the Years": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 270,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Lionel Richie|Say You, Say Me": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 270,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Shakin' Stevens|Merry Christmas Everyone": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 220,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Europe|The Final Countdown": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 238,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Berlin|Take My Breath Away": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 252,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bon Jovi|Livin' on a Prayer": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bon Jovi|You Give Love a Bad Name": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 222,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Run-DMC|Walk This Way": {
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 12
+  },
+  "Peter Gabriel|Sledgehammer": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 295,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Bangles|Walk Like an Egyptian": {
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": 184,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 12
+  },
+  "The Bangles|Manic Monday": {
+    "year_status": "mismatch",
+    "mb_year": 2004,
+    "mb_length_seconds": 184,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 18
+  },
+  "Madonna|Papa Don't Preach": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Chris de Burgh|The Lady in Red": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 256,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Robert Palmer|Addicted to Love": {
+    "year_status": "mismatch",
+    "mb_year": 1985,
+    "mb_length_seconds": 361,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Kenny Loggins|Danger Zone": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 215,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Genesis|Invisible Touch": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 209,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Cyndi Lauper|True Colors": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 227,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Level 42|Lessons in Love": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 242,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bananarama|Venus": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 218,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Lionel Richie|Dancing on the Ceiling": {
+    "year_status": "mismatch",
+    "mb_year": 1985,
+    "mb_length_seconds": 272,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Steve Winwood|Higher Love": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 253,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Paul Simon|You Can Call Me Al": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 280,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Cutting Crew|(I Just) Died in Your Arms": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 275,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Timbuk 3|The Future's So Bright, I Gotta Wear Shades": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 204,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Communards|Don't Leave Me This Way": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 290,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kim Wilde|You Keep Me Hangin' On": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 255,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Chris Rea|Driving Home for Christmas": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 240,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 2
+  },
+  "U2|With or Without You": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 399,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "U2|I Still Haven't Found What I'm Looking For": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 278,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Rick Astley|Never Gonna Give You Up": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 213,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Whitney Houston|I Wanna Dance with Somebody (Who Loves Me)": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 290,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bill Medley & Jennifer Warnes|(I've Had) The Time of My Life": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 281,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Michael Jackson|Bad": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 247,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Michael Jackson|The Way You Make Me Feel": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 299,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Guns N' Roses|Sweet Child o' Mine": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 356,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Guns N' Roses|Welcome to the Jungle": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 271,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Def Leppard|Pour Some Sugar on Me": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 267,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Whitesnake|Here I Go Again": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 303,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -5
+  },
+  "Heart|Alone": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 219,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Starship|Nothing's Gonna Stop Us Now": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Madonna|La Isla Bonita": {
+    "year_status": "mismatch",
+    "mb_year": 1986,
+    "mb_length_seconds": 243,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "George Michael|Faith": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 196,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Belinda Carlisle|Heaven Is a Place on Earth": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 245,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Fleetwood Mac|Little Lies": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 218,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Fleetwood Mac|Everywhere": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 223,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Pet Shop Boys|It's a Sin": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 300,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Pet Shop Boys|Always on My Mind": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 235,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kylie Minogue|I Should Be So Lucky": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 204,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Tiffany|I Think We're Alone Now": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 265,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "INXS|Need You Tonight": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 183,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Aerosmith|Dude (Looks Like a Lady)": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 265,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Terence Trent D'Arby|Wishing Well": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 212,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "M/A/R/R/S|Pump Up the Volume": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 306,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Pogues|Fairytale of New York": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 273,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Run-DMC|Christmas in Hollis": {
+    "year_status": "mismatch",
+    "mb_year": 2018,
+    "mb_length_seconds": 178,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 31
+  },
+  "Mel & Kim|Rockin' Around the Christmas Tree": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 214,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bobby McFerrin|Don't Worry, Be Happy": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 234,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Guns N' Roses|Paradise City": {
+    "year_status": "mismatch",
+    "mb_year": 1987,
+    "mb_length_seconds": 406,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Tracy Chapman|Fast Car": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 297,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Roxette|Listen to Your Heart": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 328,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Phil Collins|A Groovy Kind of Love": {
+    "year_status": "mismatch",
+    "mb_year": 1990,
+    "mb_length_seconds": 209,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 2
+  },
+  "Michael Jackson|Man in the Mirror": {
+    "year_status": "mismatch",
+    "mb_year": 1987,
+    "mb_length_seconds": 319,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Michael Jackson|Smooth Criminal": {
+    "year_status": "mismatch",
+    "mb_year": 1987,
+    "mb_length_seconds": 258,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Whitney Houston|One Moment in Time": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 282,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Beach Boys|Kokomo": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 216,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Poison|Every Rose Has Its Thorn": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 259,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Erasure|A Little Respect": {
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": 200,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 10
+  },
+  "Robert Palmer|Simply Irresistible": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 254,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Fairground Attraction|Perfect": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 217,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Rick Astley|Together Forever": {
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": 33,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 10
+  },
+  "Bon Jovi|Bad Medicine": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 234,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Cliff Richard|Mistletoe and Wine": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 233,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Milli Vanilli|Girl You Know It's True": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 239,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Paula Abdul|Straight Up": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 251,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Neneh Cherry|Buffalo Stance": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 273,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Mike + The Mechanics|The Living Years": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 332,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Yazz|The Only Way Is Up": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 267,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Madonna|Like a Prayer": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 342,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Roxette|The Look": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 237,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Fine Young Cannibals|She Drives Me Crazy": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 216,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Phil Collins|Another Day in Paradise": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 288,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Billy Joel|We Didn't Start the Fire": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Bangles|Eternal Flame": {
+    "year_status": "mismatch",
+    "mb_year": 1999,
+    "mb_length_seconds": 207,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 10
+  },
+  "Simply Red|If You Don't Know Me by Now": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 206,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Technotronic|Pump Up the Jam": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 322,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Black Box|Ride on Time": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 388,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Cher|If I Could Turn Back Time": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 239,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The B-52's|Love Shack": {
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 472,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": 4
+  },
+  "Martika|Toy Soldiers": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 289,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1
+  },
+  "Richard Marx|Right Here Waiting": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 263,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Kylie Minogue|Hand on Your Heart": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Aerosmith|Love in an Elevator": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 321,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Alice Cooper|Poison": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "The Cure|Lovesong": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 209,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Queen|I Want It All": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1989,
+    "mb_length_seconds": 281
+  },
+  "Tom Petty|Free Fallin'": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 256,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Soul II Soul|Back to Life (However Do You Want Me)": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1989,
+    "mb_length_seconds": 228
+  },
+  "Tears for Fears|Sowing the Seeds of Love": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 344,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0
+  },
+  "Bette Midler|Wind Beneath My Wings": {
+    "year_status": "mismatch",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 1988,
+    "mb_length_seconds": 294
+  }
+}

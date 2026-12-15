@@ -1,0 +1,10 @@
+[
+  {"artist": "Toto", "title": "Africa", "year": 1982, "tags": ["early"], "difficulty": 1, "video_id": "e2eVideo001", "start_seconds": 42, "fallback_url": "https://music.youtube.com/search?q=Toto+Africa"},
+  {"artist": "a-ha", "title": "Take On Me", "year": 1985, "tags": ["mid"], "difficulty": 1, "video_id": "e2eVideo002", "start_seconds": 20, "fallback_url": "https://music.youtube.com/search?q=a-ha+Take+On+Me"},
+  {"artist": "Madonna", "title": "Like a Prayer", "year": 1989, "tags": ["late"], "difficulty": 1, "video_id": "e2eVideo003", "start_seconds": 30, "fallback_url": "https://music.youtube.com/search?q=Madonna+Like+a+Prayer"},
+  {"artist": "Wham!", "title": "Last Christmas", "year": 1984, "tags": ["christmas", "mid"], "difficulty": 1, "video_id": "e2eVideo004", "start_seconds": 25, "fallback_url": "https://music.youtube.com/search?q=Wham+Last+Christmas"},
+  {"artist": "Cyndi Lauper", "title": "Time After Time", "year": 1984, "tags": ["mid"], "difficulty": 2, "video_id": "e2eVideo005", "start_seconds": 35, "fallback_url": "https://music.youtube.com/search?q=Cyndi+Lauper+Time+After+Time"},
+  {"artist": "Journey", "title": "Don't Stop Believin'", "year": 1981, "tags": ["early"], "difficulty": 1, "video_id": "e2eVideo006", "start_seconds": 50, "fallback_url": "https://music.youtube.com/search?q=Journey+Dont+Stop+Believin"},
+  {"artist": "Prince", "title": "When Doves Cry", "year": 1984, "tags": ["mid"], "difficulty": 2, "video_id": "e2eVideo007", "start_seconds": 15, "fallback_url": "https://music.youtube.com/search?q=Prince+When+Doves+Cry"},
+  {"artist": "Bon Jovi", "title": "Livin' on a Prayer", "year": 1986, "tags": ["mid"], "difficulty": 1, "video_id": "e2eVideo008", "start_seconds": 40, "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+Livin+on+a+Prayer"}
+]

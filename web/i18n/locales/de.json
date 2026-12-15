@@ -1,0 +1,232 @@
+{
+  "app": {
+    "title": "Xmas 80s",
+    "skip": "Zum Spiel springen",
+    "tagline": "Das 80er-Musik-Brettspiel für Weihnachten"
+  },
+  "start": {
+    "title": "Xmas 80s",
+    "subtitle": "Zwei Spieler. Ein Brett. Hits aus den 80ern.",
+    "nameLabel": "Dein Name",
+    "namePlaceholder": "Zum Beispiel Anna",
+    "newRoom": "Neuer Raum",
+    "newRoomHint": "Du bekommst einen Code mit 4 Buchstaben für den anderen Spieler.",
+    "joinHeading": "Einem Raum beitreten",
+    "codeLabel": "Raumcode",
+    "codeHint": "4 Buchstaben, zum Beispiel WXYZ",
+    "join": "Beitreten",
+    "or": "oder",
+    "working": "Einen Moment…"
+  },
+  "lobby": {
+    "title": "Warteraum",
+    "codeLabel": "Raumcode",
+    "waitingForSecond": "Wir warten auf den zweiten Spieler. Teile den Code oder den Link.",
+    "bothHere": "Beide Spieler sind da. Das Spiel startet gleich.",
+    "players": "Spieler",
+    "you": "du",
+    "offline": "offline",
+    "copyLink": "Link kopieren",
+    "copied": "Link kopiert",
+    "share": "Diesen Raum teilen"
+  },
+  "settings": {
+    "button": "Einstellungen",
+    "title": "Einstellungen",
+    "theme": "Design",
+    "language": "Sprache",
+    "themes": {
+      "bordeaux": "Bordeaux-Weihnacht",
+      "pine": "Tanne und Gold",
+      "candy": "Zuckerstange",
+      "neon": "Neon-Schnee"
+    },
+    "close": "Einstellungen schließen"
+  },
+  "connection": {
+    "connecting": "Verbindung zum Spiel wird aufgebaut…",
+    "reconnecting": "Verbindung verloren. Wir verbinden neu…",
+    "offline": "Du bist offline. Das Spiel geht weiter, sobald das Netz zurück ist.",
+    "retry": "Jetzt versuchen",
+    "peerOffline": "{name} ist offline. Das Spiel wartet.",
+    "reconnectHere": "Auf diesem Gerät spielen"
+  },
+  "errors": {
+    "name_required": "Gib deinen Namen ein.",
+    "name_too_long": "Nutze höchstens 20 Zeichen für deinen Namen.",
+    "room_not_found": "Raum nicht gefunden.",
+    "room_full": "Der Raum ist voll.",
+    "network": "Der Server ist nicht erreichbar. Prüfe deine Verbindung und versuche es noch einmal.",
+    "bad_token": "Dieses Gerät gehört nicht mehr zum Raum. Starte einen neuen Raum oder tritt erneut bei.",
+    "replaced": "Das Spiel ist in einem anderen Tab oder Fenster geöffnet. Auf diesem Gerät weiterspielen?",
+    "wrong_phase": "Das ist gerade nicht möglich.",
+    "wrong_role": "Das ist für den anderen Spieler.",
+    "stale_turn": "Das Spiel ist weitergegangen. Schau auf den neuen Bildschirm.",
+    "generic": "Etwas ist schiefgelaufen. Versuche es noch einmal.",
+    "newRoom": "Neuen Raum starten"
+  },
+  "roles": {
+    "guesser": "Rater",
+    "dj": "DJ",
+    "guesserHint": "Du rätst den Song.",
+    "djHint": "Du spielst den Ausschnitt ab und urteilst."
+  },
+  "categories": {
+    "artist": "Interpret",
+    "title": "Titel",
+    "year": "Jahr",
+    "intro_sprint": "Intro-Sprint",
+    "christmas_bonus": "Weihnachtsbonus",
+    "blizzard": "Schneesturm",
+    "gift_box": "Geschenkbox",
+    "start": "Start",
+    "tree": "Weihnachtsbaum"
+  },
+  "categoryHelp": {
+    "artist": "Nenne den Interpreten.",
+    "title": "Nenne den Songtitel.",
+    "year": "Nenne das Erscheinungsjahr des Songs.",
+    "intro_sprint": "Erkenne den Song an den ersten Sekunden.",
+    "christmas_bonus": "Nenne den Weihnachtssong. Eine richtige Antwort gibt 1 Feld extra.",
+    "blizzard": "Der DJ wählt die Kategorie.",
+    "gift_box": "Du bekommst eine Geschenkkarte."
+  },
+  "board": {
+    "title": "Die Dorfstraße",
+    "start": "Start",
+    "legend": "Felder",
+    "playerAt": "{name}: Feld {square} von {total}, {category}",
+    "playerAtStart": "{name}: {start}",
+    "treeLabel": "Weihnachtsbaum mit Stern auf Feld 30",
+    "presentLabel": "Geschenkbox",
+    "sleighLabel": "Schlitten von {name}",
+    "reindeerLabel": "Rentier von {name}"
+  },
+  "game": {
+    "turn": "Runde {turn}",
+    "guessing": "{name} rät",
+    "role": "Du bist der",
+    "roll": "Würfeln",
+    "rolling": "Würfelt…",
+    "waitingForRoll": "Wir warten, bis {name} würfelt.",
+    "lastRoll": "Gewürfelt: {roll}",
+    "cassettes": "Kassetten",
+    "cassetteCount": "{name} hat {count} Kassetten",
+    "bet": "Eine Kassette setzen",
+    "betHint": "Eine richtige Antwort verdoppelt den Zug. Bei einer falschen Antwort ist die Kassette weg.",
+    "betPlaced": "Kassette gesetzt",
+    "waitForDj": "Wir warten, bis {name} den Ausschnitt startet.",
+    "blizzardWait": "Schneesturm! {name} wählt die Kategorie.",
+    "blizzardPick": "Schneesturm! Wähle die Kategorie",
+    "blizzardHint": "Der Rater steht auf einem Schneesturm-Feld. Du entscheidest, was er raten muss.",
+    "doubleDip": "Doppelt hält besser ist aktiv",
+    "sending": "Wird gesendet…",
+    "continue": "Weiter",
+    "nextTurn": "Nächste Runde",
+    "actions": "Deine Aktion"
+  },
+  "listening": {
+    "title": "Zuhören",
+    "hint": "Sag deine Antwort laut. {name} bewertet sie.",
+    "stage": "Stufe {stage} von {total}"
+  },
+  "deck": {
+    "title": "Kassettendeck",
+    "play": "Abspielen",
+    "replay": "Nochmal",
+    "nextStage": "Nächste Stufe",
+    "stage": "Stufe {stage} von {total}",
+    "peek": "Song ansehen",
+    "hidePeek": "Song verbergen",
+    "judge": "Antwort bewerten",
+    "judgeHint": "{name} sagt die Antwort laut.",
+    "betPlaced": "{name} hat eine Kassette gesetzt",
+    "trouble": "Song spielt nicht?",
+    "playerError": "YouTube konnte diesen Song nicht abspielen.",
+    "fallback": "In YouTube Music öffnen",
+    "nextSong": "Nächster Song",
+    "stateStopped": "Gestoppt",
+    "statePlaying": "Spielt",
+    "clipLength": "Ausschnitt: {seconds} Sekunden"
+  },
+  "judge": {
+    "correct": "Richtig",
+    "wrong": "Falsch",
+    "exact": "Genaues Jahr",
+    "within_one": "Maximal 1 Jahr daneben"
+  },
+  "reveal": {
+    "title": "Der Song war",
+    "by": "von",
+    "year": "Jahr",
+    "moved": "{name} rückt 1 Feld vor: {start} auf {end}. | {name} rückt {steps} Felder vor: {start} auf {end}.",
+    "stays": "{name} bleibt auf Feld {end}.",
+    "cassetteLost": "Die gesetzte Kassette ist weg.",
+    "doubled": "Doppelt!",
+    "results": {
+      "correct": "Richtig",
+      "wrong": "Falsch",
+      "exact": "Genaues Jahr",
+      "within_one": "Maximal 1 Jahr daneben"
+    }
+  },
+  "gift": {
+    "title": "Geschenkbox",
+    "intro": "Eine Geschenkkarte für {name}",
+    "cards": {
+      "sleigh_boost": {
+        "title": "Schlittenschub",
+        "description": "Der Schlitten rast voran: 2 Felder vor."
+      },
+      "slippery_ice": {
+        "title": "Glatteis",
+        "description": "Du rutschst 2 Felder zurück, höchstens bis Start."
+      },
+      "swap_seats": {
+        "title": "Plätze tauschen",
+        "description": "Beide Spieler tauschen ihre Felder auf dem Brett."
+      },
+      "mixtape_thief": {
+        "title": "Kassettendieb",
+        "description": "Nimm dem anderen Spieler 1 Kassette ab."
+      },
+      "snowed_in": {
+        "title": "Eingeschneit",
+        "description": "Der andere Spieler setzt eine Runde aus. Derselbe Rater spielt nochmal."
+      },
+      "double_dip": {
+        "title": "Doppelt hält besser",
+        "description": "Die nächste richtige Antwort zählt doppelt."
+      },
+      "rewind": {
+        "title": "Zurückspulen",
+        "description": "Noch ein Versuch beim zuletzt verpassten Song. Keiner verpasst? Rücke 1 Feld vor."
+      }
+    }
+  },
+  "over": {
+    "title": "Spiel vorbei",
+    "winner": "{name} gewinnt!",
+    "reached": "{name} hat den Weihnachtsbaum erreicht.",
+    "rematch": "Revanche",
+    "rematchWaiting": "Wir warten, bis {name} der Revanche zustimmt.",
+    "newRoom": "Raum verlassen"
+  },
+  "notices": {
+    "no_songs": "Keine Songs mehr für diese Runde. Die Runde wird übersprungen."
+  },
+  "announce": {
+    "yourTurn": "Du bist dran. Würfle.",
+    "turnOf": "{name} rät. Du bist der DJ.",
+    "category": "Gewürfelt: {roll}. Kategorie: {category}.",
+    "blizzardGuesser": "Schneesturm! {name} wählt die Kategorie.",
+    "blizzardDj": "Schneesturm! Wähle die Kategorie.",
+    "clipStarted": "Der Ausschnitt läuft. Hör gut zu.",
+    "clipDj": "Der Ausschnitt läuft. Bewerte die Antwort, wenn du so weit bist.",
+    "gift": "Geschenkkarte: {title}. {description}",
+    "reveal": "{title} von {artist}, {year}. {result}",
+    "gameOver": "Spiel vorbei. {name} gewinnt!",
+    "peerOffline": "{name} ist offline gegangen.",
+    "peerOnline": "{name} ist wieder da."
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "app": {
+    "title": "Xmas 80s",
+    "skip": "Ugrás a játékra",
+    "tagline": "A 80-as évek zenei társasjátéka karácsonyra"
+  },
+  "start": {
+    "title": "Xmas 80s",
+    "subtitle": "Két játékos. Egy tábla. Slágerek a nyolcvanas évekből.",
+    "nameLabel": "A neved",
+    "namePlaceholder": "Például Anna",
+    "newRoom": "Új szoba",
+    "newRoomHint": "Kapsz egy 4 betűs kódot a másik játékosnak.",
+    "joinHeading": "Csatlakozás egy szobához",
+    "codeLabel": "Szobakód",
+    "codeHint": "4 betű, például WXYZ",
+    "join": "Csatlakozás",
+    "or": "vagy",
+    "working": "Egy pillanat…"
+  },
+  "lobby": {
+    "title": "Váróterem",
+    "codeLabel": "Szobakód",
+    "waitingForSecond": "Várunk a második játékosra. Oszd meg a kódot vagy a hivatkozást.",
+    "bothHere": "Mindkét játékos itt van. A játék mindjárt indul.",
+    "players": "Játékosok",
+    "you": "te",
+    "offline": "nincs kapcsolat",
+    "copyLink": "Hivatkozás másolása",
+    "copied": "Hivatkozás átmásolva",
+    "share": "A szoba megosztása"
+  },
+  "settings": {
+    "button": "Beállítások",
+    "title": "Beállítások",
+    "theme": "Téma",
+    "language": "Nyelv",
+    "themes": {
+      "bordeaux": "Bordó karácsony",
+      "pine": "Fenyő és arany",
+      "candy": "Cukorpálca",
+      "neon": "Neonhó"
+    },
+    "close": "Beállítások bezárása"
+  },
+  "connection": {
+    "connecting": "Csatlakozás a játékhoz…",
+    "reconnecting": "A kapcsolat megszakadt. Újracsatlakozás…",
+    "offline": "Nincs internetkapcsolat. A játék folytatódik, ha a hálózat visszatér.",
+    "retry": "Próbáld most",
+    "peerOffline": "{name} nincs kapcsolatban. A játék vár.",
+    "reconnectHere": "Játék ezen az eszközön"
+  },
+  "errors": {
+    "name_required": "Add meg a neved.",
+    "name_too_long": "Legfeljebb 20 karaktert használj a nevedhez.",
+    "room_not_found": "A szoba nem található.",
+    "room_full": "A szoba megtelt.",
+    "network": "A szerver nem érhető el. Ellenőrizd a kapcsolatot, és próbáld újra.",
+    "bad_token": "Ez az eszköz már nem tagja a szobának. Indíts új szobát, vagy csatlakozz újra.",
+    "replaced": "A játék egy másik lapon vagy ablakban van megnyitva. Játszol ezen az eszközön?",
+    "wrong_phase": "Ez most nem lehetséges.",
+    "wrong_role": "Ez a másik játékosra tartozik.",
+    "stale_turn": "A játék továbbment. Nézd az új képernyőt.",
+    "generic": "Valami nem sikerült. Próbáld újra.",
+    "newRoom": "Új szoba indítása"
+  },
+  "roles": {
+    "guesser": "Tippelő",
+    "dj": "DJ",
+    "guesserHint": "Te találod ki a dalt.",
+    "djHint": "Te játszod le a részletet, és te döntesz."
+  },
+  "categories": {
+    "artist": "Előadó",
+    "title": "Cím",
+    "year": "Év",
+    "intro_sprint": "Intró-sprint",
+    "christmas_bonus": "Karácsonyi bónusz",
+    "blizzard": "Hóvihar",
+    "gift_box": "Ajándékdoboz",
+    "start": "Rajt",
+    "tree": "Karácsonyfa"
+  },
+  "categoryHelp": {
+    "artist": "Mondd meg az előadót.",
+    "title": "Mondd meg a dal címét.",
+    "year": "Mondd meg, melyik évben jelent meg a dal.",
+    "intro_sprint": "Ismerd fel a dalt az első másodpercekből.",
+    "christmas_bonus": "Mondd meg a karácsonyi dalt. A helyes válasz 1 plusz mezőt ér.",
+    "blizzard": "A DJ választja ki a kategóriát.",
+    "gift_box": "Ajándékkártyát kapsz."
+  },
+  "board": {
+    "title": "A falusi út",
+    "start": "Rajt",
+    "legend": "Mezők",
+    "playerAt": "{name}: {square}. mező a {total}-ból, {category}",
+    "playerAtStart": "{name}: {start}",
+    "treeLabel": "Karácsonyfa csillaggal a 30. mezőn",
+    "presentLabel": "Ajándékdoboz",
+    "sleighLabel": "{name} szánja",
+    "reindeerLabel": "{name} rénszarvasa"
+  },
+  "game": {
+    "turn": "{turn}. kör",
+    "guessing": "{name} tippel",
+    "role": "Te vagy a",
+    "roll": "Dobj a kockával",
+    "rolling": "Dobás…",
+    "waitingForRoll": "Várunk, hogy {name} dobjon.",
+    "lastRoll": "Dobás: {roll}",
+    "cassettes": "Kazetták",
+    "cassetteCount": "{name} kazettáinak száma: {count}",
+    "bet": "Tegyél fel egy kazettát",
+    "betHint": "A helyes válasz duplázza a lépést. A rossz válasz elviszi a kazettát.",
+    "betPlaced": "Kazetta feltéve",
+    "waitForDj": "Várunk, hogy {name} elindítsa a részletet.",
+    "blizzardWait": "Hóvihar! {name} választ kategóriát.",
+    "blizzardPick": "Hóvihar! Válassz kategóriát",
+    "blizzardHint": "A tippelő hóvihar mezőre lépett. Te döntöd el, mit kell kitalálnia.",
+    "doubleDip": "A dupla adag aktív",
+    "sending": "Küldés…",
+    "continue": "Tovább",
+    "nextTurn": "Következő kör",
+    "actions": "A te lépésed"
+  },
+  "listening": {
+    "title": "Hallgatás",
+    "hint": "Mondd ki hangosan a válaszod. {name} értékeli.",
+    "stage": "{stage}. szint a {total}-ból"
+  },
+  "deck": {
+    "title": "Kazettás magnó",
+    "play": "Lejátszás",
+    "replay": "Újra",
+    "nextStage": "Következő szint",
+    "stage": "{stage}. szint a {total}-ból",
+    "peek": "A dal megnézése",
+    "hidePeek": "A dal elrejtése",
+    "judge": "A válasz értékelése",
+    "judgeHint": "{name} hangosan mondja a választ.",
+    "betPlaced": "{name} feltett egy kazettát",
+    "trouble": "Nem szól a dal?",
+    "playerError": "A YouTube nem tudta lejátszani ezt a dalt.",
+    "fallback": "Megnyitás a YouTube Musicban",
+    "nextSong": "Következő dal",
+    "stateStopped": "Megállítva",
+    "statePlaying": "Szól",
+    "clipLength": "Részlet: {seconds} másodperc"
+  },
+  "judge": {
+    "correct": "Helyes",
+    "wrong": "Rossz",
+    "exact": "Pontos év",
+    "within_one": "Legfeljebb 1 évet téved"
+  },
+  "reveal": {
+    "title": "A dal",
+    "by": "előadó:",
+    "year": "Év",
+    "moved": "{name} 1 mezőt lép: {start} → {end}. | {name} {steps} mezőt lép: {start} → {end}.",
+    "stays": "{name} helyben marad ({end}. mező).",
+    "cassetteLost": "A feltett kazetta elveszett.",
+    "doubled": "Duplán!",
+    "results": {
+      "correct": "Helyes",
+      "wrong": "Rossz",
+      "exact": "Pontos év",
+      "within_one": "Legfeljebb 1 évet téved"
+    }
+  },
+  "gift": {
+    "title": "Ajándékdoboz",
+    "intro": "Ajándékkártya {name} számára",
+    "cards": {
+      "sleigh_boost": {
+        "title": "Szánlökés",
+        "description": "A szán előreszáguld: lépj 2 mezőt előre."
+      },
+      "slippery_ice": {
+        "title": "Csúszós jég",
+        "description": "Csúszz vissza 2 mezőt, de a Rajt alá nem."
+      },
+      "swap_seats": {
+        "title": "Helycsere",
+        "description": "A két játékos helyet cserél a táblán."
+      },
+      "mixtape_thief": {
+        "title": "Kazettatolvaj",
+        "description": "Vegyél el 1 kazettát a másik játékostól."
+      },
+      "snowed_in": {
+        "title": "Behavazva",
+        "description": "A másik játékos kihagyja a következő kört. Ugyanaz a tippelő játszik újra."
+      },
+      "double_dip": {
+        "title": "Dupla adag",
+        "description": "A következő helyes válasz duplán számít."
+      },
+      "rewind": {
+        "title": "Visszatekerés",
+        "description": "Még egy próba az utoljára elvétett dalnál. Ha nincs ilyen, lépj 1 mezőt előre."
+      }
+    }
+  },
+  "over": {
+    "title": "Vége a játéknak",
+    "winner": "{name} nyert!",
+    "reached": "{name} elérte a karácsonyfát.",
+    "rematch": "Visszavágó",
+    "rematchWaiting": "Várunk, hogy {name} is beleegyezzen a visszavágóba.",
+    "newRoom": "Kilépés a szobából"
+  },
+  "notices": {
+    "no_songs": "Nincs több dal erre a körre. A kör kimarad."
+  },
+  "announce": {
+    "yourTurn": "Te jössz. Dobj a kockával.",
+    "turnOf": "{name} tippel. Te vagy a DJ.",
+    "category": "Dobás: {roll}. Kategória: {category}.",
+    "blizzardGuesser": "Hóvihar! {name} választ kategóriát.",
+    "blizzardDj": "Hóvihar! Válassz kategóriát.",
+    "clipStarted": "Szól a részlet. Figyelj jól.",
+    "clipDj": "Szól a részlet. Értékeld a választ, ha készen állsz.",
+    "gift": "Ajándékkártya: {title}. {description}",
+    "reveal": "{title}, előadó: {artist}, {year}. {result}",
+    "gameOver": "Vége a játéknak. {name} nyert!",
+    "peerOffline": "{name} kilépett a kapcsolatból.",
+    "peerOnline": "{name} visszatért."
+  }
+}
