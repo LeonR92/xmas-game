@@ -16,14 +16,13 @@ export default defineNuxtConfig({
     provider: 'none',
     clientBundle: {
       scan: true,
-      // Icons chosen by name in code (utils/categories.ts, Nuxt UI defaults in app.config.ts).
+      // Icons chosen by name in code (utils/categories.ts, RulesDialog.vue, Nuxt UI defaults in app.config.ts).
       icons: [
-        'heroicons:microphone', 'heroicons:musical-note', 'heroicons:calendar-days', 'heroicons:bolt',
-        'heroicons:sparkles', 'heroicons:cloud', 'heroicons:gift', 'heroicons:flag', 'heroicons:star',
-        'heroicons:arrow-path', 'heroicons:x-mark', 'heroicons:check', 'heroicons:chevron-down',
-        'heroicons:exclamation-triangle', 'heroicons:signal-slash', 'heroicons:cog-6-tooth', 'heroicons:film',
+        'heroicons:musical-note', 'heroicons:sparkles', 'heroicons:gift', 'heroicons:flag', 'heroicons:star',
+        'heroicons:arrow-path', 'heroicons:x-mark', 'heroicons:check', 'heroicons:chevron-down', 'heroicons:lock-open', 'heroicons:lock-closed', 'heroicons:clock', 'heroicons:magnifying-glass', 'heroicons:chevron-up',
+        'heroicons:exclamation-triangle', 'heroicons:signal-slash', 'heroicons:cog-6-tooth', 'heroicons:book-open',
         'heroicons:play', 'heroicons:forward', 'heroicons:eye', 'heroicons:eye-slash', 'heroicons:link',
-        'heroicons:cube', 'heroicons:user', 'heroicons:arrow-right', 'heroicons:arrow-right-end-on-rectangle',
+        'heroicons:user', 'heroicons:arrow-right', 'heroicons:arrow-right-end-on-rectangle',
         'heroicons:arrow-top-right-on-square', 'heroicons:speaker-wave', 'heroicons:question-mark-circle',
       ],
       includeCustomCollections: false,

@@ -34,7 +34,7 @@ export async function control(page: Page, path: string, body: unknown) {
   expect(response.ok(), `${path} failed`).toBe(true)
 }
 
-export async function startGame(a: Player, b: Player, options: { first?: 0 | 1; dice?: number[] } = {}) {
+export async function startGame(a: Player, b: Player, options: { first?: 0 | 1 } = {}) {
   await a.page.goto('/')
   await tid(a.page, 'name-input').fill('Anna')
   await tid(a.page, 'new-room-button').click()
@@ -42,7 +42,6 @@ export async function startGame(a: Player, b: Player, options: { first?: 0 | 1; 
   const code = (await tid(a.page, 'room-code').innerText()).trim()
   expect(code).toMatch(/^[A-Z]{4}$/)
   await control(a.page, 'first', { seat: options.first ?? 0 })
-  await control(a.page, 'dice', { values: options.dice ?? [] })
   await b.page.goto('/')
   await tid(b.page, 'name-input').fill('Ben')
   await tid(b.page, 'code-input').fill(code)
@@ -70,13 +69,13 @@ export async function setLanguage(page: Page, language: string) {
   await expect(tid(page, 'settings-panel')).toHaveCount(0)
 }
 
-/** Colors fade when the theme changes. Measure contrast after the fade, not in the middle of it. */
+/** Colors fade when the theme changes and the gift card flips. Measure after that, not in the middle. */
 export async function settleTransitions(page: Page) {
   await page.evaluate(() =>
     Promise.all(
       document
         .getAnimations()
-        .filter((a) => a instanceof CSSTransition)
+        .filter((a) => a instanceof CSSTransition || Number.isFinite(a.effect?.getComputedTiming().iterations ?? Infinity))
         .map((a) => a.finished.catch(() => undefined)),
     ),
   )
@@ -105,15 +104,14 @@ export async function snapshot(page: Page) {
     turn: await text('turn-banner'),
     category: await text('category-badge'),
     board: await tid(page, 'board-players').innerText(),
-    cassettes: [await text('cassette-count-0'), await text('cassette-count-1')],
-    bet: (await tid(page, 'bet-placed').count()) > 0,
-    stage: await text('stage-label'),
+    doubleDip: [await text('double-dip-0'), await text('double-dip-1')],
   }
 }
 
 /**
  * Plays a scripted game and calls `at` at every screen the accessibility, touch and zoom tests check.
- * Anna (seat 0) guesses first. The die is scripted so the walk is the same every time.
+ * Anna (seat 0) guesses first. There is no die: the turns move by the DJ's judgement and the test
+ * control routes place the pieces.
  */
 export async function walkThrough(
   browser: Browser,
@@ -133,45 +131,40 @@ export async function walkThrough(
     await at('lobby', [a.page])
 
     await control(a.page, 'first', { seat: 0 })
-    await control(a.page, 'dice', { values: [1, 4, 2] })
     await b.page.goto('/')
     await tid(b.page, 'name-input').fill('Ben')
     await tid(b.page, 'code-input').fill(code)
     await tid(b.page, 'join-button').click()
 
-    // turn 1: Anna guesses, square 1 is Artist
-    await expect(tid(a.page, 'roll-button')).toBeVisible()
-    await expect(tid(b.page, 'turn-banner')).toBeVisible()
-    await at('roll', [a.page, b.page])
-    await tid(a.page, 'roll-button').click()
-    await expect(tid(a.page, 'bet-button')).toBeVisible()
-    await expect(tid(b.page, 'play-button')).toBeVisible()
-    await at('betting', [a.page, b.page])
-    await tid(a.page, 'bet-button').click()
-    await expect(tid(b.page, 'bet-placed')).toBeVisible()
-    await tid(b.page, 'play-button').click()
+    // turn 1: Anna guesses from Start. The clip is on at once.
     await expect(tid(a.page, 'listening')).toBeVisible()
-    await expect(tid(b.page, 'judge-correct')).toBeVisible()
+    await expect(tid(b.page, 'play-button')).toBeVisible()
+    await expect(tid(b.page, 'judge-both')).toBeVisible()
     await at('clip', [a.page, b.page])
-    await tid(b.page, 'judge-correct').click()
+    await tid(b.page, 'play-button').click()
+    await expect(tid(b.page, 'replay-button')).toBeVisible()
+    await tid(b.page, 'judge-both').click()
     await expect(tid(a.page, 'reveal-card')).toBeVisible()
     await expect(tid(b.page, 'reveal-card')).toBeVisible()
     await at('reveal', [a.page, b.page])
     await tid(a.page, 'continue-button').click()
 
-    // turn 2: Ben guesses, square 4 is a Gift box
-    await expect(tid(b.page, 'roll-button')).toBeVisible()
+    // turn 2: Ben guesses. "None correct" from square 3 ends on the Gift box (square 4).
+    await expect(tid(b.page, 'listening')).toBeVisible()
+    await control(a.page, 'position', { code, seat: 1, position: 3 })
     await control(a.page, 'card', { code, card: 'sleigh_boost' })
-    await tid(b.page, 'roll-button').click()
+    await tid(a.page, 'judge-none').click()
+    await expect(tid(a.page, 'reveal-card')).toBeVisible()
+    await tid(a.page, 'continue-button').click()
     await expect(tid(a.page, 'gift-card')).toBeVisible()
     await expect(tid(b.page, 'gift-card')).toBeVisible()
     await at('gift', [a.page, b.page])
     await tid(b.page, 'continue-button').click()
 
     // turn 3: Anna guesses and reaches the tree
-    await expect(tid(a.page, 'roll-button')).toBeVisible()
+    await expect(tid(a.page, 'listening')).toBeVisible()
     await control(a.page, 'position', { code, seat: 0, position: 28 })
-    await tid(a.page, 'roll-button').click()
+    await tid(b.page, 'judge-both').click()
     await expect(tid(a.page, 'winner')).toBeVisible()
     await expect(tid(b.page, 'winner')).toBeVisible()
     await at('game-over', [a.page, b.page])

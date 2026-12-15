@@ -1,7 +1,10 @@
 <script setup lang="ts">
+import { RULES } from '~/utils/rules'
+
 const g = useGame()
 const reduced = useReducedMotion()
 const card = computed(() => g.game.value?.gift_card ?? null)
+const steps = RULES.sleighBoost
 </script>
 
 <template>
@@ -14,7 +17,7 @@ const card = computed(() => g.game.value?.gift_card ?? null)
       <PresentArt class="size-14 shrink-0" />
       <div class="min-w-0">
         <h2 data-testid="gift-title" class="text-2xl text-secondary">{{ $t(`gift.cards.${card}.title`) }}</h2>
-        <p class="text-sm">{{ $t(`gift.cards.${card}.description`) }}</p>
+        <p class="text-sm">{{ $t(`gift.cards.${card}.description`, { steps }) }}</p>
       </div>
     </div>
     <UButton

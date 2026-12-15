@@ -1,47 +1,16 @@
 /** Types of the backend contract (backend/app/game/schema.py). */
 
-export type Category =
-  | 'artist'
-  | 'title'
-  | 'year'
-  | 'intro_sprint'
-  | 'christmas_bonus'
-  | 'blizzard'
-  | 'gift_box'
+export type Category = 'song' | 'christmas_bonus' | 'gift_box'
 
 export type SquareKind = Category | 'start' | 'tree'
 
-export type Phase =
-  | 'waiting'
-  | 'roll'
-  | 'blizzard_pick'
-  | 'betting'
-  | 'clip'
-  | 'reveal'
-  | 'gift'
-  | 'game_over'
+export type Phase = 'waiting' | 'clip' | 'reveal' | 'gift' | 'game_over'
 
-export type GiftCard =
-  | 'sleigh_boost'
-  | 'slippery_ice'
-  | 'swap_seats'
-  | 'mixtape_thief'
-  | 'snowed_in'
-  | 'double_dip'
-  | 'rewind'
+export type GiftCard = 'sleigh_boost' | 'double_dip' | 'encore'
 
-export type ActionName =
-  | 'roll'
-  | 'choose_category'
-  | 'bet'
-  | 'play'
-  | 'next_stage'
-  | 'judge'
-  | 'next_song'
-  | 'continue'
-  | 'rematch'
+export type ActionName = 'judge' | 'next_song' | 'continue' | 'rematch'
 
-export type JudgeResult = 'correct' | 'wrong' | 'exact' | 'within_one'
+export type JudgeResult = 'both' | 'one' | 'none'
 
 export interface PlayerView {
   seat: number
@@ -49,7 +18,6 @@ export interface PlayerView {
   connected: boolean
   position: number
   square_category: SquareKind
-  cassettes: number
   double_dip: boolean
 }
 
@@ -75,7 +43,6 @@ export interface MoveResult {
   steps: number
   start: number
   end: number
-  cassette_lost: boolean
 }
 
 export interface StateView {
@@ -87,12 +54,7 @@ export interface StateView {
   turn: number
   guesser: number | null
   dj: number | null
-  category: Category | null
   square_category: SquareKind | null
-  last_roll: number | null
-  stage: number | null
-  bet: boolean
-  blizzard_options: Category[] | null
   gift_card: GiftCard | null
   allowed_actions: ActionName[]
   judge_options: JudgeResult[]
@@ -101,7 +63,6 @@ export interface StateView {
   winner: number | null
   rematch: number[]
   notice: 'no_songs' | null
-  cassettes_enabled: boolean
 }
 
 export interface Seat {
@@ -112,11 +73,6 @@ export interface Seat {
 }
 
 export type ClientAction =
-  | { type: 'roll'; turn: number }
-  | { type: 'choose_category'; turn: number; category: Category }
-  | { type: 'bet'; turn: number; amount: 1 }
-  | { type: 'play'; turn: number }
-  | { type: 'next_stage'; turn: number }
   | { type: 'judge'; turn: number; result: JudgeResult }
   | { type: 'next_song'; turn: number }
   | { type: 'continue'; turn: number }

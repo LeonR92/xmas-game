@@ -1,13 +1,13 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { PAIRS, checkPairs, contrastRatio, parseThemes } from '../support/contrast'
+import { PAIRS, checkPairs, contrastRatio, luminance, parseThemes, resolveToken } from '../support/contrast'
 
 const css = readFileSync(new URL('../../app/assets/css/themes.css', import.meta.url), 'utf8')
 const themes = parseThemes(css)
 const REQUIRED = [
   ...Array.from({ length: 11 }, (_, i) => `primary-${[50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950][i]}`),
   ...Array.from({ length: 11 }, (_, i) => `secondary-${[50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950][i]}`),
-  'accent', 'surface', 'surface-raised', 'ink', 'ink-muted', 'success', 'danger', 'focus',
+  'accent', 'surface', 'surface-raised', 'ink', 'ink-muted', 'success', 'danger', 'focus', 'ground', 'road', 'road-edge', 'snow', 'roof',
 ]
 
 describe('theme tokens (T55)', () => {
@@ -23,6 +23,12 @@ describe('theme tokens (T55)', () => {
   it.each(['bordeaux', 'pine', 'candy', 'neon'])('%s meets WCAG 2.2 AA for every pair', (name) => {
     const failures = checkPairs(themes[name] ?? {}, PAIRS)
     expect(failures.map((f) => `${f.use}: ${f.fg} on ${f.bg} = ${f.ratio.toFixed(2)} (needs ${f.min})`)).toEqual([])
+  })
+
+  it('has a light snow ground in the Candy Cane theme (A2)', () => {
+    const t = themes.candy ?? {}
+    expect(luminance(resolveToken(t, 'ground'))).toBeGreaterThan(0.8)
+    expect(luminance(resolveToken(t, 'road'))).toBeGreaterThan(0.45)
   })
 
   it('computes known ratios', () => {

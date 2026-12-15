@@ -3,6 +3,8 @@ interface YTPlayer {
   playVideo(): void
   pauseVideo(): void
   cueVideoById(arg: { videoId: string }): void
+  loadVideoById(arg: { videoId: string; startSeconds: number }): void
+  getCurrentTime(): number
   getIframe(): HTMLIFrameElement
   destroy(): void
 }
@@ -33,7 +35,7 @@ const API_URL = 'https://www.youtube.com/iframe_api'
 const PLAYING = 1
 let apiPromise: Promise<void> | null = null
 
-function loadApi(): Promise<void> {
+export function loadYouTubeApi(): Promise<void> {
   if (window.YT?.Player) return Promise.resolve()
   apiPromise ??= new Promise<void>((resolve, reject) => {
     const previous = window.onYouTubeIframeAPIReady
@@ -97,7 +99,7 @@ export function useYouTubePlayer() {
   async function mount(container: HTMLElement, videoId: string) {
     currentVideo = videoId
     try {
-      await loadApi()
+      await loadYouTubeApi()
     } catch {
       errorCode.value = -1
       return

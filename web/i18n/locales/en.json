@@ -43,6 +43,37 @@
     },
     "close": "Close settings"
   },
+  "rules": {
+    "button": "Rules",
+    "title": "How to play",
+    "description": "A short guide to the game.",
+    "close": "Close",
+    "goal": {
+      "title": "The goal",
+      "text": "Be the first to reach the Christmas tree on square {tree}."
+    },
+    "roles": {
+      "title": "Guesser and DJ",
+      "guesser": "The guesser says the artist and the title of each song out loud.",
+      "dj": "The DJ plays the clip, decides how much was right and taps the result. The two players swap roles after every turn."
+    },
+    "scoring": {
+      "title": "Scoring",
+      "intro": "The guesser moves forward after every song:",
+      "both": "Both correct: {steps} square | Both correct: {steps} squares",
+      "one": "One correct: {steps} square | One correct: {steps} squares",
+      "none": "None correct: {steps} square | None correct: {steps} squares",
+      "christmas": "Christmas bonus square: {steps} extra square for both or one correct | Christmas bonus square: {steps} extra squares for both or one correct"
+    },
+    "gift": {
+      "title": "Gift box and gift cards",
+      "intro": "When your move ends on a Gift box, you open a gift card after the song is revealed. Moving past a Gift box does nothing. The deck has three cards:"
+    },
+    "win": {
+      "title": "Winning",
+      "text": "Whoever reaches square {tree} first wins. A move that would go further stops on the tree."
+    }
+  },
   "connection": {
     "connecting": "Connecting to the game…",
     "reconnecting": "Connection lost. Reconnecting…",
@@ -72,24 +103,15 @@
     "djHint": "You play the clip and judge."
   },
   "categories": {
-    "artist": "Artist",
-    "title": "Title",
-    "year": "Year",
-    "intro_sprint": "Intro sprint",
+    "song": "Song",
     "christmas_bonus": "Christmas bonus",
-    "blizzard": "Blizzard",
     "gift_box": "Gift box",
     "start": "Start",
     "tree": "Christmas tree"
   },
   "categoryHelp": {
-    "artist": "Name the artist.",
-    "title": "Name the song title.",
-    "year": "Name the year the song came out.",
-    "intro_sprint": "Name the song from the first seconds.",
-    "christmas_bonus": "Name the Christmas song. A correct answer gives 1 extra square.",
-    "blizzard": "The DJ picks the category.",
-    "gift_box": "You get a gift card."
+    "song": "Name the artist and the title.",
+    "christmas_bonus": "A Christmas song. Both or one correct gives {steps} extra square."
   },
   "board": {
     "title": "The village road",
@@ -100,47 +122,33 @@
     "treeLabel": "Christmas tree with a star at square 30",
     "presentLabel": "Gift box",
     "sleighLabel": "{name}'s sleigh",
-    "reindeerLabel": "{name}'s reindeer"
+    "reindeerLabel": "{name}'s reindeer",
+    "hide": "Hide board",
+    "show": "Show board"
   },
   "game": {
     "turn": "Turn {turn}",
     "guessing": "{name} is guessing",
     "role": "You are the",
-    "roll": "Roll the die",
-    "rolling": "Rolling…",
-    "waitingForRoll": "Waiting for {name} to roll the die.",
-    "lastRoll": "Rolled {roll}",
-    "cassettes": "Cassettes",
-    "cassetteCount": "{name} has {count} cassettes",
-    "bet": "Bet a cassette",
-    "betHint": "A correct answer doubles the move. A wrong answer costs the cassette.",
-    "betPlaced": "Cassette bet placed",
-    "waitForDj": "Waiting for {name} to start the clip.",
-    "blizzardWait": "Blizzard! {name} picks the category.",
-    "blizzardPick": "Blizzard! Pick the category",
-    "blizzardHint": "The guesser lands on a Blizzard square. You decide what they must guess.",
-    "doubleDip": "Double dip is active",
+    "doubleDip": "Double dip",
     "sending": "Sending…",
     "continue": "Continue",
     "nextTurn": "Next turn",
-    "actions": "Your action"
+    "actions": "Your action",
+    "players": "Players"
   },
   "listening": {
     "title": "Listening",
-    "hint": "Say your answer out loud. {name} judges it.",
-    "stage": "Stage {stage} of {total}"
+    "hint": "Say your answer out loud. {name} judges it."
   },
   "deck": {
     "title": "Cassette deck",
     "play": "Play",
     "replay": "Replay",
-    "nextStage": "Next stage",
-    "stage": "Stage {stage} of {total}",
     "peek": "Peek at the song",
     "hidePeek": "Hide the song",
     "judge": "Judge the answer",
     "judgeHint": "{name} says the answer out loud.",
-    "betPlaced": "{name} bet a cassette",
     "trouble": "Song does not play?",
     "playerError": "YouTube could not play this song.",
     "fallback": "Open in YouTube Music",
@@ -150,10 +158,9 @@
     "clipLength": "Clip: {seconds} seconds"
   },
   "judge": {
-    "correct": "Correct",
-    "wrong": "Wrong",
-    "exact": "Exact year",
-    "within_one": "Within 1 year"
+    "both": "Both correct",
+    "one": "One correct",
+    "none": "None correct"
   },
   "reveal": {
     "title": "The song was",
@@ -161,13 +168,11 @@
     "year": "Year",
     "moved": "{name} moves 1 square: {start} to {end}. | {name} moves {steps} squares: {start} to {end}.",
     "stays": "{name} stays on square {end}.",
-    "cassetteLost": "The bet cassette is gone.",
     "doubled": "Doubled!",
     "results": {
-      "correct": "Correct",
-      "wrong": "Wrong",
-      "exact": "Exact year",
-      "within_one": "Within 1 year"
+      "both": "Both correct",
+      "one": "One correct",
+      "none": "None correct"
     }
   },
   "gift": {
@@ -176,31 +181,15 @@
     "cards": {
       "sleigh_boost": {
         "title": "Sleigh boost",
-        "description": "The sleigh speeds ahead: move 2 squares forward."
-      },
-      "slippery_ice": {
-        "title": "Slippery ice",
-        "description": "Slide back 2 squares. Never below Start."
-      },
-      "swap_seats": {
-        "title": "Swap seats",
-        "description": "Both players swap places on the board."
-      },
-      "mixtape_thief": {
-        "title": "Mixtape thief",
-        "description": "Take 1 cassette from the other player."
-      },
-      "snowed_in": {
-        "title": "Snowed in",
-        "description": "The other player misses the next turn. The same guesser plays again."
+        "description": "The sleigh speeds ahead: move {steps} squares forward."
       },
       "double_dip": {
         "title": "Double dip",
-        "description": "The next correct answer moves double."
+        "description": "Your next answer with both or one correct moves double."
       },
-      "rewind": {
-        "title": "Rewind",
-        "description": "One more try on the last missed song. No missed song? Move 1 square."
+      "encore": {
+        "title": "Encore",
+        "description": "You play the next turn again and the DJ stays the DJ."
       }
     }
   },
@@ -216,17 +205,64 @@
     "no_songs": "No songs left for this turn. The turn passes."
   },
   "announce": {
-    "yourTurn": "Your turn. Roll the die.",
-    "turnOf": "{name} is guessing. You are the DJ.",
-    "category": "Rolled {roll}. Category: {category}.",
-    "blizzardGuesser": "Blizzard! {name} picks the category.",
-    "blizzardDj": "Blizzard! Pick the category.",
-    "clipStarted": "The clip is playing. Listen closely.",
-    "clipDj": "The clip is on. Judge the answer when you are ready.",
+    "yourTurn": "Your turn. Listen to the clip, then say the artist and the title out loud.",
+    "turnOf": "{name} is guessing. You are the DJ. Play the clip and judge the answer.",
     "gift": "Gift card: {title}. {description}",
     "reveal": "{title} by {artist}, {year}. {result}",
     "gameOver": "Game over. {name} wins!",
     "peerOffline": "{name} went offline.",
     "peerOnline": "{name} is back."
+  },
+  "review": {
+    "title": "Song review",
+    "hint": "Only for the person who checks the songs.",
+    "passphrase": "Passphrase",
+    "login": "Log in",
+    "logout": "Log out",
+    "errors": {
+      "wrong": "Wrong passphrase",
+      "wait": "Too many tries. Wait one minute and try again.",
+      "off": "The review is switched off on this server.",
+      "start_invalid": "Enter whole seconds, 0 or more."
+    },
+    "statuses": {
+      "needs_check": "Needs check",
+      "unreviewed": "Not reviewed",
+      "broken": "Broken",
+      "good": "Good"
+    },
+    "values": {
+      "low": "low",
+      "high": "high"
+    },
+    "reasons": {
+      "yearMismatch": "Year: list {list}, MusicBrainz {mb}",
+      "confidence": "Match confidence: {value}",
+      "embed": "Embedding: {value}",
+      "playTest": "Play test: {value}",
+      "flags": "Flags: {value}"
+    },
+    "summaryLabel": "Songs by status",
+    "total": "{count} songs",
+    "filters": "Filters",
+    "filterAll": "All",
+    "search": "Search artist or title",
+    "loading": "Loading songs…",
+    "loadError": "The songs could not be loaded.",
+    "retry": "Try again",
+    "empty": "No songs match.",
+    "play": "Play",
+    "good": "Good",
+    "broken": "Broken",
+    "editStart": "Edit start time",
+    "startLabel": "Start time in seconds",
+    "useTime": "Use current playback time",
+    "saveStart": "Save",
+    "start": "start {seconds} s",
+    "nowPlaying": "Now playing: {title}",
+    "paging": "Pages",
+    "prev": "Previous",
+    "next": "Next",
+    "pageInfo": "{from} to {to} of {total}"
   }
 }

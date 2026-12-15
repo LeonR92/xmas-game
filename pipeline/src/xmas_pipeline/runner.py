@@ -4,7 +4,7 @@ import copy
 from collections.abc import Callable, Sequence
 
 from xmas_pipeline.config import PipelineConfig
-from xmas_pipeline.decisions import compute_flags, song_key
+from xmas_pipeline.decisions import compute_flags, needs_human_check, song_key
 from xmas_pipeline.models import RunResult
 from xmas_pipeline.protocols import Services
 from xmas_pipeline.report import build_report, flagged_songs
@@ -48,7 +48,7 @@ def run_pipeline(
             entry = state.get(song_key(song["artist"], song["title"]))
             if entry is not None:
                 entry["flags"] = compute_flags(entry)
-                entry["needs_check"] = bool(entry["flags"])
+                entry["needs_check"] = needs_human_check(entry["flags"])
         save_state(config.state_path, state)
         if songs != original_songs:
             save_songs(config.songs_path, songs)

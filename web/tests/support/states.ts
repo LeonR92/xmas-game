@@ -11,38 +11,30 @@ export const SONG = {
   clip_duration_seconds: 30,
 }
 
-type Phase = StateView['phase']
-
-export function player(seat: number, name: string, position = 0, square: SquareKind = 'start', cassettes = 3): PlayerView {
-  return { seat, name, connected: true, position, square_category: square, cassettes, double_dip: false }
+export function player(seat: number, name: string, position = 0, square: SquareKind = 'start'): PlayerView {
+  return { seat, name, connected: true, position, square_category: square, double_dip: false }
 }
 
-/** The state the server sends to one seat. Anna is seat 0, Ben is seat 1. */
+/** The state the server sends to one seat. Anna is seat 0, Ben is seat 1. The turn starts on the clip. */
 export function makeState(over: Partial<StateView> = {}): StateView {
   const base: StateView = {
     type: 'state',
     code: 'ABCD',
     you: { seat: 0, role: 'guesser' },
     players: [player(0, 'Anna'), player(1, 'Ben')],
-    phase: 'roll',
+    phase: 'clip',
     turn: 1,
     guesser: 0,
     dj: 1,
-    category: null,
-    square_category: null,
-    last_roll: null,
-    stage: null,
-    bet: false,
-    blizzard_options: null,
+    square_category: 'start',
     gift_card: null,
-    allowed_actions: ['roll'],
+    allowed_actions: [],
     judge_options: [],
     song: null,
     result: null,
     winner: null,
     rematch: [],
     notice: null,
-    cassettes_enabled: true,
   }
   return { ...base, ...over }
 }
@@ -57,40 +49,28 @@ export const lobbyState = (players = 1): StateView =>
     turn: 0,
     guesser: null,
     dj: null,
+    square_category: null,
     allowed_actions: [],
     you: { seat: 0, role: null },
-    players: [player(0, 'Anna', 0, 'start', 0), ...(players > 1 ? [player(1, 'Ben', 0, 'start', 0)] : [])],
+    players: [player(0, 'Anna'), ...(players > 1 ? [player(1, 'Ben')] : [])],
   })
 
-export const rollGuesser = () => makeState()
-export const rollDj = () => asDj(makeState({ allowed_actions: [] }))
-
-export function betting(role: 'guesser' | 'dj', over: Partial<StateView> = {}): StateView {
-  const players = [player(0, 'Anna', 3, 'artist'), player(1, 'Ben')]
+/** The clip phase of a turn on a Song square. The guesser has no song data and no control (R5). */
+export function clip(role: 'guesser' | 'dj', over: Partial<StateView> = {}): StateView {
   const guesser = makeState({
-    phase: 'betting',
-    category: 'artist',
-    square_category: 'artist',
-    last_roll: 3,
-    players,
-    allowed_actions: ['bet'],
+    phase: 'clip',
+    square_category: 'song',
+    players: [player(0, 'Anna', 3, 'song'), player(1, 'Ben')],
     ...over,
   })
   return role === 'guesser'
     ? guesser
-    : asDj({ ...guesser, allowed_actions: ['play'], song: guesser.song ?? { ...SONG } })
-}
-
-export function clip(role: 'guesser' | 'dj', over: Partial<StateView> = {}): StateView {
-  const base = betting(role, over)
-  return {
-    ...base,
-    phase: 'clip' as Phase,
-    allowed_actions:
-      role === 'guesser' ? [] : (over.allowed_actions ?? ['judge', 'next_song']),
-    judge_options: role === 'guesser' ? [] : (over.judge_options ?? ['correct', 'wrong']),
-    ...over,
-  }
+    : asDj({
+        ...guesser,
+        allowed_actions: over.allowed_actions ?? ['judge', 'next_song'],
+        judge_options: over.judge_options ?? ['both', 'one', 'none'],
+        song: over.song ?? { ...SONG },
+      })
 }
 
 export function reveal(role: 'guesser' | 'dj', over: Partial<StateView> = {}): StateView {
@@ -104,7 +84,7 @@ export function reveal(role: 'guesser' | 'dj', over: Partial<StateView> = {}): S
       role === 'guesser'
         ? { title: SONG.title, artist: SONG.artist, year: SONG.year }
         : { ...SONG },
-    result: { result: 'correct', steps: 2, start: 3, end: 5, cassette_lost: false },
+    result: { result: 'both', steps: 3, start: 3, end: 6 },
     ...over,
   }
 }

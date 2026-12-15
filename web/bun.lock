@@ -6,9 +6,11 @@
       "name": "xmas-game-web",
       "dependencies": {
         "@fontsource-variable/nunito": "^5.3.1",
+        "@fontsource/baloo-2": "^5.3.1",
         "@fontsource/berkshire-swash": "^5.3.1",
-        "@fontsource/mountains-of-christmas": "^5.3.1",
+        "@fontsource/playfair-display": "^5.3.1",
         "@fontsource/press-start-2p": "^5.3.1",
+        "@fontsource/righteous": "^5.3.1",
         "@iconify-json/heroicons": "^1.2.3",
         "@nuxt/ui": "^4.13.2",
         "@nuxtjs/i18n": "^10.8.0",
@@ -208,11 +210,15 @@
 
     "@fontsource-variable/nunito": ["@fontsource-variable/nunito@5.3.1", "", {}, "sha512-u19JtI1Qw2Hn0875WF1a3ggiLj+hy5pgS+/JDuYOh/YpzK9cOa4M+DyIWXveA23BMaPKXzacelgz7RSswOXjPQ=="],
 
+    "@fontsource/baloo-2": ["@fontsource/baloo-2@5.3.1", "", {}, "sha512-2rhPp7Ael9UFdXDTN5jTXfc4EiLUSzR6XsTBlE4o5n500mzcgb+BOVN9O7w7cx4I9mPg3+K3eVYbCEJJoQZRLA=="],
+
     "@fontsource/berkshire-swash": ["@fontsource/berkshire-swash@5.3.1", "", {}, "sha512-3eQplt7TIrc4UKjYGoVjSb8awpvGUva1aYCBmrWa9bJSycS+ZZ3Zkgar7+bySG6UWwKy/EQr3eRSJ7WipyTjrw=="],
 
-    "@fontsource/mountains-of-christmas": ["@fontsource/mountains-of-christmas@5.3.1", "", {}, "sha512-+fO+4fcDd0qTcVAl8h7oTBVoP7nHa4YIixe0Qv8aDn3GW9sFDFxnQNY1R/rmxHs4ylYlkhwGH6Htg6yYITLt0Q=="],
+    "@fontsource/playfair-display": ["@fontsource/playfair-display@5.3.1", "", {}, "sha512-PiMKXAJBm2zIICOFnOMVF/RR4i3ebwyrS/YSMq6w1qLEkQchKAJjHuDG73ikB0VPQ5yZk/h2K6tUxX+oFrubiQ=="],
 
     "@fontsource/press-start-2p": ["@fontsource/press-start-2p@5.3.1", "", {}, "sha512-dyMnUtvCuQsIDrPk77UkTeqzw2YO+7wsmOJcxaGlf3s1WQ6WDXqVO3SBpkBfZZLvUtegLAKkbRoMyUZK7g+OSA=="],
+
+    "@fontsource/righteous": ["@fontsource/righteous@5.3.1", "", {}, "sha512-fVbPFYEW2YjmaV2x87wdT42JaC1247ok3FAEi6SiXpJJh32N5gAMIbLQp1ML5wk/4ocmMCychUr9Ht4bFTKSOA=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 

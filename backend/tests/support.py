@@ -20,7 +20,6 @@ from starlette.testclient import WebSocketTestSession
 
 import app.songs.models as song_models
 from app.core.db import Base
-from app.game import rules
 from app.songs import service_layer as songs_service
 
 FIXTURE_SONGS: list[dict[str, Any]] = [
@@ -114,19 +113,6 @@ def write_songs_file(path: Path, songs: list[dict[str, Any]] | None = None) -> P
     return path
 
 
-class ScriptedRandom(random.Random):
-    """Seeded random whose die can be scripted: queue values in `dice`."""
-
-    def __init__(self, seed: int = 0) -> None:
-        super().__init__(seed)
-        self.dice: list[int] = []
-
-    def randint(self, a: int, b: int) -> int:
-        if (a, b) == (1, 6) and self.dice:
-            return self.dice.pop(0)
-        return super().randint(a, b)
-
-
 @dataclass
 class FakeClock:
     now: float = 1_000_000.0
@@ -179,7 +165,7 @@ def assert_no_song_data(view: dict[str, Any]) -> None:
 class Table:
     """Two devices around one room, driven through the real HTTP and WebSocket routes."""
 
-    def __init__(self, client: TestClient, app: FastAPI, rng: ScriptedRandom) -> None:
+    def __init__(self, client: TestClient, app: FastAPI, rng: random.Random) -> None:
         self.client = client
         self.app = app
         self.rng = rng
@@ -304,42 +290,55 @@ class Table:
             self.assert_quiet(connected)
 
     # ---- turn drivers -------------------------------------------------------------------
-    def roll_to(self, category: str, seat: int | None = None) -> dict[str, Any]:
-        """Place the guesser just before the first square of `category` and roll a 1."""
-        board = rules.build_board()
-        index = board.index(category)
-        guesser = self.guesser if seat is None else seat
-        self.game.players[guesser].position = index - 1
-        self.rng.dice.append(1)
-        return self.send(guesser, "roll")
+    def turn_at(self, position: int) -> dict[str, Any]:
+        """Restart the current turn with the guesser standing on `position`.
 
-    def start_challenge(self, category: str) -> dict[str, Any]:
-        reply = self.roll_to(category)
-        assert reply["type"] == "state", reply
-        assert self.game.turn.phase == "betting", reply
-        return reply
+        The turn starts again from that square: a new song is drawn and the phase is the clip.
+        """
+        game = self.game
+        game.players[self.guesser].position = position
+        games = self.app.state.games
+        portal = self.client.portal
+        assert portal is not None
+        portal.call(games.begin_turn, game, game.turn.number, self.guesser)
+        portal.call(games.broadcast, self.room)
+        for seat, socket in self.sockets.items():
+            self.views[seat] = socket.receive_json()
+        return self.views[self.guesser]
 
-    def play_and_judge(self, result: str) -> dict[str, Any]:
-        assert self.send(self.dj, "play")["type"] == "state"
+    def judge(self, result: str) -> dict[str, Any]:
         return self.send(self.dj, "judge", result=result)
 
     def finish_turn(self) -> dict[str, Any]:
         return self.send(self.dj, "continue")
 
-    def play_turn(self, category: str = "artist", result: str = "wrong") -> None:
-        self.start_challenge(category)
-        reply = self.play_and_judge(result)
+    def play_turn(self, result: str = "none", position: int | None = None) -> None:
+        """Judge the current turn (optionally restarted on `position`) and continue."""
+        if position is not None:
+            self.turn_at(position)
+        reply = self.judge(result)
         assert reply["type"] == "state", reply
-        self.finish_turn()
+        reply = self.finish_turn()
+        assert reply["type"] == "state", reply
+
+    def force_card(self, card: str) -> None:
+        deck = self.game.deck
+        if card in deck:
+            deck.remove(card)
+        deck.insert(0, card)
 
     def land_on_gift(self, card: str | None = None) -> dict[str, Any]:
-        """Roll the guesser onto a Gift box square, optionally forcing the card."""
+        """Answer onto the Gift box on square 4 and continue past the reveal.
+
+        Returns the state with the opened card. The guesser starts on square 3, a plain Song
+        square, and "none" moves exactly 1 square, with or without Double dip.
+        """
         if card is not None:
-            deck = self.game.deck
-            if card in deck:
-                deck.remove(card)
-            deck.insert(0, card)
-        return self.roll_to("gift_box")
+            self.force_card(card)
+        self.turn_at(3)
+        assert self.judge("none")["type"] == "state"
+        assert self.game.turn.phase == "reveal"
+        return self.finish_turn()
 
     def set_status(self, title: str, status: str) -> None:
         async def run() -> None:

@@ -77,8 +77,11 @@ def test_t35_years_match_mismatch_missing_and_error(tmp_path: Path) -> None:
     assert state["C|No Result"]["year_status"] == "not_verified"
     assert state["D|Broken Service"]["year_status"] == "error"
     assert state["A|Fine Song"]["needs_check"] is False
-    assert state["B|Off By One"]["needs_check"] is True
-    assert state["D|Broken Service"]["needs_check"] is True
+    # Year results are notes for Claude to reconcile, not a human check (user decision D21).
+    assert state["B|Off By One"]["needs_check"] is False
+    assert state["C|No Result"]["needs_check"] is False
+    assert state["D|Broken Service"]["needs_check"] is False
+    assert state["B|Off By One"]["flags"] == ["year_mismatch"]
     assert state["A|Fine Song"]["mb_length_seconds"] == 200
 
     report = read_report(config)

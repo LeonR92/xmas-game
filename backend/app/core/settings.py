@@ -10,6 +10,9 @@ class Settings(BaseSettings):
 
     database_url: str = "sqlite+aiosqlite:///./data/xmas.db"
     songs_seed_path: Path | None = None
-    cassettes_enabled: bool = True
+    pipeline_state_path: Path | None = None
+    admin_passphrase: str | None = None
+    review_max_wrong_tries: int = 5
+    review_window_seconds: float = 60.0
     room_ttl_seconds: int = 24 * 60 * 60
     ws_hello_timeout_seconds: float = 10.0

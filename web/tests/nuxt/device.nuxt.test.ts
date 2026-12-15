@@ -2,10 +2,11 @@ import { describe, expect, it, vi } from 'vitest'
 import { clearNuxtState } from '#app'
 import { useFormat } from '~/composables/useFormat'
 import { byId, mountApp, openGame, push, settle, t } from '../support/harness'
-import { betting, clip, makeState, reveal, rollGuesser } from '../support/states'
+import { clip, makeState, reveal } from '../support/states'
 import { useAnnouncer } from '#imports'
 import { useLanguage } from '~/composables/useLanguage'
 import { useTheme } from '~/composables/useTheme'
+import { RULES } from '~/utils/rules'
 
 function setVisibility(state: 'visible' | 'hidden') {
   Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => state })
@@ -32,7 +33,7 @@ describe('Wake Lock (T49, R15 device behavior, G31)', () => {
     const lock = sentinel()
     const request = vi.fn().mockResolvedValue(lock)
     installWakeLock(request)
-    await openGame(rollGuesser())
+    await openGame(clip('guesser'))
     expect(request).toHaveBeenCalledWith('screen')
   })
 
@@ -41,7 +42,7 @@ describe('Wake Lock (T49, R15 device behavior, G31)', () => {
     const second = sentinel()
     const request = vi.fn().mockResolvedValueOnce(first).mockResolvedValueOnce(second)
     installWakeLock(request)
-    await openGame(rollGuesser())
+    await openGame(clip('guesser'))
     setVisibility('hidden')
     await settle()
     expect(first.release).toHaveBeenCalled()
@@ -54,7 +55,7 @@ describe('Wake Lock (T49, R15 device behavior, G31)', () => {
     const lock = sentinel()
     const request = vi.fn().mockResolvedValue(lock)
     installWakeLock(request)
-    const { socket } = await openGame(rollGuesser())
+    const { socket } = await openGame(clip('guesser'))
     await push(socket, makeState({ phase: 'game_over', winner: 0, allowed_actions: ['rematch'] }))
     expect(lock.release).toHaveBeenCalled()
     setVisibility('visible')
@@ -64,15 +65,15 @@ describe('Wake Lock (T49, R15 device behavior, G31)', () => {
 
   it('does not crash when the request is rejected', async () => {
     installWakeLock(vi.fn().mockRejectedValue(new DOMException('denied', 'NotAllowedError')))
-    const { wrapper } = await openGame(rollGuesser())
+    const { wrapper } = await openGame(clip('guesser'))
     await settle()
-    expect(byId(wrapper, 'roll-button').exists()).toBe(true)
+    expect(byId(wrapper, 'listening').exists()).toBe(true)
   })
 
   it('does not crash when the API is not supported', async () => {
     Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: undefined })
-    const { wrapper } = await openGame(rollGuesser())
-    expect(byId(wrapper, 'roll-button').exists()).toBe(true)
+    const { wrapper } = await openGame(clip('guesser'))
+    expect(byId(wrapper, 'listening').exists()).toBe(true)
   })
 
   it('does not request the lock in the lobby', async () => {
@@ -183,7 +184,7 @@ describe('languages (T56, T57, R19)', () => {
   })
 })
 
-describe('live region announcements (T61, R20)', () => {
+describe('live region announcements (T61, T82, R20)', () => {
   const said = () => useAnnouncer().message.value
 
   it('has a polite live region in the app', async () => {
@@ -194,38 +195,40 @@ describe('live region announcements (T61, R20)', () => {
   })
 
   it('announces the turn change to guesser and DJ', async () => {
-    const { socket, wrapper } = await openGame(rollGuesser())
-    expect(said()).toContain(t('announce.yourTurn'))
+    const { socket, wrapper } = await openGame(clip('guesser'))
+    expect(said()).toBe(t('announce.yourTurn'))
     await push(socket, makeState({ turn: 2, guesser: 1, dj: 0, you: { seat: 0, role: 'dj' }, allowed_actions: [] }))
     expect(said()).toContain('Ben')
+    expect(said()).toContain(t('announce.turnOf').replace('{name}', 'Ben'))
     expect(byId(wrapper, 'live-region').text()).toBe(said())
   })
 
   it('does not repeat the announcement when the same state arrives again', async () => {
-    const { socket } = await openGame(rollGuesser())
+    const { socket } = await openGame(clip('guesser'))
     useAnnouncer().message.value = ''
-    await push(socket, rollGuesser())
+    await push(socket, clip('guesser'))
     expect(said()).toBe('')
   })
 
-  it('announces the clip start without song data to the guesser', async () => {
-    const { socket } = await openGame(betting('guesser'))
-    await push(socket, clip('guesser'))
-    expect(said()).toBe(t('announce.clipStarted'))
-    for (const secret of ['Africa', 'Toto', '1982']) expect(said()).not.toContain(secret)
+  it('announces the turn without song data on both devices', async () => {
+    for (const role of ['guesser', 'dj'] as const) {
+      await openGame(clip(role))
+      for (const secret of ['Africa', 'Toto', '1982']) expect(said()).not.toContain(secret)
+    }
   })
 
-  it('announces the clip on the DJ device without song data', async () => {
-    const { socket } = await openGame(betting('dj'))
-    await push(socket, clip('dj'))
-    expect(said()).not.toContain('Africa')
-    expect(said()).not.toContain('Toto')
+  it('announces the gift card with its title and text (G11)', async () => {
+    const { socket } = await openGame(clip('guesser'))
+    await push(socket, makeState({ phase: 'gift', gift_card: 'encore', allowed_actions: ['continue'] }))
+    expect(said()).toContain(t('gift.cards.encore.title'))
+    expect(said()).toContain(t('gift.cards.encore.description'))
   })
 
-  it('announces the gift card', async () => {
-    const { socket } = await openGame(rollGuesser())
+  it('announces the sleigh boost text with the number from the rules constant', async () => {
+    const { socket } = await openGame(clip('guesser'))
     await push(socket, makeState({ phase: 'gift', gift_card: 'sleigh_boost', allowed_actions: ['continue'] }))
     expect(said()).toContain(t('gift.cards.sleigh_boost.title'))
+    expect(said()).toContain(String(RULES.sleighBoost))
   })
 
   it('announces the reveal with the song for both players', async () => {
@@ -234,5 +237,6 @@ describe('live region announcements (T61, R20)', () => {
     expect(said()).toContain('Africa')
     expect(said()).toContain('Toto')
     expect(said()).toContain('1982')
+    expect(said()).toContain(t('reveal.results.both'))
   })
 })

@@ -1,4 +1,4 @@
-"""R3, R4, R5, R7 to R12 through the real WebSocket routes."""
+"""A3 turns, judging and movement through the real WebSocket routes (T69 to T80, T11, T12)."""
 
 from __future__ import annotations
 
@@ -15,9 +15,17 @@ from tests.support import (
 )
 
 BOARD = rules.build_board()
+REMOVED_VIEW_KEYS = {
+    "last_roll",
+    "category",
+    "stage",
+    "bet",
+    "blizzard_options",
+    "cassettes_enabled",
+}
 
 
-# ---- R3 turns and roles ---------------------------------------------------------------
+# ---- R3 turns and roles -----------------------------------------------------------------
 
 
 def test_first_guesser_comes_from_the_seed(make_table: TableFactory) -> None:
@@ -37,36 +45,30 @@ def test_first_guesser_comes_from_the_seed(make_table: TableFactory) -> None:
 
 
 def test_roles_alternate_every_turn(table: Table) -> None:
+    """T11"""
     seen = []
     for _ in range(3):
         seen.append(table.guesser)
-        table.play_turn("artist", "wrong")
+        table.play_turn("none")
         assert table.views[0]["turn"] == table.game.turn.number
     assert seen[1] == 1 - seen[0]
     assert seen[2] == seen[0]
 
 
 def test_wrong_role_actions_are_refused(table: Table) -> None:
+    """T12"""
     guesser, dj = table.guesser, table.dj
-    table.assert_refused(dj, "roll", "wrong_role")
-    table.roll_to("artist")
-    table.assert_refused(dj, "bet", "wrong_role")
-    table.assert_refused(guesser, "play", "wrong_role")
-    table.assert_refused(guesser, "judge", "wrong_role", result="correct")
-    table.send(guesser, "bet")
-    table.send(dj, "play")
-    table.assert_refused(guesser, "judge", "wrong_role", result="correct")
+    table.assert_refused(guesser, "judge", "wrong_role", result="both")
     table.assert_refused(guesser, "next_song", "wrong_role")
+    table.assert_refused(dj, "rematch", "wrong_phase")
 
 
 def test_actions_need_the_current_turn_and_phase(table: Table) -> None:
-    guesser, dj = table.guesser, table.dj
-    table.assert_refused(guesser, "roll", "stale_turn", turn=99)
-    table.roll_to("artist")
-    table.assert_refused(guesser, "roll", "wrong_phase")  # repeated roll has no effect
-    table.assert_refused(dj, "judge", "wrong_phase", result="correct")  # clip not played yet
-    table.send(dj, "play")
-    table.send(dj, "judge", result="wrong")
+    dj = table.dj
+    table.assert_refused(dj, "judge", "stale_turn", turn=99, result="both")
+    table.assert_refused(dj, "continue", "wrong_phase")  # nothing to continue before the judge
+    table.judge("none")
+    table.assert_refused(dj, "judge", "wrong_phase", result="both")  # repeated judge has no effect
     table.finish_turn()
     table.assert_refused(dj, "continue", "stale_turn", turn=1)  # repeated continue
 
@@ -79,19 +81,156 @@ def test_malformed_messages_are_refused(table: Table) -> None:
     table.assert_quiet(1)
 
 
-# ---- R4 board and die -----------------------------------------------------------------
+# ---- T69 the turn goes straight to the clip ---------------------------------------------
 
 
-@pytest.mark.parametrize("die", [1, 6])
-def test_roll_moves_and_sets_the_category(table: Table, die: int) -> None:
-    guesser = table.guesser
-    table.rng.dice.append(die)
-    reply = table.send(guesser, "roll")
-    assert reply["last_roll"] == die
-    assert table.position(guesser) == die
-    assert reply["square_category"] == BOARD[die]
-    assert table.views[1 - guesser]["last_roll"] == die
-    assert [p["position"] for p in reply["players"]][guesser] == die
+@pytest.mark.parametrize(
+    ("position", "square"),
+    [(0, "start"), (1, "song"), (4, "gift_box"), (7, "christmas_bonus")],
+)
+def test_a_turn_starts_with_the_clip_on_every_kind_of_square(
+    table: Table, position: int, square: str
+) -> None:
+    """T69: no die, no roll, no category pick, no bet."""
+    guesser, dj = table.guesser, table.dj
+    reply = table.turn_at(position)
+    assert reply["phase"] == "clip"
+    assert reply["square_category"] == square
+    assert table.views[dj]["allowed_actions"] == ["judge", "next_song"]
+    assert table.views[guesser]["allowed_actions"] == []
+    for view in table.views.values():
+        assert not REMOVED_VIEW_KEYS & set(view)
+        assert all("cassettes" not in player for player in view["players"])
+
+
+def test_a_new_game_starts_on_the_clip_of_turn_one(table: Table) -> None:
+    """T69"""
+    for seat in (0, 1):
+        assert table.views[seat]["phase"] == "clip"
+        assert table.views[seat]["turn"] == 1
+        assert [p["position"] for p in table.views[seat]["players"]] == [0, 0]
+    assert table.views[table.dj]["song"]["title"] in NORMAL_TITLES
+
+
+# ---- T73, T78 judge options and refused results -----------------------------------------
+
+
+def test_the_dj_gets_three_options_and_the_guesser_none(table: Table) -> None:
+    """T73 (backend part)"""
+    assert table.views[table.dj]["judge_options"] == ["both", "one", "none"]
+    assert table.views[table.guesser]["judge_options"] == []
+
+
+@pytest.mark.parametrize("result", ["correct", "wrong", "exact", "within_one", "bogus", ""])
+def test_old_and_unknown_results_are_refused(table: Table, result: str) -> None:
+    """T78"""
+    table.assert_refused(table.dj, "judge", "invalid_result", result=result)
+
+
+def test_the_guesser_cannot_judge_and_the_turn_must_match(table: Table) -> None:
+    """T78"""
+    table.assert_refused(table.guesser, "judge", "wrong_role", result="both")
+    table.assert_refused(table.dj, "judge", "stale_turn", turn=2, result="both")
+
+
+# ---- T77 old message types ---------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("type", "fields"),
+    [
+        ("roll", {}),
+        ("choose_category", {"category": "title"}),
+        ("bet", {"amount": 1}),
+        ("next_stage", {}),
+        ("play", {}),
+    ],
+)
+def test_old_message_types_are_refused_with_the_error_event(
+    table: Table, type: str, fields: dict[str, object]
+) -> None:
+    """T77: the connection stays open, the state and the broadcast do not change."""
+    for seat in (table.guesser, table.dj):
+        table.assert_refused(seat, type, "invalid_message", **fields)
+
+
+# ---- T74, T75 judging and movement -------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("result", "end"),
+    [("both", 8), ("one", 7), ("none", 6)],
+)
+def test_judge_on_square_5_moves_three_two_one_and_swaps_roles(
+    table: Table, result: str, end: int
+) -> None:
+    """T74"""
+    guesser, dj = table.guesser, table.dj
+    table.turn_at(5)
+    reply = table.judge(result)
+    assert reply["type"] == "state"
+    assert reply["phase"] == "reveal"
+    assert reply["result"]["result"] == result
+    assert reply["result"]["steps"] == end - 5
+    assert reply["result"]["start"] == 5
+    assert reply["result"]["end"] == end
+    assert table.position(guesser) == end
+    assert [p["position"] for p in reply["players"]][guesser] == end
+    reply = table.finish_turn()
+    assert reply["turn"] == 2
+    assert reply["guesser"] == dj
+    assert reply["phase"] == "clip"
+
+
+@pytest.mark.parametrize(
+    ("result", "end"),
+    [("both", 11), ("one", 10), ("none", 8)],
+)
+def test_judge_on_a_christmas_square_adds_one_for_both_and_one(
+    table: Table, result: str, end: int
+) -> None:
+    """T75: +4, +3, +1 from square 7."""
+    table.turn_at(7)
+    table.judge(result)
+    assert table.position(table.guesser) == end
+
+
+def test_the_christmas_extra_uses_the_square_where_the_turn_starts(table: Table) -> None:
+    """G5: starting on a Song square next to a Christmas square gives no extra."""
+    table.turn_at(6)
+    table.judge("both")
+    assert table.position(table.guesser) == 9
+
+
+# ---- T76 the end of the game -------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("position", "result"),
+    [(29, "none"), (29, "both"), (28, "one"), (28, "both"), (27, "both"), (27, "one")],
+)
+def test_a_move_to_or_past_30_stops_on_30_and_wins(
+    table: Table, position: int, result: str
+) -> None:
+    """T76"""
+    guesser, dj = table.guesser, table.dj
+    table.turn_at(position)
+    reply = table.judge(result)
+    assert reply["phase"] == "game_over"
+    assert reply["winner"] == guesser
+    assert table.position(guesser) == 30
+    for seat in (guesser, dj):
+        assert table.views[seat]["allowed_actions"] == ["rematch"]
+        assert table.views[seat]["song"]["title"]
+    table.assert_refused(dj, "judge", "wrong_phase", result="both")
+    table.assert_refused(dj, "continue", "wrong_phase")
+
+
+def test_a_move_that_stays_below_30_does_not_end_the_game(table: Table) -> None:
+    table.turn_at(26)
+    reply = table.judge("both")
+    assert reply["phase"] == "reveal"
+    assert table.position(table.guesser) == 29
 
 
 def test_board_route_is_the_same_for_every_game(make_table: TableFactory) -> None:
@@ -101,26 +240,112 @@ def test_board_route_is_the_same_for_every_game(make_table: TableFactory) -> Non
     assert first["squares"] == list(BOARD)
 
 
-def test_roll_that_passes_square_30_wins(table: Table) -> None:
+# ---- T70, T71, T72 song choice -----------------------------------------------------------
+
+
+@pytest.mark.parametrize("position", [0, 1, 10])
+def test_song_squares_and_start_pick_a_normal_song(table: Table, position: int) -> None:
+    """T70"""
+    table.turn_at(position)
+    assert table.views[table.dj]["song"]["title"] in NORMAL_TITLES
+
+
+def test_a_christmas_square_picks_a_christmas_song(make_table: TableFactory) -> None:
+    """T71"""
+    for _ in range(4):
+        table = make_table().start()
+        table.turn_at(7)
+        assert table.views[table.dj]["song"]["title"] in CHRISTMAS_TITLES
+
+
+def test_a_christmas_square_without_christmas_songs_uses_any_eligible_song(table: Table) -> None:
+    """T72: the existing fallback. No crash, R12 holds."""
+    for title in CHRISTMAS_TITLES:
+        table.set_status(title, "broken")
+    table.turn_at(7)
+    assert table.views[table.dj]["song"]["title"] in NORMAL_TITLES
+    assert table.views[table.dj]["notice"] is None
+
+
+def test_long_games_on_christmas_squares_never_pick_a_broken_song(table: Table) -> None:
+    """T72: the used songs reset when none is left. The broken song never appears."""
+    table.set_status("Zebra Dance Anthem", "broken")
+    for _ in range(12):
+        table.turn_at(7)
+        title = table.views[table.dj]["song"]["title"]
+        assert title != "Zebra Dance Anthem"
+        table.judge("none")
+        table.finish_turn()
+
+
+def test_only_unused_good_or_unreviewed_songs_are_chosen(make_table: TableFactory) -> None:
+    """T70, R12"""
+    table = make_table().start()
+    table.set_status("Ocelot Carnival", "broken")
+    table.set_status("Narwhal Skyline", "needs_check")
+    table.set_status("Walrus Moonlight", "good")
+    eligible = {
+        "Zebra Dance Anthem",
+        "Quokka Night Fever",
+        "Walrus Moonlight",
+        "Pangolin Heartbeat",
+    }
+    first_round = song_titles_for_turns(table, 4)
+    assert set(first_round) == eligible  # no repeat while unused songs are left
+    second_round = song_titles_for_turns(table, 4)  # pool exhausted: the used list resets
+    assert set(second_round) == eligible
+
+
+def song_titles_for_turns(table: Table, turns: int) -> list[str]:
+    titles = []
+    for _ in range(turns):
+        titles.append(table.views[table.dj]["song"]["title"])
+        table.game.players[table.guesser].position = 12  # a plain square, no card opens
+        table.judge("none")
+        table.finish_turn()
+    return titles
+
+
+def test_next_song_marks_needs_check_and_draws_another_song(table: Table) -> None:
+    guesser, dj = table.guesser, table.dj
+    failed = table.views[dj]["song"]["title"]
+    reply = table.send(dj, "next_song")
+    assert reply["phase"] == "clip"
+    assert reply["turn"] == 1
+    assert table.views[dj]["song"]["title"] != failed
+    assert_no_song_data(table.views[guesser])
+    table.set_status(failed, "needs_check")  # idempotent; the server already did it
+    stats = table.client.get("/api/songs/stats").json()
+    assert stats["by_status"]["needs_check"] == 1
+
+
+def test_no_song_left_ends_the_turn_without_a_move(table: Table) -> None:
+    """G18: a turn with no song shows a notice and a Continue button, and moves nobody."""
+    for song in FIXTURE_SONGS:
+        table.set_status(song["title"], "broken")
     guesser = table.guesser
-    table.game.players[guesser].position = 27
-    table.rng.dice.append(6)
-    reply = table.send(guesser, "roll")
-    assert reply["phase"] == "game_over"
-    assert reply["winner"] == guesser
-    assert table.position(guesser) == 30
+    table.judge("none")
+    reply = table.finish_turn()
+    assert reply["notice"] == "no_songs"
+    assert reply["phase"] == "reveal"
+    assert reply["song"] is None
+    assert reply["result"] is None
+    assert reply["allowed_actions"] == ["continue"]
+    assert reply["turn"] == 2
+    assert reply["guesser"] == 1 - guesser
+    reply = table.finish_turn()  # Continue on a turn without a song just passes the turn
+    assert reply["turn"] == 3
+    assert reply["notice"] == "no_songs"
+    assert table.position(guesser) == 1
 
 
-# ---- R5 hidden song data --------------------------------------------------------------
+# ---- R5 hidden song data (T80) -----------------------------------------------------------
 
 
 def test_guesser_never_gets_song_data_before_the_reveal(table: Table) -> None:
+    """T80, G19"""
     guesser, dj = table.guesser, table.dj
-    table.start_challenge("title")
-    assert_no_song_data(table.views[guesser])
-    table.send(guesser, "bet")
-    assert_no_song_data(table.views[guesser])
-    table.send(dj, "play")
+    table.turn_at(2)
     assert_no_song_data(table.views[guesser])
     # reconnect payload
     table.disconnect(guesser)
@@ -140,17 +365,12 @@ def test_guesser_never_gets_song_data_before_the_reveal(table: Table) -> None:
     assert song["clip_duration_seconds"] == 30
 
 
-def test_no_song_data_while_blizzard_pick_or_gift(table: Table) -> None:
-    table.roll_to("blizzard")
-    assert_no_song_data(table.views[table.guesser])
-    assert table.views[table.dj]["song"] is None
-
-
 def test_reveal_shows_title_artist_year_on_both_devices(table: Table) -> None:
+    """T80"""
     guesser, dj = table.guesser, table.dj
-    table.start_challenge("artist")
+    table.turn_at(2)
     title = table.views[dj]["song"]["title"]
-    table.play_and_judge("correct")
+    table.judge("both")
     expected = next(s for s in FIXTURE_SONGS if s["title"] == title)
     for seat in (guesser, dj):
         view = table.views[seat]
@@ -162,353 +382,53 @@ def test_reveal_shows_title_artist_year_on_both_devices(table: Table) -> None:
     assert "fallback_url" not in table.views[guesser]["song"]
 
 
-# ---- R7 judging and movement ----------------------------------------------------------
+# ---- T81 no cassettes --------------------------------------------------------------------
 
 
-@pytest.mark.parametrize(
-    ("category", "result", "steps"),
-    [
-        ("artist", "correct", 2),
-        ("artist", "wrong", 0),
-        ("title", "correct", 2),
-        ("title", "wrong", 0),
-        ("year", "exact", 3),
-        ("year", "within_one", 1),
-        ("year", "wrong", 0),
-    ],
-)
-def test_judge_table(table: Table, category: str, result: str, steps: int) -> None:
-    guesser = table.guesser
-    table.start_challenge(category)
-    start = BOARD.index(category)
-    reply = table.play_and_judge(result)
-    assert reply["type"] == "state"
-    assert table.position(guesser) == start + steps
-    assert reply["result"]["result"] == result
-    assert reply["result"]["steps"] == steps
-    assert reply["phase"] == "reveal"
+def test_the_game_has_no_cassettes_anywhere(table: Table) -> None:
+    """T81"""
+    table.judge("one")
+    for view in table.views.values():
+        assert "cassettes_enabled" not in view
+        assert all("cassettes" not in player for player in view["players"])
+        assert "cassette_lost" not in view["result"]
+    game = table.game
+    assert all(not hasattr(player, "cassettes") for player in game.players)
+    assert not hasattr(game, "cassettes_enabled")
 
 
-@pytest.mark.parametrize(
-    ("category", "result"),
-    [("artist", "exact"), ("title", "within_one"), ("year", "correct"), ("artist", "bogus")],
-)
-def test_options_of_another_category_are_refused(table: Table, category: str, result: str) -> None:
-    table.start_challenge(category)
-    table.send(table.dj, "play")
-    table.assert_refused(table.dj, "judge", "invalid_result", result=result)
+# ---- R12 rematch -------------------------------------------------------------------------
 
 
-def test_view_lists_the_judge_options_for_the_dj_only(table: Table) -> None:
-    table.start_challenge("year")
-    table.send(table.dj, "play")
-    assert table.views[table.dj]["judge_options"] == ["exact", "within_one", "wrong"]
-    assert table.views[table.guesser]["judge_options"] == []
-
-
-@pytest.mark.parametrize(
-    ("position", "category", "result", "expected_position"),
-    [(29, "year", "exact", 30), (29, "year", "within_one", 30), (28, "title", "correct", 30)],
-)
-def test_overshoot_stops_on_30_and_ends_the_game(
-    table: Table, position: int, category: str, result: str, expected_position: int
-) -> None:
-    guesser = table.guesser
-    assert BOARD[position] == category
-    table.game.players[guesser].position = position - 1
-    table.rng.dice.append(1)
-    table.send(guesser, "roll")
-    reply = table.play_and_judge(result)
-    assert reply["phase"] == "game_over"
-    assert reply["winner"] == guesser
-    assert table.position(guesser) == expected_position
-
-
-def test_move_to_29_does_not_end_the_game(table: Table) -> None:
-    table.game.players[table.guesser].position = 26
-    table.rng.dice.append(1)
-    table.send(table.guesser, "roll")  # square 27: artist
-    reply = table.play_and_judge("correct")
-    assert reply["phase"] == "reveal"
-    assert table.position(table.guesser) == 29
-
-
-# ---- R8 intro sprint ------------------------------------------------------------------
-
-
-def test_intro_sprint_stages_and_scores(make_table: TableFactory) -> None:
-    for stage_wanted, steps in ((1, 3), (2, 2), (3, 1)):
-        table = make_table().start()
-        table.start_challenge("intro_sprint")
-        dj = table.dj
-        view = table.send(dj, "play")
-        assert view["stage"] == 1
-        song = table.views[dj]["song"]
-        assert song["clip_start_seconds"] == 0
-        assert song["clip_duration_seconds"] == 1
-        for _ in range(stage_wanted - 1):
-            table.send(dj, "next_stage")
-        assert table.views[dj]["song"]["clip_duration_seconds"] == {1: 1, 2: 3, 3: 7}[stage_wanted]
-        table.send(dj, "judge", result="correct")
-        assert table.position(table.guesser) == BOARD.index("intro_sprint") + steps
-
-
-def test_intro_sprint_wrong_only_after_stage_three(table: Table) -> None:
-    table.start_challenge("intro_sprint")
-    dj = table.dj
-    table.send(dj, "play")
-    table.assert_refused(dj, "judge", "invalid_result", result="wrong")
-    table.send(dj, "next_stage")
-    table.assert_refused(dj, "judge", "invalid_result", result="wrong")
-    table.send(dj, "next_stage")
-    assert table.views[dj]["judge_options"] == ["correct", "wrong"]
-    table.assert_refused(dj, "next_stage", "no_more_stages")
-    reply = table.send(dj, "judge", result="wrong")
-    assert reply["result"]["steps"] == 0
-    assert table.position(table.guesser) == BOARD.index("intro_sprint")
-
-
-def test_next_stage_only_in_intro_sprint(table: Table) -> None:
-    table.start_challenge("artist")
-    table.send(table.dj, "play")
-    table.assert_refused(table.dj, "next_stage", "wrong_phase")
-
-
-# ---- R9 christmas bonus ---------------------------------------------------------------
-
-
-def test_christmas_bonus_uses_christmas_songs_and_title_rules(make_table: TableFactory) -> None:
-    for result, steps in (("correct", 3), ("wrong", 0)):
-        table = make_table().start()
-        table.start_challenge("christmas_bonus")
-        assert table.views[table.dj]["song"]["title"] in CHRISTMAS_TITLES
-        table.send(table.dj, "play")
-        table.assert_refused(table.dj, "judge", "invalid_result", result="exact")
-        table.send(table.dj, "judge", result=result)
-        assert table.position(table.guesser) == BOARD.index("christmas_bonus") + steps
-
-
-def test_christmas_songs_only_appear_in_the_christmas_bonus(table: Table) -> None:
-    for category in ("artist", "title", "year", "intro_sprint", "artist", "title"):
-        table.start_challenge(category)
-        assert table.views[table.dj]["song"]["title"] in NORMAL_TITLES
-        table.play_and_judge("wrong" if category != "intro_sprint" else "correct")
-        table.finish_turn()
-
-
-def test_christmas_bonus_falls_back_when_no_christmas_song_is_left(table: Table) -> None:
-    for title in CHRISTMAS_TITLES:
-        table.set_status(title, "broken")
-    table.start_challenge("christmas_bonus")
-    assert table.views[table.dj]["song"]["title"] in NORMAL_TITLES
-    table.send(table.dj, "play")
-    reply = table.send(table.dj, "judge", result="correct")
-    assert reply["result"]["steps"] == 3
-
-
-# ---- R10 cassettes --------------------------------------------------------------------
-
-
-def test_each_player_starts_with_three_cassettes(table: Table) -> None:
-    assert [p["cassettes"] for p in table.views[0]["players"]] == [3, 3]
-    assert table.views[0]["cassettes_enabled"] is True
-
-
-def test_bet_doubles_a_correct_move_and_keeps_the_cassette(table: Table) -> None:
-    guesser = table.guesser
-    table.start_challenge("title")
-    reply = table.send(guesser, "bet")
-    assert reply["bet"] is True
-    reply = table.play_and_judge("correct")
-    assert table.position(guesser) == BOARD.index("title") + 4
-    assert reply["players"][guesser]["cassettes"] == 3
-
-
-def test_bet_with_christmas_bonus_doubles_the_sum(table: Table) -> None:
-    table.start_challenge("christmas_bonus")
-    table.send(table.guesser, "bet")
-    table.play_and_judge("correct")
-    assert table.position(table.guesser) == BOARD.index("christmas_bonus") + 6
-
-
-def test_lost_bet_removes_the_cassette(table: Table) -> None:
-    guesser = table.guesser
-    table.start_challenge("title")
-    table.send(guesser, "bet")
-    reply = table.play_and_judge("wrong")
-    assert reply["players"][guesser]["cassettes"] == 2
-    assert reply["result"]["cassette_lost"] is True
-    assert table.position(guesser) == BOARD.index("title")
-
-
-def test_invalid_bets_are_refused(table: Table) -> None:
-    guesser, dj = table.guesser, table.dj
-    table.assert_refused(guesser, "bet", "wrong_phase")  # before the roll
-    table.start_challenge("artist")
-    table.assert_refused(guesser, "bet", "invalid_bet", amount=2)
-    table.send(guesser, "bet")
-    table.assert_refused(guesser, "bet", "already_bet")
-    table.send(dj, "play")
-    table.assert_refused(guesser, "bet", "wrong_phase")  # after the clip started
-
-
-def test_no_bet_without_cassettes(table: Table) -> None:
-    guesser = table.guesser
-    table.game.players[guesser].cassettes = 0
-    table.start_challenge("artist")
-    table.assert_refused(guesser, "bet", "no_cassettes")
-    assert "bet" not in table.views[guesser]["allowed_actions"]
-
-
-def test_bet_is_offered_with_one_cassette(table: Table) -> None:
-    guesser = table.guesser
-    table.game.players[guesser].cassettes = 1
-    table.start_challenge("artist")
-    assert "bet" in table.views[guesser]["allowed_actions"]
-
-
-def test_cassettes_can_be_switched_off(make_table: TableFactory) -> None:
-    table = make_table(cassettes=False).start()
-    assert [p["cassettes"] for p in table.views[0]["players"]] == [0, 0]
-    assert table.views[0]["cassettes_enabled"] is False
-    table.start_challenge("artist")
-    assert "bet" not in table.views[table.guesser]["allowed_actions"]
-    table.assert_refused(table.guesser, "bet", "cassettes_disabled")
-
-
-# ---- R11 blizzard ---------------------------------------------------------------------
-
-
-def test_blizzard_dj_picks_one_of_four_categories(table: Table) -> None:
-    guesser, dj = table.guesser, table.dj
-    reply = table.roll_to("blizzard")
-    assert reply["phase"] == "blizzard_pick"
-    assert table.views[dj]["blizzard_options"] == ["artist", "title", "year", "intro_sprint"]
-    assert "choose_category" in table.views[dj]["allowed_actions"]
-    assert table.views[guesser]["allowed_actions"] == []
-    table.assert_refused(guesser, "choose_category", "wrong_role", category="title")
-    table.assert_refused(dj, "choose_category", "invalid_category", category="gift_box")
-    table.assert_refused(dj, "choose_category", "invalid_category", category="christmas_bonus")
-    table.assert_refused(dj, "choose_category", "invalid_category", category="blizzard")
-    table.assert_refused(dj, "roll", "wrong_role")
-    table.assert_refused(guesser, "roll", "wrong_phase")
-    reply = table.send(dj, "choose_category", category="year")
-    assert reply["phase"] == "betting"
-    assert reply["category"] == "year"
-    assert table.views[dj]["song"]["title"] in NORMAL_TITLES
-    table.send(guesser, "bet")  # on Blizzard the guesser bets after the DJ selects
-    reply = table.play_and_judge("exact")
-    assert table.position(guesser) == BOARD.index("blizzard") + 6
-
-
-def test_choose_category_outside_blizzard_is_refused(table: Table) -> None:
-    table.start_challenge("artist")
-    table.assert_refused(table.dj, "choose_category", "wrong_phase", category="title")
-
-
-# ---- R12 end of game, rematch, song choice -------------------------------------------
-
-
-def win_the_game(table: Table) -> dict[str, object]:
-    table.game.players[table.guesser].position = 28
-    table.rng.dice.append(1)
-    table.send(table.guesser, "roll")
-    return table.play_and_judge("exact")
-
-
-def test_winning_move_ends_the_game_on_both_devices(table: Table) -> None:
-    guesser, dj = table.guesser, table.dj
-    win_the_game(table)
-    for seat in (guesser, dj):
-        view = table.views[seat]
-        assert view["phase"] == "game_over"
-        assert view["winner"] == guesser
-        assert view["allowed_actions"] == ["rematch"]
-        assert view["song"]["title"]
-    table.assert_refused(guesser, "roll", "wrong_phase")
-    table.assert_refused(dj, "continue", "wrong_phase")
-    table.assert_refused(dj, "judge", "wrong_phase", result="exact")
+def win_the_game(table: Table) -> None:
+    table.turn_at(28)
+    table.judge("both")
 
 
 def test_rematch_starts_a_new_game_after_both_agree(table: Table) -> None:
+    """T76, T89: a rematch starts fresh."""
     win_the_game(table)
     used_before = set(table.game.used_song_ids)
     assert used_before
     table.game.deck = []
-    table.game.players[0].cassettes = 1
+    table.game.players[0].double_dip = True
+    table.game.pending_skips = 1
     reply = table.send(0, "rematch")
     assert reply["phase"] == "game_over"
     assert reply["rematch"] == [0]
     table.send(0, "rematch")  # repeated vote has no effect
     assert table.views[1]["rematch"] == [0]
     reply = table.send(1, "rematch")
-    assert reply["phase"] == "roll"
+    assert reply["phase"] == "clip"
     assert reply["winner"] is None
     assert reply["rematch"] == []
     assert [p["position"] for p in reply["players"]] == [0, 0]
-    assert [p["cassettes"] for p in reply["players"]] == [3, 3]
-    assert len(table.game.deck) == 7
+    assert [p["double_dip"] for p in reply["players"]] == [False, False]
+    assert sorted(table.game.deck) == ["double_dip", "encore", "sleigh_boost"]
+    assert table.game.pending_skips == 0
     assert table.game.used_song_ids >= used_before
     assert reply["turn"] == 1
 
 
 def test_rematch_is_refused_during_a_game(table: Table) -> None:
     table.assert_refused(0, "rematch", "wrong_phase")
-
-
-def song_titles_for_turns(table: Table, turns: int) -> list[str]:
-    titles = []
-    for _ in range(turns):
-        table.start_challenge("artist")
-        titles.append(table.views[table.dj]["song"]["title"])
-        table.play_and_judge("wrong")
-        table.finish_turn()
-    return titles
-
-
-def test_only_unused_good_or_unreviewed_songs_are_chosen(make_table: TableFactory) -> None:
-    table = make_table().start()
-    table.set_status("Ocelot Carnival", "broken")
-    table.set_status("Narwhal Skyline", "needs_check")
-    table.set_status("Walrus Moonlight", "good")
-    eligible = {
-        "Zebra Dance Anthem",
-        "Quokka Night Fever",
-        "Walrus Moonlight",
-        "Pangolin Heartbeat",
-    }
-    first_round = song_titles_for_turns(table, 4)
-    assert set(first_round) == eligible  # no repeat while unused songs are left
-    second_round = song_titles_for_turns(table, 4)  # pool exhausted: the used list resets
-    assert set(second_round) == eligible
-
-
-def test_next_song_marks_needs_check_and_keeps_category_and_bet(table: Table) -> None:
-    guesser, dj = table.guesser, table.dj
-    table.start_challenge("intro_sprint")
-    failed = table.views[dj]["song"]["title"]
-    table.send(guesser, "bet")
-    table.send(dj, "play")
-    table.send(dj, "next_stage")
-    reply = table.send(dj, "next_song")
-    assert reply["phase"] == "clip"
-    assert reply["category"] == "intro_sprint"
-    assert reply["bet"] is True
-    assert reply["stage"] == 1
-    assert table.views[dj]["song"]["title"] != failed
-    assert_no_song_data(table.views[guesser])
-    table.set_status(failed, "needs_check")  # idempotent; the server already did it
-    stats = table.client.get("/api/songs/stats").json()
-    assert stats["by_status"]["needs_check"] == 1
-
-
-def test_no_song_left_ends_the_turn_without_a_move(table: Table) -> None:
-    for song in FIXTURE_SONGS:
-        table.set_status(song["title"], "broken")
-    guesser = table.guesser
-    reply = table.roll_to("artist")
-    assert reply["notice"] == "no_songs"
-    assert reply["phase"] == "roll"
-    assert reply["turn"] == 2
-    assert reply["guesser"] == 1 - guesser
-    assert table.position(guesser) == BOARD.index("artist")

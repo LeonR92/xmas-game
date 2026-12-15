@@ -3,7 +3,7 @@ import { ApiError } from './apiError'
 /** The one place that calls the network for HTTP. Maps every failure to an ApiError. */
 export async function request<T>(
   path: string,
-  options: { method?: 'GET' | 'POST'; body?: unknown; headers?: Record<string, string> } = {},
+  options: { method?: 'GET' | 'POST' | 'PATCH'; body?: unknown; headers?: Record<string, string> } = {},
 ): Promise<T> {
   const base = useRuntimeConfig().public.apiBase
   try {
@@ -11,7 +11,7 @@ export async function request<T>(
       method: options.method ?? 'GET',
       body: options.body as Record<string, unknown> | undefined,
       headers: options.headers,
-      retry: options.method === 'POST' ? 0 : 2,
+      retry: options.method && options.method !== 'GET' ? 0 : 2,
       retryDelay: 400,
       timeout: 10_000,
     })

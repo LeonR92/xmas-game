@@ -1,9 +1,9 @@
 import { describe, expect, it, vi } from 'vitest'
 import { FakePlayer } from '../support/fakeYoutube'
-import { byId, openGame, push, settle, t } from '../support/harness'
-import { betting, clip } from '../support/states'
+import { byId, openGame, push, settle } from '../support/harness'
+import { clip } from '../support/states'
 
-async function openDj(state = betting('dj', { turn: 2 })) {
+async function openDj(state = clip('dj', { turn: 2 })) {
   const game = await openGame(state)
   await settle()
   return { ...game, player: FakePlayer.last() }
@@ -40,13 +40,13 @@ describe('DJ clip control (R6)', () => {
     expect(player.callsOf('playVideo')).toHaveLength(0)
   })
 
-  it('Play seeks to the clip start, plays, sends play and pauses after 30 s (T18)', async () => {
+  it('Play seeks to the clip start, plays and pauses after 30 s, with no message to the server (T18)', async () => {
     vi.useFakeTimers()
-    const { wrapper, player, socket } = await openDj(betting('dj', { turn: 2 }))
+    const { wrapper, player, socket } = await openDj(clip('dj', { turn: 2 }))
     await byId(wrapper, 'play-button').trigger('click')
     expect(player.callsOf('seekTo')[0]).toEqual(['seekTo', 42, true])
     expect(player.callsOf('playVideo')).toHaveLength(1)
-    expect(socket.messages('play')).toEqual([{ type: 'play', turn: 2 }])
+    expect(socket.sent.filter((m) => m.type !== 'hello' && m.type !== 'ping')).toEqual([])
     await vi.advanceTimersByTimeAsync(29_999)
     expect(player.callsOf('pauseVideo')).toHaveLength(0)
     await vi.advanceTimersByTimeAsync(1)
@@ -55,9 +55,9 @@ describe('DJ clip control (R6)', () => {
 
   it('Replay seeks back to the start and plays again after 5 s (T20)', async () => {
     vi.useFakeTimers()
-    const { wrapper, player, socket } = await openDj(betting('dj', { turn: 2 }))
+    const { wrapper, player } = await openDj(clip('dj', { turn: 2 }))
     await byId(wrapper, 'play-button').trigger('click')
-    await push(socket, clip('dj', { turn: 2 }))
+    expect(byId(wrapper, 'play-button').exists()).toBe(false)
     await vi.advanceTimersByTimeAsync(5000)
     await byId(wrapper, 'replay-button').trigger('click')
     expect(player.callsOf('seekTo')).toHaveLength(2)
@@ -68,7 +68,6 @@ describe('DJ clip control (R6)', () => {
     expect(player.callsOf('pauseVideo')).toHaveLength(0)
     await vi.advanceTimersByTimeAsync(5000)
     expect(player.callsOf('pauseVideo')).toHaveLength(1)
-    expect(socket.messages('play')).toHaveLength(1)
   })
 
   it.each([100, 101, 150])('shows the fallback link and Next song after player error %i (T21)', async (code) => {
@@ -114,56 +113,5 @@ describe('DJ clip control (R6)', () => {
     expect(byId(wrapper, 'song-peek').text()).toContain('Africa')
     await toggle.trigger('click')
     expect(byId(wrapper, 'song-peek').exists()).toBe(false)
-  })
-})
-
-describe('Intro sprint stages (T24, R8)', () => {
-  const sprint = (stage: number, turn = 4) =>
-    clip('dj', {
-      turn,
-      category: 'intro_sprint',
-      stage,
-      judge_options: stage >= 3 ? ['correct', 'wrong'] : ['correct'],
-      allowed_actions: stage >= 3 ? ['judge', 'next_song'] : ['judge', 'next_stage', 'next_song'],
-      song: { ...clip('dj').song!, clip_start_seconds: 0, clip_duration_seconds: [0, 1, 3, 7][stage]! },
-    })
-
-  it('plays 1, 3 and 7 seconds from 0, and offers no stage 4', async () => {
-    vi.useFakeTimers()
-    const { wrapper, player, socket } = await openDj(sprint(1))
-    expect(byId(wrapper, 'judge-wrong').exists()).toBe(false)
-
-    await byId(wrapper, 'replay-button').trigger('click')
-    expect(player.callsOf('seekTo').at(-1)).toEqual(['seekTo', 0, true])
-    await vi.advanceTimersByTimeAsync(999)
-    expect(player.callsOf('pauseVideo')).toHaveLength(0)
-    await vi.advanceTimersByTimeAsync(1)
-    expect(player.callsOf('pauseVideo')).toHaveLength(1)
-
-    await byId(wrapper, 'next-stage-button').trigger('click')
-    expect(socket.messages('next_stage')).toEqual([{ type: 'next_stage', turn: 4 }])
-    expect(player.callsOf('seekTo').at(-1)).toEqual(['seekTo', 0, true])
-    await push(socket, sprint(2))
-    await vi.advanceTimersByTimeAsync(2999)
-    expect(player.callsOf('pauseVideo')).toHaveLength(1)
-    await vi.advanceTimersByTimeAsync(1)
-    expect(player.callsOf('pauseVideo')).toHaveLength(2)
-
-    await byId(wrapper, 'next-stage-button').trigger('click')
-    await push(socket, sprint(3))
-    await vi.advanceTimersByTimeAsync(6999)
-    expect(player.callsOf('pauseVideo')).toHaveLength(2)
-    await vi.advanceTimersByTimeAsync(1)
-    expect(player.callsOf('pauseVideo')).toHaveLength(3)
-
-    expect(byId(wrapper, 'next-stage-button').exists()).toBe(false)
-    expect(byId(wrapper, 'judge-wrong').exists()).toBe(true)
-    expect(wrapper.text()).toContain(t('deck.stage').replace('{stage}', '3').replace('{total}', '3'))
-  })
-
-  it('offers Correct only before stage 3 (G12)', async () => {
-    const { wrapper } = await openDj(sprint(2))
-    expect(byId(wrapper, 'judge-correct').exists()).toBe(true)
-    expect(byId(wrapper, 'judge-wrong').exists()).toBe(false)
   })
 })

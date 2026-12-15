@@ -1,139 +1,118 @@
 import { describe, expect, it } from 'vitest'
 import { byId, openGame, push, t } from '../support/harness'
-import { asDj, betting, clip, makeState, reveal, rollDj, rollGuesser, SONG } from '../support/states'
+import { asDj, clip, makeState, player, reveal, SONG } from '../support/states'
+import { RULES } from '~/utils/rules'
 
-describe('each role sees only its own controls (T13, R3)', () => {
-  it('guesser can roll, DJ cannot', async () => {
-    const guesser = await openGame(rollGuesser())
-    expect(byId(guesser.wrapper, 'roll-button').exists()).toBe(true)
+const OLD_TESTIDS = ['roll-button', 'bet-button', 'bet-placed', 'blizzard-wait', 'last-roll', 'stage-label', 'next-stage-button']
+
+describe('a turn goes straight to the clip (T69, R3)', () => {
+  it.each(['guesser', 'dj'] as const)('the %s sees the clip screen and none of the removed controls', async (role) => {
+    const { wrapper } = await openGame(clip(role))
+    expect(byId(wrapper, role === 'guesser' ? 'listening' : 'dj-panel').exists()).toBe(true)
+    for (const id of OLD_TESTIDS) expect(byId(wrapper, id).exists(), id).toBe(false)
+    expect(wrapper.find('[data-testid^="cassette-count"]').exists()).toBe(false)
+    expect(wrapper.find('[data-art="dice"]').exists()).toBe(false)
+  })
+
+  it('shows the badge of the square the turn starts on', async () => {
+    const song = await openGame(clip('guesser'))
+    expect(byId(song.wrapper, 'category-badge').text()).toContain(t('categories.song'))
+    const xmas = await openGame(clip('guesser', { square_category: 'christmas_bonus' }))
+    expect(byId(xmas.wrapper, 'category-badge').text()).toContain(t('categories.christmas_bonus'))
+  })
+
+  it('each role sees only its own controls (T13)', async () => {
+    const guesser = await openGame(clip('guesser'))
     expect(byId(guesser.wrapper, 'role-badge').text()).toBe(t('roles.guesser'))
     expect(byId(guesser.wrapper, 'turn-banner').text()).toContain('Anna')
-
-    const dj = await openGame(rollDj())
-    expect(byId(dj.wrapper, 'roll-button').exists()).toBe(false)
-    expect(byId(dj.wrapper, 'role-badge').text()).toBe(t('roles.dj'))
-    expect(dj.wrapper.text()).toContain(t('game.waitingForRoll').replace('{name}', 'Anna'))
-  })
-
-  it('roll sends the action with the turn number and blocks a double click', async () => {
-    const { wrapper, socket } = await openGame(makeState({ turn: 4 }))
-    const button = byId(wrapper, 'roll-button')
-    await button.trigger('click')
-    await button.trigger('click')
-    expect(socket.messages('roll')).toEqual([{ type: 'roll', turn: 4 }])
-    expect(button.attributes('disabled')).toBeDefined()
-  })
-
-  it('shows the last roll and the category of the new square', async () => {
-    const { wrapper } = await openGame(betting('guesser'))
-    expect(byId(wrapper, 'category-badge').text()).toContain(t('categories.artist'))
-    expect(byId(wrapper, 'last-roll').text()).toContain('3')
-  })
-
-  it('DJ sees the Play control, guesser sees the listening screen with no controls (R5)', async () => {
-    const dj = await openGame(betting('dj'))
-    expect(byId(dj.wrapper, 'play-button').exists()).toBe(true)
-    const guesser = await openGame(clip('guesser'))
     expect(byId(guesser.wrapper, 'listening').exists()).toBe(true)
     expect(byId(guesser.wrapper, 'play-button').exists()).toBe(false)
-    expect(byId(guesser.wrapper, 'judge-correct').exists()).toBe(false)
+    expect(byId(guesser.wrapper, 'judge-both').exists()).toBe(false)
     expect(byId(guesser.wrapper, 'player-host').exists()).toBe(false)
-  })
-
-  it('judge buttons come from judge_options and send the result', async () => {
-    const { wrapper, socket } = await openGame(
-      clip('dj', { category: 'year', judge_options: ['exact', 'within_one', 'wrong'], turn: 7 }),
-    )
-    expect(byId(wrapper, 'judge-exact').exists()).toBe(true)
-    expect(byId(wrapper, 'judge-within_one').exists()).toBe(true)
-    expect(byId(wrapper, 'judge-wrong').exists()).toBe(true)
-    expect(byId(wrapper, 'judge-correct').exists()).toBe(false)
-    await byId(wrapper, 'judge-within_one').trigger('click')
-    expect(socket.messages('judge')).toEqual([{ type: 'judge', turn: 7, result: 'within_one' }])
+    const dj = await openGame(clip('dj'))
+    expect(byId(dj.wrapper, 'role-badge').text()).toBe(t('roles.dj'))
+    expect(byId(dj.wrapper, 'play-button').exists()).toBe(true)
+    expect(byId(dj.wrapper, 'listening').exists()).toBe(false)
   })
 })
 
-describe('cassette bet (T30, R10)', () => {
-  it('hides the bet when the guesser has no cassette', async () => {
-    const state = betting('guesser', { allowed_actions: [] })
-    state.players[0]!.cassettes = 0
-    const { wrapper } = await openGame(state)
-    expect(byId(wrapper, 'bet-button').exists()).toBe(false)
+describe('the DJ judges with three buttons (T73, T78)', () => {
+  it('shows exactly Both, One and None, and sends the result', async () => {
+    const { wrapper, socket } = await openGame(clip('dj', { turn: 7 }))
+    const buttons = wrapper.findAll('[data-testid^="judge-"]')
+    expect(buttons.map((b) => b.attributes('data-testid'))).toEqual(['judge-both', 'judge-one', 'judge-none'])
+    expect(buttons.map((b) => b.text())).toEqual([t('judge.both'), t('judge.one'), t('judge.none')])
+    await byId(wrapper, 'judge-one').trigger('click')
+    expect(socket.messages('judge')).toEqual([{ type: 'judge', turn: 7, result: 'one' }])
   })
 
-  it('shows the bet with one cassette and sends bet amount 1', async () => {
-    const state = betting('guesser', { turn: 5 })
-    state.players[0]!.cassettes = 1
-    const { wrapper, socket } = await openGame(state)
-    await byId(wrapper, 'bet-button').trigger('click')
-    expect(socket.messages('bet')).toEqual([{ type: 'bet', turn: 5, amount: 1 }])
+  it.each([
+    ['de', 'Beide richtig', 'Eines richtig', 'Keines richtig'],
+    ['hu', 'Mindkettő jó', 'Az egyik jó', 'Egyik sem jó'],
+    ['en', 'Both correct', 'One correct', 'None correct'],
+  ])('shows the translated labels in %s', async (language, both, one, none) => {
+    localStorage.setItem('xmas-lang', language)
+    const { wrapper } = await openGame(clip('dj'))
+    expect(byId(wrapper, 'judge-both').text()).toBe(both)
+    expect(byId(wrapper, 'judge-one').text()).toBe(one)
+    expect(byId(wrapper, 'judge-none').text()).toBe(none)
   })
 
-  it('shows the placed bet and no bet button after the bet', async () => {
-    const { wrapper, socket } = await openGame(betting('guesser'))
-    await push(socket, betting('guesser', { bet: true, allowed_actions: [] }))
-    expect(byId(wrapper, 'bet-button').exists()).toBe(false)
-    expect(byId(wrapper, 'bet-placed').exists()).toBe(true)
+  it('the guesser sees no judge button', async () => {
+    const { wrapper } = await openGame(clip('guesser'))
+    expect(wrapper.findAll('[data-testid^="judge-"]')).toHaveLength(0)
   })
 
-  it('hides cassettes entirely when the game runs without them', async () => {
-    const { wrapper } = await openGame(betting('guesser', { cassettes_enabled: false, allowed_actions: [] }))
-    expect(byId(wrapper, 'cassette-count-0').exists()).toBe(false)
-  })
-
-  it('shows the DJ that the guesser bet a cassette', async () => {
-    const { wrapper } = await openGame(betting('dj', { bet: true }))
-    expect(byId(wrapper, 'bet-placed').exists()).toBe(true)
+  it('blocks a double click on a judge button', async () => {
+    const { wrapper, socket } = await openGame(clip('dj', { turn: 2 }))
+    const button = byId(wrapper, 'judge-both')
+    await button.trigger('click')
+    await button.trigger('click')
+    expect(socket.messages('judge')).toHaveLength(1)
   })
 })
 
-describe('Blizzard (T31, R11)', () => {
-  const blizzard = (role: 'guesser' | 'dj') => {
-    const state = makeState({
-      phase: 'blizzard_pick',
-      square_category: 'blizzard',
-      allowed_actions: role === 'dj' ? ['choose_category'] : [],
-      blizzard_options: role === 'dj' ? ['artist', 'title', 'year', 'intro_sprint'] : null,
-      turn: 3,
-    })
-    return role === 'dj' ? asDj(state) : state
-  }
-
-  it('DJ chooses from four categories and the choice is sent', async () => {
-    const { wrapper, socket } = await openGame(blizzard('dj'))
-    for (const category of ['artist', 'title', 'year', 'intro_sprint']) {
-      expect(byId(wrapper, `blizzard-option-${category}`).exists()).toBe(true)
+describe('Double dip badge (T86, G8)', () => {
+  it('shows the badge next to the player on both devices until it is used', async () => {
+    const state = clip('guesser')
+    state.players[0]!.double_dip = true
+    for (const view of [state, asDj(state)]) {
+      const { wrapper, socket } = await openGame(view)
+      expect(byId(wrapper, 'double-dip-0').text()).toContain(t('game.doubleDip'))
+      expect(byId(wrapper, 'double-dip-1').exists()).toBe(false)
+      const used = clip('guesser')
+      await push(socket, used)
+      expect(byId(wrapper, 'double-dip-0').exists()).toBe(false)
     }
-    expect(byId(wrapper, 'blizzard-option-gift_box').exists()).toBe(false)
-    expect(byId(wrapper, 'blizzard-option-christmas_bonus').exists()).toBe(false)
-    await byId(wrapper, 'blizzard-option-year').trigger('click')
-    expect(socket.messages('choose_category')).toEqual([{ type: 'choose_category', turn: 3, category: 'year' }])
-  })
-
-  it('guesser can not choose and waits for the DJ', async () => {
-    const { wrapper } = await openGame(blizzard('guesser'))
-    expect(byId(wrapper, 'blizzard-option-artist').exists()).toBe(false)
-    expect(byId(wrapper, 'blizzard-wait').text()).toContain('Ben')
   })
 })
 
-describe('reveal (T17, R5)', () => {
+describe('no cassettes (T81, D29)', () => {
+  it('shows no cassette count and no bet in any phase', async () => {
+    for (const state of [clip('guesser'), clip('dj'), reveal('guesser')]) {
+      const { wrapper } = await openGame(state)
+      expect(wrapper.find('[data-testid^="cassette"]').exists()).toBe(false)
+      expect(wrapper.text()).not.toMatch(/cassette bet|Bet a cassette/i)
+    }
+  })
+})
+
+describe('reveal (T17, T80, R5)', () => {
   it('shows title, artist, year and the move result on both devices', async () => {
     for (const role of ['guesser', 'dj'] as const) {
       const { wrapper } = await openGame(reveal(role))
       expect(byId(wrapper, 'reveal-title').text()).toBe(SONG.title)
       expect(byId(wrapper, 'reveal-artist').text()).toBe(SONG.artist)
       expect(byId(wrapper, 'reveal-year').text()).toBe('1982')
-      expect(byId(wrapper, 'reveal-result').text()).toContain('2')
+      expect(byId(wrapper, 'reveal-result').text()).toContain(t('reveal.results.both'))
+      expect(byId(wrapper, 'reveal-result').text()).toContain('3')
       expect(byId(wrapper, 'continue-button').exists()).toBe(true)
     }
   })
 
-  it('shows that a bet cassette was lost', async () => {
-    const { wrapper } = await openGame(
-      reveal('guesser', { result: { result: 'wrong', steps: 0, start: 3, end: 3, cassette_lost: true } }),
-    )
-    expect(byId(wrapper, 'reveal-result').text()).toContain(t('reveal.cassetteLost'))
+  it.each(['both', 'one', 'none'] as const)('names the result %s', async (result) => {
+    const { wrapper } = await openGame(reveal('guesser', { result: { result, steps: 1, start: 3, end: 4 } }))
+    expect(byId(wrapper, 'reveal-result').text()).toContain(t(`reveal.results.${result}`))
   })
 
   it('never shows song data to the guesser before the reveal', async () => {
@@ -150,37 +129,47 @@ describe('reveal (T17, R5)', () => {
     expect(socket.messages('continue')).toEqual([{ type: 'continue', turn: 9 }])
   })
 
-  it('shows the "no songs left" notice (G18)', async () => {
-    const { wrapper } = await openGame(makeState({ notice: 'no_songs' }))
+  it('shows the "no songs left" notice with a Continue button (G18)', async () => {
+    const { wrapper, socket } = await openGame(
+      makeState({ phase: 'reveal', notice: 'no_songs', allowed_actions: ['continue'], turn: 3 }),
+    )
     expect(byId(wrapper, 'notice').text()).toBe(t('notices.no_songs'))
+    await byId(wrapper, 'continue-button').trigger('click')
+    expect(socket.messages('continue')).toEqual([{ type: 'continue', turn: 3 }])
   })
 })
 
-describe('gift card (R17)', () => {
-  it('shows the card on both devices and Continue ends the turn', async () => {
+describe('gift card (T82, T90, R17)', () => {
+  it.each(['sleigh_boost', 'double_dip', 'encore'] as const)('shows %s on both devices and Continue ends the turn', async (card) => {
     for (const role of ['guesser', 'dj'] as const) {
-      const state = makeState({ phase: 'gift', gift_card: 'slippery_ice', allowed_actions: ['continue'], turn: 6 })
+      const state = makeState({ phase: 'gift', gift_card: card, allowed_actions: ['continue'], turn: 6 })
       const { wrapper, socket } = await openGame(role === 'dj' ? asDj(state) : state)
-      expect(byId(wrapper, 'gift-title').text()).toBe(t('gift.cards.slippery_ice.title'))
-      expect(byId(wrapper, 'gift-card').text()).toContain(t('gift.cards.slippery_ice.description'))
+      expect(byId(wrapper, 'gift-title').text()).toBe(t(`gift.cards.${card}.title`))
+      const text = byId(wrapper, 'gift-card').text()
+      expect(text).not.toContain('{')
+      const description = t(`gift.cards.${card}.description`)
+      expect(description.length).toBeGreaterThan(10)
+      if (card !== 'sleigh_boost') expect(text).toContain(description)
       await byId(wrapper, 'continue-button').trigger('click')
       expect(socket.messages('continue')).toEqual([{ type: 'continue', turn: 6 }])
     }
   })
+
+  it('takes the Sleigh boost distance from the rules constant', async () => {
+    const { wrapper } = await openGame(makeState({ phase: 'gift', gift_card: 'sleigh_boost', allowed_actions: ['continue'] }))
+    expect(byId(wrapper, 'gift-card').text()).toContain(String(RULES.sleighBoost))
+  })
 })
 
-describe('game over and rematch (T32, R12)', () => {
-  const over = (role: 'guesser' | 'dj', over: Partial<ReturnType<typeof makeState>> = {}) => {
+describe('game over and rematch (T32, T76, R12)', () => {
+  const over = (role: 'guesser' | 'dj', extra: Partial<ReturnType<typeof makeState>> = {}) => {
     const state = makeState({
       phase: 'game_over',
       winner: 0,
       allowed_actions: ['rematch'],
       turn: 12,
-      players: [
-        { seat: 0, name: 'Anna', connected: true, position: 30, square_category: 'tree', cassettes: 2, double_dip: false },
-        { seat: 1, name: 'Ben', connected: true, position: 20, square_category: 'artist', cassettes: 3, double_dip: false },
-      ],
-      ...over,
+      players: [player(0, 'Anna', 30, 'tree'), player(1, 'Ben', 20, 'song')],
+      ...extra,
     })
     return role === 'dj' ? asDj(state) : state
   }
@@ -190,7 +179,7 @@ describe('game over and rematch (T32, R12)', () => {
       const { wrapper } = await openGame(over(role))
       expect(byId(wrapper, 'winner').text()).toContain('Anna')
       expect(byId(wrapper, 'rematch-button').exists()).toBe(true)
-      expect(byId(wrapper, 'roll-button').exists()).toBe(false)
+      expect(byId(wrapper, 'judge-both').exists()).toBe(false)
     }
   })
 
@@ -205,15 +194,18 @@ describe('game over and rematch (T32, R12)', () => {
 
   it('shows the song of the winning turn at game over for the guesser', async () => {
     const { wrapper } = await openGame(
-      over('guesser', { song: { title: 'Africa', artist: 'Toto', year: 1982 }, result: { result: 'correct', steps: 2, start: 28, end: 30, cassette_lost: false } }),
+      over('guesser', {
+        song: { title: 'Africa', artist: 'Toto', year: 1982 },
+        result: { result: 'both', steps: 2, start: 28, end: 30 },
+      }),
     )
     expect(byId(wrapper, 'reveal-title').text()).toBe('Africa')
   })
 
   it('shows the new game after both players chose rematch', async () => {
     const { wrapper, socket } = await openGame(over('guesser'))
-    await push(socket, makeState({ turn: 1 }))
+    await push(socket, clip('guesser', { turn: 1 }))
     expect(byId(wrapper, 'winner').exists()).toBe(false)
-    expect(byId(wrapper, 'roll-button').exists()).toBe(true)
+    expect(byId(wrapper, 'listening').exists()).toBe(true)
   })
 })

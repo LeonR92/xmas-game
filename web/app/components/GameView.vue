@@ -70,11 +70,8 @@ watch(
     </div>
 
     <ActionDock>
-      <RollPanel v-if="game.phase === 'roll'" />
-      <BlizzardPanel v-else-if="game.phase === 'blizzard_pick'" />
-      <template v-else-if="game.phase === 'betting' || game.phase === 'clip'">
+      <template v-if="game.phase === 'clip'">
         <DjDeck v-if="g.isDj.value" />
-        <BetPanel v-else-if="game.phase === 'betting'" />
         <ListeningPanel v-else />
       </template>
       <RevealCard v-else-if="game.phase === 'reveal'" />

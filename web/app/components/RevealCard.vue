@@ -8,8 +8,8 @@ const mover = computed(() => g.guesser.value?.name ?? '')
 </script>
 
 <template>
-  <section v-if="song" data-testid="reveal-card" class="flex flex-col gap-2 text-center">
-    <div>
+  <section v-if="song || g.game.value?.notice" data-testid="reveal-card" class="flex flex-col gap-2 text-center">
+    <div v-if="song">
       <p class="text-sm text-ink-muted">{{ $t('reveal.title') }}</p>
       <h2 data-testid="reveal-title" class="text-2xl text-secondary [overflow-wrap:anywhere]">{{ song.title }}</h2>
       <p>
@@ -20,7 +20,7 @@ const mover = computed(() => g.guesser.value?.name ?? '')
       </p>
     </div>
     <div v-if="result" data-testid="reveal-result" class="text-sm">
-      <p class="text-lg font-bold" :class="result.steps > 0 ? 'text-success' : 'text-danger'">
+      <p class="text-lg font-bold" :class="result.result === 'none' ? 'text-danger' : 'text-success'">
         {{ $t(`reveal.results.${result.result}`) }}
       </p>
       <p>
@@ -30,7 +30,6 @@ const mover = computed(() => g.guesser.value?.name ?? '')
             : $t('reveal.stays', { name: mover, end: formatNumber(result.end) })
         }}
       </p>
-      <p v-if="result.cassette_lost" class="text-danger">{{ $t('reveal.cassetteLost') }}</p>
     </div>
     <UButton
       v-if="!final && g.can('continue')"

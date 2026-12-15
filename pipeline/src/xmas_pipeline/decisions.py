@@ -139,6 +139,14 @@ def chunked(items: Sequence[str], size: int) -> Iterator[list[str]]:
         yield list(items[start : start + size])
 
 
+YEAR_NOTE_FLAGS = frozenset({"year_mismatch", "year_not_verified", "year_check_failed"})
+
+
+def needs_human_check(flags: Sequence[str]) -> bool:
+    """Year flags are notes that Claude reconciles; only video problems need a person."""
+    return any(flag not in YEAR_NOTE_FLAGS for flag in flags)
+
+
 def compute_flags(entry: Mapping[str, Any]) -> list[str]:
     """All reasons that a song needs a human check, derived from its state entry."""
     flags: list[str] = []

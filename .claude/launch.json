@@ -1,7 +1,29 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "backend-e2e", "runtimeExecutable": "sh", "runtimeArgs": ["web/e2e/start-backend.sh"], "port": 8765 },
-    { "name": "web-built", "runtimeExecutable": "bun", "runtimeArgs": ["web/e2e/serve.ts"], "port": 4173 }
+    {
+      "name": "backend-e2e",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "web/e2e/start-backend.sh"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "web-built",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": [
+        "web/e2e/serve.ts"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "backend-real-data",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/s/094439150688/scratchpad/real-backend.sh"
+      ],
+      "port": 8765
+    }
   ]
 }

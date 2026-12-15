@@ -1,4 +1,5 @@
-import type { ActionDraft, Category, ClientAction, JudgeResult, StateView } from '~/types/game'
+import type { ActionDraft, ClientAction, JudgeResult, StateView } from '~/types/game'
+import { RULES } from '~/utils/rules'
 
 const PENDING_TIMEOUT_MS = 8000
 let pendingTimer: ReturnType<typeof setTimeout> | undefined
@@ -11,7 +12,6 @@ export function useGame() {
   const socket = useSocket()
   const { polite } = useAnnouncer() // Nuxt's built-in announcer (live region)
   const { $i18n } = useNuxtApp()
-  const { formatNumber } = useFormat()
 
   const mySeat = computed(() => game.value?.you.seat ?? -1)
   const role = computed(() => game.value?.you.role ?? null)
@@ -35,42 +35,26 @@ export function useGame() {
   }
 
   // ---- announcements for the live region (R20). Song data only after the reveal. --------------
-  function categoryName(category: string | null) {
-    return category ? $i18n.t(`categories.${category}`) : ''
-  }
-
   function describe(previous: StateView | null, next: StateView): string | null {
     const turnChanged = previous === null || previous.turn !== next.turn
     const phaseChanged = previous === null || previous.phase !== next.phase
-    const nextRole = next.you.role
     const guesserName = next.players.find((p) => p.seat === next.guesser)?.name ?? ''
     if (!turnChanged && !phaseChanged) return null
     switch (next.phase) {
-      case 'roll':
-        return nextRole === 'guesser'
+      case 'clip':
+        return next.you.role === 'guesser'
           ? $i18n.t('announce.yourTurn')
           : $i18n.t('announce.turnOf', { name: guesserName })
-      case 'blizzard_pick':
-        return nextRole === 'dj'
-          ? $i18n.t('announce.blizzardDj')
-          : $i18n.t('announce.blizzardGuesser', { name: $i18n.t('roles.dj') })
-      case 'betting':
-        return $i18n.t('announce.category', {
-          roll: formatNumber(next.last_roll ?? 0),
-          category: categoryName(next.category),
-        })
-      case 'clip':
-        return nextRole === 'guesser' ? $i18n.t('announce.clipStarted') : $i18n.t('announce.clipDj')
       case 'gift':
         return next.gift_card
           ? $i18n.t('announce.gift', {
               title: $i18n.t(`gift.cards.${next.gift_card}.title`),
-              description: $i18n.t(`gift.cards.${next.gift_card}.description`),
+              description: $i18n.t(`gift.cards.${next.gift_card}.description`, { steps: RULES.sleighBoost }),
             })
           : null
       case 'reveal': {
         const song = next.song
-        if (!song) return null
+        if (!song) return next.notice ? $i18n.t(`notices.${next.notice}`) : null
         const result = next.result ? $i18n.t(`reveal.results.${next.result.result}`) : ''
         return $i18n.t('announce.reveal', { title: song.title, artist: song.artist, year: String(song.year), result })
       }
@@ -127,14 +111,9 @@ export function useGame() {
     reset,
     applyState,
     applyError,
-    roll: () => act({ type: 'roll' }),
-    bet: () => act({ type: 'bet', amount: 1 }),
-    play: () => act({ type: 'play' }),
-    nextStage: () => act({ type: 'next_stage' }),
     judge: (result: JudgeResult) => act({ type: 'judge', result }),
     nextSong: () => act({ type: 'next_song' }),
     continueTurn: () => act({ type: 'continue' }),
-    chooseCategory: (category: Category) => act({ type: 'choose_category', category }),
     rematch: () => act({ type: 'rematch' }),
   }
 }

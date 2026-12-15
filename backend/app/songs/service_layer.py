@@ -1,4 +1,5 @@
 import json
+from dataclasses import dataclass, field
 from pathlib import Path
 from random import Random
 
@@ -8,6 +9,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.songs.exceptions import InvalidSongFile, SongNotFound
 from app.songs.models import ReviewStatus, Song
+from app.songs.pipeline_state import PipelineEntry, load_pipeline_state, song_key
 from app.songs.schema import SongSeed, SongStats
 
 CHRISTMAS_TAG = "christmas"
@@ -28,23 +30,67 @@ def parse_seed_file(path: Path) -> list[SongSeed]:
         raise InvalidSongFile(str(error)) from error
 
 
-async def load_seed(session: AsyncSession, path: Path) -> int:
-    """Insert songs that are not in the database yet. Keep marks and edits of known songs."""
-    seeds = parse_seed_file(path)
-    existing = {
-        (artist, title)
-        for artist, title in (await session.execute(select(Song.artist, Song.title)))
-    }
-    added = 0
+@dataclass
+class SyncReport:
+    inserted: int = 0
+    updated: int = 0
+    flagged: int = 0
+    warnings: list[str] = field(default_factory=list)
+
+
+def apply_file_fields(song: Song, seed: SongSeed) -> bool:
+    """Update the pipeline fields of a known song. Return True when anything changed.
+
+    start_seconds and review_status are never taken from the file, except that a
+    changed video_id puts the status back to unreviewed.
+    """
+    changed = False
+    for name in ("year", "tags", "difficulty", "fallback_url"):
+        value = getattr(seed, name)
+        if getattr(song, name) != value:
+            setattr(song, name, value)
+            changed = True
+    if song.video_id != seed.video_id:
+        song.video_id = seed.video_id
+        song.review_status = ReviewStatus.UNREVIEWED
+        changed = True
+    return changed
+
+
+async def sync_songs(
+    session: AsyncSession, songs_path: Path, state_path: Path | None = None
+) -> SyncReport:
+    """Sync songs.json and the pipeline state into the database (D20). Idempotent.
+
+    Songs that are no longer in the file stay in the database.
+    """
+    seeds = parse_seed_file(songs_path)
+    report = SyncReport()
+    entries: dict[str, PipelineEntry] = {}
+    if state_path is not None:
+        entries, report.warnings = load_pipeline_state(state_path)
+    known = {(song.artist, song.title): song for song in await session.scalars(select(Song))}
     for seed in seeds:
         key = (seed.artist, seed.title)
-        if key in existing:
-            continue
-        existing.add(key)
-        session.add(Song(**seed.model_dump()))
-        added += 1
+        song = known.get(key)
+        if song is None:
+            known[key] = Song(**seed.model_dump(), review_status=ReviewStatus.UNREVIEWED)
+            session.add(known[key])
+            report.inserted += 1
+        elif apply_file_fields(song, seed):
+            report.updated += 1
+    for (artist, title), song in known.items():
+        entry = entries.get(song_key(artist, title))
+        if entry and entry.needs_check and song.review_status is ReviewStatus.UNREVIEWED:
+            song.review_status = ReviewStatus.NEEDS_CHECK
+            report.flagged += 1
     await session.commit()
-    return added
+    return report
+
+
+async def load_seed(session: AsyncSession, path: Path) -> int:
+    """Insert songs that are not in the database yet. Return how many were added."""
+    return (await sync_songs(session, path)).inserted
 
 
 async def get_song(session: AsyncSession, song_id: int) -> Song:

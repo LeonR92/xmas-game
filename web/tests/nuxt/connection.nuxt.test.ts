@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest'
 import { FakeWebSocket } from '../support/fakeSocket'
 import { byId, mountApp, openGame, push, settle, storeSeat, t } from '../support/harness'
-import { makeState, rollGuesser } from '../support/states'
+import { clip, makeState } from '../support/states'
 
 describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
   it('shows a loading state until the first state arrives, then the game', async () => {
@@ -12,21 +12,21 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
     socket.open()
     await settle()
     expect(socket.sent).toEqual([{ type: 'hello', token: 'tok0' }])
-    await push(socket, rollGuesser())
+    await push(socket, clip('guesser'))
     expect(byId(wrapper, 'room-loading').exists()).toBe(false)
-    expect(byId(wrapper, 'roll-button').exists()).toBe(true)
+    expect(byId(wrapper, 'listening').exists()).toBe(true)
   })
 
   it('shows the offline banner, reconnects with backoff and re-sends hello (T8 client side)', async () => {
     vi.useFakeTimers()
-    const { wrapper, socket } = await openGame(rollGuesser())
+    const { wrapper, socket } = await openGame(clip('guesser'))
     expect(byId(wrapper, 'connection-banner').exists()).toBe(false)
 
     socket.serverClose(1006)
     await settle()
     expect(byId(wrapper, 'connection-banner').text()).toContain(t('connection.reconnecting'))
     // the last state stays on screen while we reconnect
-    expect(byId(wrapper, 'roll-button').exists()).toBe(true)
+    expect(byId(wrapper, 'listening').exists()).toBe(true)
 
     expect(FakeWebSocket.instances).toHaveLength(1)
     await vi.advanceTimersByTimeAsync(1000)
@@ -48,7 +48,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
 
   it('starts the backoff again after a successful connection', async () => {
     vi.useFakeTimers()
-    const { socket } = await openGame(rollGuesser())
+    const { socket } = await openGame(clip('guesser'))
     socket.serverClose(1006)
     await vi.advanceTimersByTimeAsync(1000)
     FakeWebSocket.last().serverClose(1006)
@@ -56,7 +56,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
     const ok = FakeWebSocket.last()
     ok.open()
     await settle()
-    ok.serverSend(rollGuesser())
+    ok.serverSend(clip('guesser'))
     await settle()
     ok.serverClose(1006)
     await vi.advanceTimersByTimeAsync(999)
@@ -67,7 +67,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
 
   it('reconnects at once when the network returns and shows offline while it is gone', async () => {
     vi.useFakeTimers()
-    const { wrapper, socket } = await openGame(rollGuesser())
+    const { wrapper, socket } = await openGame(clip('guesser'))
     window.dispatchEvent(new Event('offline'))
     socket.serverClose(1006)
     await settle()
@@ -81,7 +81,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
 
   it('lets the player retry at once', async () => {
     vi.useFakeTimers()
-    const { wrapper, socket } = await openGame(rollGuesser())
+    const { wrapper, socket } = await openGame(clip('guesser'))
     socket.serverClose(1006)
     await settle()
     await byId(wrapper, 'retry-button').trigger('click')
@@ -89,7 +89,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
   })
 
   it('shows the other player as offline and keeps the game waiting (G3, G5)', async () => {
-    const state = rollGuesser()
+    const state = clip('guesser')
     state.players[1]!.connected = false
     const { wrapper } = await openGame(state)
     expect(byId(wrapper, 'peer-offline').text()).toContain(t('connection.peerOffline').replace('{name}', 'Ben'))
@@ -124,7 +124,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
 
   it('handles replacement by a newer tab (4000) without fighting for the seat', async () => {
     vi.useFakeTimers()
-    const { wrapper, socket } = await openGame(rollGuesser())
+    const { wrapper, socket } = await openGame(clip('guesser'))
     socket.serverClose(4000)
     await settle()
     expect(byId(wrapper, 'room-error').text()).toContain(t('errors.replaced'))
@@ -142,7 +142,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
   })
 
   it('shows a server error message next to the action that failed', async () => {
-    const { wrapper, socket } = await openGame(rollGuesser())
+    const { wrapper, socket } = await openGame(clip('guesser'))
     socket.serverSend({ type: 'error', code: 'wrong_phase', message: 'x' })
     await settle()
     expect(byId(wrapper, 'action-error').text()).toBe(t('errors.wrong_phase'))
@@ -150,7 +150,7 @@ describe('connection, reconnect and offline (R2, R16, D-offline)', () => {
 
   it('sends a ping while the connection is open', async () => {
     vi.useFakeTimers()
-    const { socket } = await openGame(rollGuesser())
+    const { socket } = await openGame(clip('guesser'))
     await vi.advanceTimersByTimeAsync(25_000)
     expect(socket.messages('ping').length).toBeGreaterThan(0)
   })

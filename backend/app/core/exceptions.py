@@ -30,3 +30,8 @@ class ForbiddenError(DomainError):
 class InvalidInputError(DomainError):
     code = "invalid_input"
     message = "Invalid input"
+
+
+class TooManyRequestsError(DomainError):
+    code = "too_many_requests"
+    message = "Too many requests"

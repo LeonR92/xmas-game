@@ -8,10 +8,10 @@ export const TREE_SQUARE = 30
 export const COLUMNS = 6
 export const CELL = 100 / COLUMNS
 export const BOARD_TOP = 11
-export const BOARD_HEIGHT = BOARD_TOP + 5 * CELL + 24
+export const BOARD_HEIGHT = BOARD_TOP + 5 * CELL + 30
 
 export function squarePosition(square: number): { x: number; y: number } {
-  if (square >= TREE_SQUARE) return { x: 100 - CELL / 2 - 2, y: BOARD_TOP + 5 * CELL + 7 }
+  if (square >= TREE_SQUARE) return { x: 88, y: BOARD_TOP + 5 * CELL + 9 }
   const row = Math.floor(square / COLUMNS)
   const index = square % COLUMNS
   const column = row % 2 === 0 ? index : COLUMNS - 1 - index

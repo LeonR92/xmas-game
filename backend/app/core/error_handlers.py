@@ -9,6 +9,7 @@ from app.core.exceptions import (
     ForbiddenError,
     InvalidInputError,
     NotFoundError,
+    TooManyRequestsError,
 )
 
 STATUS_BY_KIND: tuple[tuple[type[DomainError], int], ...] = (
@@ -16,6 +17,7 @@ STATUS_BY_KIND: tuple[tuple[type[DomainError], int], ...] = (
     (ConflictError, 409),
     (ForbiddenError, 403),
     (InvalidInputError, 422),
+    (TooManyRequestsError, 429),
 )
 
 

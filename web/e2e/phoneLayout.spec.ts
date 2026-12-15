@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 import { THEMES, control, newPlayer, setTheme, settleTransitions, tid, type Player } from './helpers'
 
-/** T67 (Amendment A1): on a phone the main control of every action phase is on screen without scrolling. */
+/** T67 (Amendment A1, A3): on a phone the main control of every action phase is on screen without scrolling. */
 const VIEWPORTS = [
   { width: 360, height: 740 },
   { width: 375, height: 812 },
@@ -73,36 +73,24 @@ for (const viewport of VIEWPORTS) {
       await expect(tid(a.page, 'room-code')).toBeVisible()
       const code = (await tid(a.page, 'room-code').innerText()).trim()
       await control(a.page, 'first', { seat: 0 })
-      await control(a.page, 'dice', { values: [1, 6, 4, 2] })
       await b.page.goto('/')
       await tid(b.page, 'name-input').fill('Ben')
       await tid(b.page, 'code-input').fill(code)
       await tid(b.page, 'join-button').click()
 
-      // roll, and the Start label with both pieces on square 0
-      await expect(tid(a.page, 'roll-button')).toBeVisible()
-      await expect(tid(b.page, 'turn-banner')).toBeVisible()
-      await eachTheme([[a.page, 'roll-button']], (p, id) => assertReachable(p, id, `${size} roll`))
+      // turn 1: the clip is on at once, and the Start label with both pieces on square 0
+      await expect(tid(a.page, 'listening')).toBeVisible()
+      await expect(tid(b.page, 'judge-both')).toBeVisible()
+      // The DJ dock is tall, so the DJ board folds into the summary (A2). The guesser board shows the Start label.
+      await eachTheme([[a.page, 'start-label']], async (p) => assertStartLabel(p, `${size} start`))
       await eachTheme(
-        [[a.page, 'start-label'], [b.page, 'start-label']],
-        async (p) => assertStartLabel(p, `${size} start`),
-      )
-
-      // betting without cassettes (guesser has no bet control) and DJ with Play
-      await control(a.page, 'cassettes', { code, seat: 0, count: 0 })
-      await tid(a.page, 'roll-button').click()
-      await expect(tid(b.page, 'play-button')).toBeVisible()
-      await eachTheme(
-        [[a.page, 'category-badge'], [b.page, 'play-button']],
-        (p, id) => assertReachable(p, id, `${size} betting without cassettes`),
-      )
-      await tid(b.page, 'play-button').click()
-      await expect(tid(b.page, 'judge-correct')).toBeVisible()
-      await eachTheme(
-        [[a.page, 'listening'], [b.page, 'replay-button'], [b.page, 'judge-correct'], [b.page, 'judge-wrong']],
+        [[a.page, 'listening'], [b.page, 'play-button'], [b.page, 'judge-both'], [b.page, 'judge-one'], [b.page, 'judge-none']],
         (p, id) => assertReachable(p, id, `${size} clip`),
       )
-      await tid(b.page, 'judge-correct').click()
+      await tid(b.page, 'play-button').click()
+      await expect(tid(b.page, 'replay-button')).toBeVisible()
+      await eachTheme([[b.page, 'replay-button']], (p, id) => assertReachable(p, id, `${size} clip after play`))
+      await tid(b.page, 'judge-both').click()
       await expect(tid(a.page, 'continue-button')).toBeVisible()
       await eachTheme(
         [[a.page, 'continue-button'], [b.page, 'continue-button']],
@@ -110,32 +98,12 @@ for (const viewport of VIEWPORTS) {
       )
       await tid(a.page, 'continue-button').click()
 
-      // turn 2: Ben guesses and lands on Blizzard (square 8)
-      await expect(tid(b.page, 'roll-button')).toBeVisible()
-      await control(a.page, 'position', { code, seat: 1, position: 2 })
-      await tid(b.page, 'roll-button').click()
-      await expect(tid(a.page, 'blizzard-option-artist')).toBeVisible()
-      await eachTheme(
-        [[a.page, 'blizzard-option-artist'], [a.page, 'blizzard-option-intro_sprint'], [b.page, 'blizzard-wait']],
-        (p, id) => assertReachable(p, id, `${size} blizzard`),
-      )
-      await tid(a.page, 'blizzard-option-artist').click()
-
-      // betting with cassettes
-      await expect(tid(b.page, 'bet-button')).toBeVisible()
-      await eachTheme(
-        [[b.page, 'bet-button'], [a.page, 'play-button']],
-        (p, id) => assertReachable(p, id, `${size} betting with cassettes`),
-      )
-      await tid(a.page, 'play-button').click()
-      await tid(a.page, 'judge-wrong').click()
-      await tid(b.page, 'continue-button').click()
-
-      // turn 3: Anna rolls onto a Gift box (square 4 from the start)
-      await expect(tid(a.page, 'roll-button')).toBeVisible()
-      await control(a.page, 'position', { code, seat: 0, position: 0 })
-      await control(a.page, 'card', { code, card: 'slippery_ice' })
-      await tid(a.page, 'roll-button').click()
+      // turn 2: Ben answers onto the Gift box (square 3 plus "None correct" is square 4)
+      await expect(tid(b.page, 'listening')).toBeVisible()
+      await control(a.page, 'position', { code, seat: 1, position: 3 })
+      await control(a.page, 'card', { code, card: 'encore' })
+      await tid(a.page, 'judge-none').click()
+      await tid(a.page, 'continue-button').click()
       await expect(tid(a.page, 'gift-card')).toBeVisible()
       await eachTheme(
         [[a.page, 'continue-button'], [b.page, 'continue-button']],
@@ -143,10 +111,10 @@ for (const viewport of VIEWPORTS) {
       )
       await tid(b.page, 'continue-button').click()
 
-      // turn 4: Ben reaches the tree
-      await expect(tid(b.page, 'roll-button')).toBeVisible()
+      // turn 3: Encore keeps Ben as the guesser. Anna judges and Ben reaches the tree.
+      await expect(tid(b.page, 'listening')).toBeVisible()
       await control(a.page, 'position', { code, seat: 1, position: 28 })
-      await tid(b.page, 'roll-button').click()
+      await tid(a.page, 'judge-both').click()
       await expect(tid(b.page, 'winner')).toBeVisible()
       await eachTheme(
         [[a.page, 'rematch-button'], [b.page, 'rematch-button']],

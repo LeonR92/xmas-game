@@ -1,4 +1,4 @@
-"""Unit tests for the pure rule tables (T15, T22, T25, T26, T45 and move clamping)."""
+"""Unit tests for the pure rule tables (T74, T75, T79, T86, T87, T89 and move clamping)."""
 
 from __future__ import annotations
 
@@ -8,27 +8,31 @@ import pytest
 
 from app.game import rules
 
-CATEGORIES = {
-    "artist",
-    "title",
-    "year",
-    "intro_sprint",
-    "christmas_bonus",
-    "blizzard",
-    "gift_box",
-}
+GIFT_SQUARES = (4, 11, 18, 24)
+CHRISTMAS_SQUARES = (7, 14, 21, 27)
 
 
-def test_board_has_30_squares_all_categories_and_four_gift_boxes() -> None:
+def test_board_layout_is_the_golden_list() -> None:
+    """T79: squares 1 to 29 use the D27 layout. No old category is left."""
     board = rules.build_board()
     assert len(board) == 31
     assert board[0] == "start"
     assert board[30] == "tree"
-    squares = board[1:30]
-    assert set(squares) == CATEGORIES
-    assert squares.count("gift_box") == 4
+    expected = ["song"] * 29
+    for square in GIFT_SQUARES:
+        expected[square - 1] = "gift_box"
+    for square in CHRISTMAS_SQUARES:
+        expected[square - 1] = "christmas_bonus"
+    assert list(board[1:30]) == expected
+    assert set(board[1:30]) == {"song", "christmas_bonus", "gift_box"}
+    assert board[1:30].count("song") == 21
+
+
+def test_no_two_special_squares_touch_and_the_tree_is_no_gift_box() -> None:
+    board = rules.build_board()
+    special = [i for i, kind in enumerate(board[1:30], start=1) if kind != "song"]
+    assert all(b - a > 1 for a, b in itertools.pairwise(special))
     assert "gift_box" not in board[30:]
-    assert all(a != b for a, b in itertools.pairwise(squares))
 
 
 def test_board_order_is_fixed() -> None:
@@ -36,74 +40,58 @@ def test_board_order_is_fixed() -> None:
 
 
 @pytest.mark.parametrize(
-    ("category", "result", "stage", "steps", "correct"),
+    ("square", "result", "steps"),
     [
-        ("artist", "correct", 1, 2, True),
-        ("artist", "wrong", 1, 0, False),
-        ("title", "correct", 1, 2, True),
-        ("title", "wrong", 1, 0, False),
-        ("year", "exact", 1, 3, True),
-        ("year", "within_one", 1, 1, True),
-        ("year", "wrong", 1, 0, False),
-        ("intro_sprint", "correct", 1, 3, True),
-        ("intro_sprint", "correct", 2, 2, True),
-        ("intro_sprint", "correct", 3, 1, True),
-        ("intro_sprint", "wrong", 3, 0, False),
-        ("christmas_bonus", "correct", 1, 3, True),
-        ("christmas_bonus", "wrong", 1, 0, False),
+        ("song", "both", 3),
+        ("song", "one", 2),
+        ("song", "none", 1),
+        ("start", "both", 3),
+        ("start", "one", 2),
+        ("start", "none", 1),
+        ("christmas_bonus", "both", 4),
+        ("christmas_bonus", "one", 3),
+        ("christmas_bonus", "none", 1),
     ],
 )
-def test_base_move_table(category: str, result: str, stage: int, steps: int, correct: bool) -> None:
-    outcome = rules.compute_move(category, result, stage, bet=False, double_dip=False)
-    assert (outcome.steps, outcome.correct, outcome.doubled) == (steps, correct, False)
-
-
-@pytest.mark.parametrize(("bet", "double_dip"), [(True, False), (False, True), (True, True)])
-def test_bet_and_double_dip_double_once(bet: bool, double_dip: bool) -> None:
-    outcome = rules.compute_move("title", "correct", 1, bet=bet, double_dip=double_dip)
-    assert outcome.steps == 4
-    assert outcome.doubled is True
-
-
-def test_christmas_bonus_adds_one_before_doubling() -> None:
-    outcome = rules.compute_move("christmas_bonus", "correct", 1, bet=True, double_dip=False)
-    assert outcome.steps == 6
-
-
-def test_wrong_answer_never_doubles() -> None:
-    outcome = rules.compute_move("artist", "wrong", 1, bet=True, double_dip=True)
-    assert (outcome.steps, outcome.doubled) == (0, False)
+def test_move_table(square: str, result: str, steps: int) -> None:
+    """T74, T75: 3 / 2 / 1 squares, and +1 on a Christmas square for both and one."""
+    outcome = rules.compute_move(square, result, double_dip=False)
+    assert (outcome.steps, outcome.doubled) == (steps, False)
 
 
 @pytest.mark.parametrize(
-    ("category", "stage", "options"),
+    ("square", "result", "steps", "doubled"),
     [
-        ("artist", 1, ("correct", "wrong")),
-        ("title", 1, ("correct", "wrong")),
-        ("christmas_bonus", 1, ("correct", "wrong")),
-        ("year", 1, ("exact", "within_one", "wrong")),
-        ("intro_sprint", 1, ("correct",)),
-        ("intro_sprint", 2, ("correct",)),
-        ("intro_sprint", 3, ("correct", "wrong")),
+        ("song", "both", 6, True),
+        ("song", "one", 4, True),
+        ("song", "none", 1, False),
+        ("christmas_bonus", "both", 8, True),  # (3 + 1) x 2, T87
+        ("christmas_bonus", "one", 6, True),
+        ("christmas_bonus", "none", 1, False),
     ],
 )
-def test_judge_options(category: str, stage: int, options: tuple[str, ...]) -> None:
-    assert rules.judge_options(category, stage) == options
+def test_double_dip_doubles_the_whole_move_and_only_for_both_and_one(
+    square: str, result: str, steps: int, doubled: bool
+) -> None:
+    """T86, T87: the Christmas extra is doubled too; "none" neither doubles nor consumes."""
+    outcome = rules.compute_move(square, result, double_dip=True)
+    assert (outcome.steps, outcome.doubled) == (steps, doubled)
+
+
+def test_the_judge_options_are_both_one_none() -> None:
+    assert rules.JUDGE_OPTIONS == ("both", "one", "none")
 
 
 @pytest.mark.parametrize(
     ("position", "delta", "expected"),
-    [(29, 2, 30), (28, 3, 30), (28, 2, 30), (1, -2, 0), (0, -2, 0), (10, 2, 12)],
+    [(29, 2, 30), (28, 3, 30), (27, 8, 30), (29, 1, 30), (10, 2, 12), (0, 3, 3)],
 )
-def test_move_position_is_clamped(position: int, delta: int, expected: int) -> None:
+def test_move_position_stops_on_30(position: int, delta: int, expected: int) -> None:
     assert rules.move_position(position, delta) == expected
 
 
-def test_deck_has_seven_cards_or_six_without_cassettes() -> None:
-    full = rules.build_deck(cassettes_enabled=True)
-    assert len(full) == 7 == len(set(full))
-    assert "mixtape_thief" in full
-    reduced = rules.build_deck(cassettes_enabled=False)
-    assert len(reduced) == 6
-    assert "mixtape_thief" not in reduced
-    assert set(reduced) == set(full) - {"mixtape_thief"}
+def test_the_deck_has_exactly_the_three_cards() -> None:
+    """T89"""
+    deck = rules.build_deck()
+    assert sorted(deck) == ["double_dip", "encore", "sleigh_boost"]
+    assert len(deck) == 3

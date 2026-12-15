@@ -7,6 +7,45 @@ const props = defineProps<{ squares: SquareKind[]; players: PlayerView[] }>()
 const { t } = useI18n()
 const { formatNumber } = useFormat()
 
+// Show or hide the board. The player's choice is kept on the device. Without a choice the board
+// folds into a summary when the space above the action dock is too small for it (Amendment A2).
+const STORAGE_KEY = 'xmas-board'
+function readChoice(): 'show' | 'hide' | null {
+  try {
+    const value = localStorage.getItem(STORAGE_KEY)
+    return value === 'show' || value === 'hide' ? value : null
+  } catch {
+    return null
+  }
+}
+const choice = ref<'show' | 'hide' | null>(readChoice())
+const dockHeight = useState<number>('dock-height', () => 0)
+const viewport = ref({ height: import.meta.client ? window.innerHeight : 800, rem: 16 })
+function measure() {
+  viewport.value = { height: window.innerHeight, rem: Number.parseFloat(getComputedStyle(document.documentElement).fontSize) || 16 }
+}
+onMounted(() => {
+  measure()
+  window.addEventListener('resize', measure)
+})
+onBeforeUnmount(() => window.removeEventListener('resize', measure))
+const tooSmall = computed(() => viewport.value.height - dockHeight.value < 32.5 * viewport.value.rem)
+const compact = computed(() => (choice.value ? choice.value === 'hide' : tooSmall.value))
+const legendOpen = ref(false)
+
+function toggleBoard() {
+  choice.value = compact.value ? 'show' : 'hide'
+  try {
+    localStorage.setItem(STORAGE_KEY, choice.value)
+  } catch {
+    /* the choice still applies for this visit */
+  }
+}
+
+function where(player: PlayerView): string {
+  return player.position === 0 ? t('board.start') : formatNumber(player.position)
+}
+
 const pct = (x: number, y: number) => ({
   left: `${x}%`,
   top: `${(y / BOARD_HEIGHT) * 100}%`,
@@ -19,7 +58,7 @@ const road = computed(() => {
 })
 
 const squareList = computed(() =>
-  Array.from({ length: BOARD_SIZE }, (_, i) => ({ index: i, kind: (props.squares[i] ?? 'artist') as SquareKind, ...squarePosition(i) })),
+  Array.from({ length: BOARD_SIZE }, (_, i) => ({ index: i, kind: (props.squares[i] ?? 'song') as SquareKind, ...squarePosition(i) })),
 )
 
 function playerText(player: PlayerView): string {
@@ -32,27 +71,79 @@ function playerText(player: PlayerView): string {
   })
 }
 
+const PIECE_WIDTH = 13
 function piecePlace(player: PlayerView) {
   const base = squarePosition(player.position)
   const together = props.players.every((p) => p.position === player.position)
   // Pieces stand above their square, so the number or the Start label stays readable.
-  const shift = together ? (player.seat === 0 ? -CELL * 0.2 : CELL * 0.2) : player.seat === 0 ? -CELL * 0.08 : CELL * 0.08
-  return { x: base.x + shift, y: base.y - CELL * 0.62 }
+  let x = base.x + (player.seat === 0 ? -CELL * 0.08 : CELL * 0.08)
+  if (together) {
+    // Side by side with a gap, moved as a pair so neither leaves the board.
+    const half = PIECE_WIDTH / 2 + 0.8
+    const left = Math.max(base.x - half, PIECE_WIDTH / 2 + 0.5)
+    x = player.seat === 0 ? left : left + PIECE_WIDTH + 1.6
+  }
+  return { x, y: base.y - CELL * 0.62 }
 }
 </script>
 
 <template>
-  <section class="rounded-2xl border border-default bg-surface-raised p-3" aria-labelledby="board-title">
+  <section aria-labelledby="board-title">
     <h2 id="board-title" class="sr-only">{{ $t('board.title') }}</h2>
     <ul data-testid="board-players" class="sr-only">
       <li v-for="player in players" :key="player.seat" :data-testid="`board-player-${player.seat}`">{{ playerText(player) }}</li>
     </ul>
-    <div data-testid="board-visual" aria-hidden="true" class="@container relative w-full overflow-hidden rounded-xl bg-primary-950/50" :style="{ aspectRatio: `100 / ${BOARD_HEIGHT}`, width: `min(100%, max(15rem, calc((100dvh - var(--dock-h, 0px) - 15rem) * ${100 / BOARD_HEIGHT})))`, marginInline: 'auto' }">
+    <div class="mb-1 flex items-center justify-between gap-2">
+      <UButton
+        v-if="!compact"
+        data-testid="legend-toggle"
+        color="neutral"
+        variant="link"
+        size="md"
+        class="min-h-11"
+        aria-controls="board-legend"
+        :aria-expanded="legendOpen"
+        :label="$t('board.legend')"
+        :trailing-icon="legendOpen ? 'i-heroicons-chevron-up' : 'i-heroicons-chevron-down'"
+        @click="legendOpen = !legendOpen"
+      />
+      <span v-else />
+      <UButton
+        data-testid="board-toggle"
+        color="neutral"
+        variant="outline"
+        size="md"
+        class="min-h-11"
+        aria-controls="board-panel"
+        :aria-expanded="!compact"
+        :label="compact ? $t('board.show') : $t('board.hide')"
+        :icon="compact ? 'i-heroicons-eye' : 'i-heroicons-eye-slash'"
+        @click="toggleBoard"
+      />
+    </div>
+    <ul v-show="legendOpen && !compact" id="board-legend" class="mb-2 grid grid-cols-2 gap-x-3 gap-y-1 text-sm">
+      <li v-for="category in LEGEND_CATEGORIES" :key="category" :data-testid="`legend-${category}`" class="flex items-center gap-2" :class="CATEGORY_STYLE[category].text">
+        <UIcon :name="CATEGORY_STYLE[category].icon" class="size-5 shrink-0" aria-hidden="true" />
+        <span class="text-ink">{{ $t(`categories.${category}`) }}</span>
+      </li>
+    </ul>
+    <div id="board-panel">
+    <p v-if="compact" data-testid="board-summary" aria-hidden="true" class="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border border-default bg-surface-raised px-3 py-2 text-lg">
+      <template v-for="(player, i) in players" :key="player.seat">
+        <span v-if="i > 0">{{ ' · ' }}</span>
+        <span class="inline-flex items-center gap-2">
+          <SleighArt v-if="player.seat === 0" class="h-5 w-8 shrink-0" />
+          <ReindeerArt v-else class="h-5 w-6 shrink-0" />
+          <span class="font-bold">{{ `${player.name} ${where(player)}` }}</span>
+        </span>
+      </template>
+    </p>
+    <div v-else data-testid="board-visual" aria-hidden="true" class="@container relative w-full overflow-hidden rounded-xl border border-default bg-(--ground)" :style="{ aspectRatio: `100 / ${BOARD_HEIGHT}`, width: `min(100%, max(15rem, calc((100dvh - var(--dock-h, 0px) - 15rem) * ${100 / BOARD_HEIGHT})))`, marginInline: 'auto' }">
       <VillageArt />
       <svg class="absolute inset-0 size-full" :viewBox="`0 0 100 ${BOARD_HEIGHT}`" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path :d="road" fill="none" class="stroke-ink" stroke-opacity="0.22" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
-        <path :d="road" fill="none" class="stroke-ink-muted" stroke-opacity="0.4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-        <path :d="road" fill="none" class="stroke-ink" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="2 3" stroke-linecap="round" />
+        <path :d="road" fill="none" class="stroke-(--road-edge)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+        <path :d="road" fill="none" class="stroke-(--road)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+        <path :d="road" fill="none" class="stroke-ink" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 3" stroke-linecap="round" />
       </svg>
       <template v-for="square in squareList" :key="square.index">
         <div
@@ -66,7 +157,7 @@ function piecePlace(player: PlayerView) {
           <UIcon v-else :name="square.index === 0 ? CATEGORY_STYLE.start.icon : CATEGORY_STYLE[square.kind].icon" class="size-[46%]" :class="CATEGORY_STYLE[square.kind].text" />
           <span :data-testid="square.index === 0 ? 'start-label' : undefined" class="leading-none text-ink" style="font-size: 3cqw">{{ square.index === 0 ? $t('board.start') : formatNumber(square.index) }}</span>
         </div>
-        <div v-else :data-testid="`square-${square.index}`" class="absolute -translate-x-1/2 -translate-y-1/2" :style="{ ...pct(square.x - 4, square.y - 2), width: '24%' }">
+        <div v-else :data-testid="`square-${square.index}`" class="absolute -translate-x-1/2 -translate-y-1/2" :style="{ ...pct(square.x, square.y + 8), width: '18%' }">
           <TreeArt class="w-full" />
         </div>
       </template>
@@ -82,14 +173,6 @@ function piecePlace(player: PlayerView) {
         <span class="max-w-full truncate rounded bg-ink px-1 font-bold leading-tight text-surface" style="font-size: 2.6cqw">{{ player.name }}</span>
       </div>
     </div>
-    <details class="mt-2">
-      <summary class="flex min-h-11 cursor-pointer items-center text-sm text-ink-muted">{{ $t('board.legend') }}</summary>
-    <ul class="mt-1 grid grid-cols-2 gap-x-3 gap-y-1 text-sm">
-      <li v-for="category in LEGEND_CATEGORIES" :key="category" :data-testid="`legend-${category}`" class="flex items-center gap-2" :class="CATEGORY_STYLE[category].text">
-        <UIcon :name="CATEGORY_STYLE[category].icon" class="size-5 shrink-0" aria-hidden="true" />
-        <span class="text-ink">{{ $t(`categories.${category}`) }}</span>
-      </li>
-    </ul>
-    </details>
+    </div>
   </section>
 </template>

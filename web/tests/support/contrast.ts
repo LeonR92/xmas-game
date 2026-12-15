@@ -83,6 +83,12 @@ export const PAIRS: Pair[] = [
     { fg: 'focus', bg, min: 3, use: 'focus indicator' },
     { fg: 'ui-border-accented', bg, min: 3, use: 'control border' },
   ]),
+  // Board art: the category colors and the ink outline must stand out from the ground and the road (A2).
+  ...(['ground', 'road'] as const).flatMap((bg): Pair[] =>
+    (['ink', 'ink-muted', 'accent', 'success', 'danger', 'ui-primary', 'ui-secondary'] as const).map(
+      (fg): Pair => ({ fg, bg, min: 3, use: `board piece, border or icon on the ${bg}` }),
+    ),
+  ),
   { fg: 'surface', bg: 'ui-secondary', min: 4.5, use: 'text on a solid secondary button' },
   { fg: 'surface', bg: 'ui-primary', min: 4.5, use: 'text on a solid primary button' },
   { fg: 'surface', bg: 'ink', min: 4.5, use: 'text on inverted chips' },

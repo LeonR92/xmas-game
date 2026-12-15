@@ -6,10 +6,12 @@
 const dock = ref<HTMLElement | null>(null)
 const inner = ref<HTMLElement | null>(null)
 const scrollable = ref(false)
+const dockHeight = useState<number>('dock-height', () => 0)
 let observer: ResizeObserver | undefined
 
 function measure() {
-  document.documentElement.style.setProperty('--dock-h', `${dock.value?.offsetHeight ?? 0}px`)
+  dockHeight.value = dock.value?.offsetHeight ?? 0
+  document.documentElement.style.setProperty('--dock-h', `${dockHeight.value}px`)
   scrollable.value = !!inner.value && inner.value.scrollHeight > inner.value.clientHeight + 1
 }
 
@@ -22,6 +24,7 @@ onMounted(() => {
 })
 onBeforeUnmount(() => {
   observer?.disconnect()
+  dockHeight.value = 0
   document.documentElement.style.removeProperty('--dock-h')
 })
 </script>
@@ -36,7 +39,7 @@ onBeforeUnmount(() => {
   >
     <div
       ref="inner"
-      class="mx-auto flex max-h-[58dvh] max-w-xl flex-col gap-2 overflow-y-auto px-3 py-2"
+      class="mx-auto flex max-h-[58dvh] max-w-xl flex-col gap-2 overflow-y-auto px-4 py-2"
       :tabindex="scrollable ? 0 : undefined"
     >
       <slot />

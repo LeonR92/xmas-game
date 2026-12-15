@@ -47,8 +47,8 @@ export async function settle() {
   await flushPromises()
 }
 
-export async function mountApp(route = '/') {
-  const wrapper = await mountSuspended(App, { route })
+export async function mountApp(route = '/', options: { attach?: boolean } = {}) {
+  const wrapper = await mountSuspended(App, { route, ...(options.attach ? { attachTo: document.body } : {}) })
   mounted.push(wrapper)
   await settle()
   return wrapper

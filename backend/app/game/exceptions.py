@@ -28,34 +28,4 @@ class WrongPhase(ConflictError):
 
 class InvalidResult(InvalidInputError):
     code = "invalid_result"
-    message = "This result is not possible for this category and stage"
-
-
-class InvalidCategory(InvalidInputError):
-    code = "invalid_category"
-    message = "The DJ can select Artist, Title, Year or Intro sprint"
-
-
-class InvalidBet(InvalidInputError):
-    code = "invalid_bet"
-    message = "A bet is exactly 1 cassette"
-
-
-class AlreadyBet(ConflictError):
-    code = "already_bet"
-    message = "A cassette is already bet in this turn"
-
-
-class NoCassettes(ConflictError):
-    code = "no_cassettes"
-    message = "You have no cassettes"
-
-
-class CassettesDisabled(ConflictError):
-    code = "cassettes_disabled"
-    message = "Cassettes are switched off"
-
-
-class NoMoreStages(ConflictError):
-    code = "no_more_stages"
-    message = "Intro sprint has 3 stages"
+    message = "The result is both, one or none"

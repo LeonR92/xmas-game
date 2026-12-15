@@ -3,6 +3,7 @@
  * Tailwind (@theme in main.css) and Nuxt UI (--ui-* below) read these variables.
  * Components use token classes only. assets/css tests/unit/contrast.test.ts checks every pair for WCAG 2.2 AA.
  *
+ * font-display = the display font of the theme (game name, headings, card titles). Body text stays Nunito.
  * primary   = the base hue of the theme (backgrounds, panels, board road)
  * secondary = the highlight hue (buttons, links, focus accents)
  */
@@ -39,9 +40,15 @@
   --success: #66da85;
   --danger: #ff847c;
   --focus: var(--secondary-300);
+  --ground: var(--primary-950);
+  --road: var(--primary-700);
+  --road-edge: var(--primary-800);
+  --snow: var(--primary-900);
+  --roof: var(--ink);
   --ui-primary: var(--primary-300);
   --ui-secondary: var(--secondary-400);
   --ui-border-accented: var(--primary-400);
+  --font-display: "Berkshire Swash", Georgia, serif;
   color-scheme: dark;
 }
 
@@ -77,9 +84,15 @@
   --success: #6de18b;
   --danger: #ff8b83;
   --focus: var(--secondary-300);
+  --ground: var(--primary-950);
+  --road: var(--primary-700);
+  --road-edge: var(--primary-800);
+  --snow: var(--primary-900);
+  --roof: var(--ink);
   --ui-primary: var(--primary-300);
   --ui-secondary: var(--secondary-400);
   --ui-border-accented: var(--primary-400);
+  --font-display: "Playfair Display", Georgia, serif;
   color-scheme: dark;
 }
 
@@ -115,9 +128,15 @@
   --success: #006b39;
   --danger: #bb061e;
   --focus: #0b4196;
+  --ground: #e7f1f9;
+  --road: #bfd0df;
+  --road-edge: #ffffff;
+  --snow: #ffffff;
+  --roof: #ffffff;
   --ui-primary: var(--primary-700);
   --ui-secondary: var(--secondary-700);
   --ui-border-accented: var(--primary-500);
+  --font-display: "Baloo 2", ui-rounded, system-ui, sans-serif;
   color-scheme: light;
 }
 
@@ -153,9 +172,15 @@
   --success: #2ff392;
   --danger: #ff7a8c;
   --focus: var(--accent);
+  --ground: var(--primary-950);
+  --road: var(--primary-700);
+  --road-edge: var(--primary-800);
+  --snow: var(--primary-900);
+  --roof: var(--ink);
   --ui-primary: var(--primary-300);
   --ui-secondary: var(--secondary-400);
   --ui-border-accented: var(--secondary-500);
+  --font-display: "Righteous", system-ui, sans-serif;
   color-scheme: dark;
 }
 

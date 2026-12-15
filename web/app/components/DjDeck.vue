@@ -1,24 +1,20 @@
 <script setup lang="ts">
 import { isDjSong } from '~/types/game'
-import { INTRO_SECONDS, LAST_INTRO_STAGE } from '~/utils/intro'
 
 const g = useGame()
 const player = useYouTubePlayer()
 const reduced = useReducedMotion()
-const { formatNumber } = useFormat()
 
 const host = ref<HTMLElement | null>(null)
 const peek = ref(false)
 const trouble = ref(false)
+const started = ref(false)
 let mounted = false
 
 const song = computed(() => {
   const value = g.game.value?.song
   return value && isDjSong(value) ? value : null
 })
-const phase = computed(() => g.game.value?.phase)
-const stage = computed(() => g.game.value?.stage ?? 1)
-const isSprint = computed(() => g.game.value?.category === 'intro_sprint')
 const hasProblem = computed(() => trouble.value || player.errorCode.value !== null || !song.value?.video_id)
 
 function ensurePlayer(videoId: string | undefined) {
@@ -34,32 +30,21 @@ function ensurePlayer(videoId: string | undefined) {
 onMounted(() => ensurePlayer(song.value?.video_id))
 watch(() => song.value?.video_id, (id) => {
   trouble.value = false
+  started.value = false
   ensurePlayer(id)
 })
 watch(() => g.game.value?.turn, () => {
   peek.value = false
   trouble.value = false
+  started.value = false
 })
 
-// The clip starts inside the tap handler, so the browser allows the sound.
+// The clip starts inside the tap handler, so the browser allows the sound. The server needs no message.
 function play() {
   const s = song.value
   if (!s) return
   player.playClip(s.clip_start_seconds, s.clip_duration_seconds)
-  if (g.can('play')) g.play()
-}
-
-function replay() {
-  const s = song.value
-  if (!s) return
-  player.playClip(s.clip_start_seconds, s.clip_duration_seconds)
-}
-
-function nextStage() {
-  const s = song.value
-  if (!s) return
-  player.playClip(0, INTRO_SECONDS[stage.value + 1] ?? s.clip_duration_seconds)
-  g.nextStage()
+  started.value = true
 }
 </script>
 
@@ -72,67 +57,35 @@ function nextStage() {
         <h2 id="deck-title" class="sr-only">{{ $t('deck.title') }}</h2>
         <CassetteArt :spinning="player.playing.value && !reduced" class="h-14 w-24 shrink-0" />
         <div class="flex min-w-0 flex-col items-center gap-1">
-          <p v-if="isSprint" data-testid="stage-label" class="text-sm text-ink-muted">
-            {{ $t('deck.stage', { stage: formatNumber(stage), total: formatNumber(LAST_INTRO_STAGE) }) }}
-          </p>
-          <p v-if="g.game.value.bet" data-testid="bet-placed" class="flex items-center gap-1 text-sm text-secondary">
-            <UIcon name="i-heroicons-film" class="size-4" aria-hidden="true" />
-            {{ $t('deck.betPlaced', { name: g.guesser.value?.name ?? '' }) }}
-          </p>
           <div class="flex flex-wrap items-center justify-center gap-2">
             <UButton
-              v-if="phase === 'betting'"
-              data-testid="play-button"
+              :data-testid="started ? 'replay-button' : 'play-button'"
               size="lg"
               color="secondary"
-              icon="i-heroicons-play"
+              :icon="started ? 'i-heroicons-arrow-path' : 'i-heroicons-play'"
               class="min-h-12 px-6"
-              :disabled="g.pending.value || !song"
-              :label="$t('deck.play')"
+              :disabled="!song"
+              :label="started ? $t('deck.replay') : $t('deck.play')"
               @click="play"
             />
-            <template v-else-if="phase === 'clip'">
-              <UButton
-                data-testid="replay-button"
-                size="lg"
-                color="secondary"
-                icon="i-heroicons-arrow-path"
-                class="min-h-12"
-                :disabled="!song"
-                :label="$t('deck.replay')"
-                @click="replay"
-              />
-              <UButton
-                v-if="g.can('next_stage')"
-                data-testid="next-stage-button"
-                size="lg"
-                color="secondary"
-                variant="outline"
-                icon="i-heroicons-forward"
-                class="min-h-12"
-                :disabled="g.pending.value"
-                :label="$t('deck.nextStage')"
-                @click="nextStage"
-              />
-            </template>
           </div>
         </div>
       </div>
     </div>
 
-    <div v-if="phase === 'clip'" class="flex flex-col gap-1">
+    <div class="flex flex-col gap-1">
       <h3 class="sr-only">{{ $t('deck.judge') }}</h3>
       <p class="text-center text-xs text-ink-muted">{{ $t('deck.judgeHint', { name: g.guesser.value?.name ?? '' }) }}</p>
-      <div class="grid grid-cols-2 gap-2">
+      <div class="grid grid-cols-3 gap-2">
         <UButton
           v-for="result in g.game.value.judge_options"
           :key="result"
           :data-testid="`judge-${result}`"
           size="lg"
-          class="min-h-12 justify-center"
-          :color="result === 'wrong' ? 'neutral' : 'secondary'"
-          :variant="result === 'wrong' ? 'outline' : 'solid'"
-          :icon="result === 'wrong' ? 'i-heroicons-x-mark' : 'i-heroicons-check'"
+          class="min-h-12 justify-center px-2 text-sm font-bold sm:text-base"
+          :color="result === 'none' ? 'error' : 'success'"
+          variant="outline"
+          :icon="result === 'none' ? 'i-heroicons-x-mark' : 'i-heroicons-check'"
           :disabled="g.pending.value"
           :label="$t(`judge.${result}`)"
           @click="g.judge(result)"
@@ -154,7 +107,7 @@ function nextStage() {
         @click="peek = !peek"
       />
       <UButton
-        v-if="!hasProblem && phase === 'clip'"
+        v-if="!hasProblem"
         data-testid="trouble-toggle"
         color="neutral"
         variant="link"

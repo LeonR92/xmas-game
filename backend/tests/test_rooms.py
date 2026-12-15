@@ -57,7 +57,7 @@ def test_both_sockets_get_both_names_after_join(make_table: TableFactory) -> Non
     second = table.connect(1)
     assert [p["name"] for p in second["players"]] == ["Anna", "Ben"]
     assert table.views[0]["players"][1]["connected"] is True
-    assert second["phase"] == "roll"
+    assert second["phase"] == "clip"
     assert second["you"]["seat"] == 1
 
 
@@ -169,20 +169,17 @@ def test_expired_room_drops_its_game(make_table: TableFactory) -> None:
 
 def test_reconnect_returns_to_same_seat_and_state(make_table: TableFactory) -> None:
     table = make_table(seed=1).start()
-    table.start_challenge("year")
+    table.turn_at(7)
     guesser, dj = table.guesser, table.dj
-    table.send(guesser, "bet")
     before = table.views[guesser]
     table.disconnect(guesser)
     assert table.views[dj]["players"][guesser]["connected"] is False
     again = table.connect(guesser)
     assert table.views[dj]["players"][guesser]["connected"] is True
-    for key in ("you", "phase", "turn", "category", "stage", "bet", "players"):
-        if key == "players":
-            assert [p["position"] for p in again[key]] == [p["position"] for p in before[key]]
-            assert [p["cassettes"] for p in again[key]] == [p["cassettes"] for p in before[key]]
-        else:
-            assert again[key] == before[key]
+    for key in ("you", "phase", "turn", "square_category"):
+        assert again[key] == before[key]
+    assert [p["position"] for p in again["players"]] == [p["position"] for p in before["players"]]
+    assert again["square_category"] == "christmas_bonus"
     assert_no_song_data(again)
 
 

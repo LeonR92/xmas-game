@@ -19,38 +19,6 @@ class Ping(BaseModel):
     type: Literal["ping"]
 
 
-class Roll(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    type: Literal["roll"]
-    turn: int
-
-
-class ChooseCategory(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    type: Literal["choose_category"]
-    turn: int
-    category: str
-
-
-class Bet(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    type: Literal["bet"]
-    turn: int
-    amount: int = 1
-
-
-class Play(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    type: Literal["play"]
-    turn: int
-
-
-class NextStage(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    type: Literal["next_stage"]
-    turn: int
-
-
 class Judge(BaseModel):
     model_config = ConfigDict(extra="forbid")
     type: Literal["judge"]
@@ -75,9 +43,7 @@ class Rematch(BaseModel):
     type: Literal["rematch"]
 
 
-AnyClientMessage = (
-    Ping | Roll | ChooseCategory | Bet | Play | NextStage | Judge | NextSong | Continue | Rematch
-)
+AnyClientMessage = Ping | Judge | NextSong | Continue | Rematch
 ClientMessage = Annotated[AnyClientMessage, Field(discriminator="type")]
 CLIENT_MESSAGE_ADAPTER: TypeAdapter[ClientMessage] = TypeAdapter(ClientMessage)
 
@@ -107,7 +73,6 @@ class PlayerView(BaseModel):
     connected: bool
     position: int
     square_category: str
-    cassettes: int
     double_dip: bool
 
 
@@ -133,7 +98,6 @@ class ResultView(BaseModel):
     steps: int
     start: int
     end: int
-    cassette_lost: bool
 
 
 class StateView(BaseModel):
@@ -145,12 +109,7 @@ class StateView(BaseModel):
     turn: int
     guesser: int | None
     dj: int | None
-    category: str | None
     square_category: str | None
-    last_roll: int | None
-    stage: int | None
-    bet: bool
-    blizzard_options: list[str] | None
     gift_card: str | None
     allowed_actions: list[str]
     judge_options: list[str]
@@ -159,7 +118,6 @@ class StateView(BaseModel):
     winner: int | None
     rematch: list[int]
     notice: str | None
-    cassettes_enabled: bool
 
 
 def error_payload(code: str, message: str) -> dict[str, str]:

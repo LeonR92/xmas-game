@@ -1,0 +1,4 @@
+# Local environment files hold secrets and stay out of git. The examples are committed.
+.env
+.env.*
+!.env.example

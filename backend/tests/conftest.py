@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import itertools
+import random
 from collections.abc import Callable, Iterator
 from pathlib import Path
 
@@ -9,7 +10,7 @@ from fastapi.testclient import TestClient
 
 from app.core.settings import Settings
 from app.main import create_app
-from tests.support import FakeClock, ScriptedRandom, Table, build_schema, write_songs_file
+from tests.support import FakeClock, Table, build_schema, write_songs_file
 
 TableFactory = Callable[..., Table]
 
@@ -27,10 +28,11 @@ def make_table(tmp_path: Path, songs_file: Path) -> Iterator[TableFactory]:
     def factory(
         *,
         seed: int = 0,
-        cassettes: bool = True,
         clock: FakeClock | None = None,
         db_name: str | None = None,
         seed_path: Path | None = None,
+        admin_passphrase: str | None = None,
+        state_path: Path | None = None,
     ) -> Table:
         name = db_name or f"game{next(counter)}.db"
         database_url = f"sqlite+aiosqlite:///{tmp_path / name}"
@@ -38,10 +40,11 @@ def make_table(tmp_path: Path, songs_file: Path) -> Iterator[TableFactory]:
         settings = Settings(
             database_url=database_url,
             songs_seed_path=seed_path or songs_file,
-            cassettes_enabled=cassettes,
+            admin_passphrase=admin_passphrase,
+            pipeline_state_path=state_path,
             _env_file=None,  # type: ignore[call-arg]
         )
-        rng = ScriptedRandom(seed)
+        rng = random.Random(seed)
         app = create_app(settings, rng=rng, clock=clock or FakeClock())
         client = TestClient(app)
         client.__enter__()
@@ -56,5 +59,5 @@ def make_table(tmp_path: Path, songs_file: Path) -> Iterator[TableFactory]:
 
 @pytest.fixture
 def table(make_table: TableFactory) -> Table:
-    """A started game: two players connected, first turn in the roll phase."""
+    """A started game: two players connected, first turn in the clip phase."""
     return make_table(seed=1).start()

@@ -43,6 +43,37 @@
     },
     "close": "Beállítások bezárása"
   },
+  "rules": {
+    "button": "Szabályok",
+    "title": "Így játszunk",
+    "description": "Rövid útmutató a játékhoz.",
+    "close": "Bezárás",
+    "goal": {
+      "title": "A cél",
+      "text": "Érd el először a karácsonyfát a {tree}. mezőn."
+    },
+    "roles": {
+      "title": "Tippelő és DJ",
+      "guesser": "A tippelő minden dalnál hangosan megmondja az előadót és a címet.",
+      "dj": "A DJ lejátssza a részletet, eldönti, mennyi volt jó, és rányom az eredményre. Minden kör után a két játékos szerepet cserél."
+    },
+    "scoring": {
+      "title": "Pontozás",
+      "intro": "A tippelő minden dal után előre lép:",
+      "both": "Mindkettő jó: {steps} mező | Mindkettő jó: {steps} mező",
+      "one": "Az egyik jó: {steps} mező | Az egyik jó: {steps} mező",
+      "none": "Egyik sem jó: {steps} mező | Egyik sem jó: {steps} mező",
+      "christmas": "Karácsonyi bónusz mező: {steps} plusz mező, ha mindkettő vagy az egyik jó | Karácsonyi bónusz mező: {steps} plusz mező, ha mindkettő vagy az egyik jó"
+    },
+    "gift": {
+      "title": "Ajándékdoboz és ajándékkártyák",
+      "intro": "Ha a lépésed ajándékdobozon ér véget, a dal felfedése után húzol egy ajándékkártyát. Ha csak elhaladsz egy ajándékdoboz mellett, nem történik semmi. A pakli három lapból áll:"
+    },
+    "win": {
+      "title": "A győzelem",
+      "text": "Az nyer, aki előbb eléri a {tree}. mezőt. Ha a lépés tovább vinne, a fán áll meg."
+    }
+  },
   "connection": {
     "connecting": "Csatlakozás a játékhoz…",
     "reconnecting": "A kapcsolat megszakadt. Újracsatlakozás…",
@@ -72,24 +103,15 @@
     "djHint": "Te játszod le a részletet, és te döntesz."
   },
   "categories": {
-    "artist": "Előadó",
-    "title": "Cím",
-    "year": "Év",
-    "intro_sprint": "Intró-sprint",
+    "song": "Dal",
     "christmas_bonus": "Karácsonyi bónusz",
-    "blizzard": "Hóvihar",
     "gift_box": "Ajándékdoboz",
     "start": "Rajt",
     "tree": "Karácsonyfa"
   },
   "categoryHelp": {
-    "artist": "Mondd meg az előadót.",
-    "title": "Mondd meg a dal címét.",
-    "year": "Mondd meg, melyik évben jelent meg a dal.",
-    "intro_sprint": "Ismerd fel a dalt az első másodpercekből.",
-    "christmas_bonus": "Mondd meg a karácsonyi dalt. A helyes válasz 1 plusz mezőt ér.",
-    "blizzard": "A DJ választja ki a kategóriát.",
-    "gift_box": "Ajándékkártyát kapsz."
+    "song": "Mondd meg az előadót és a címet.",
+    "christmas_bonus": "Karácsonyi dal. Ha mindkettő vagy az egyik jó, {steps} plusz mezőt kapsz."
   },
   "board": {
     "title": "A falusi út",
@@ -100,47 +122,33 @@
     "treeLabel": "Karácsonyfa csillaggal a 30. mezőn",
     "presentLabel": "Ajándékdoboz",
     "sleighLabel": "{name} szánja",
-    "reindeerLabel": "{name} rénszarvasa"
+    "reindeerLabel": "{name} rénszarvasa",
+    "hide": "Tábla elrejtése",
+    "show": "Tábla megjelenítése"
   },
   "game": {
     "turn": "{turn}. kör",
     "guessing": "{name} tippel",
     "role": "Te vagy a",
-    "roll": "Dobj a kockával",
-    "rolling": "Dobás…",
-    "waitingForRoll": "Várunk, hogy {name} dobjon.",
-    "lastRoll": "Dobás: {roll}",
-    "cassettes": "Kazetták",
-    "cassetteCount": "{name} kazettáinak száma: {count}",
-    "bet": "Tegyél fel egy kazettát",
-    "betHint": "A helyes válasz duplázza a lépést. A rossz válasz elviszi a kazettát.",
-    "betPlaced": "Kazetta feltéve",
-    "waitForDj": "Várunk, hogy {name} elindítsa a részletet.",
-    "blizzardWait": "Hóvihar! {name} választ kategóriát.",
-    "blizzardPick": "Hóvihar! Válassz kategóriát",
-    "blizzardHint": "A tippelő hóvihar mezőre lépett. Te döntöd el, mit kell kitalálnia.",
-    "doubleDip": "A dupla adag aktív",
+    "doubleDip": "Dupla adag",
     "sending": "Küldés…",
     "continue": "Tovább",
     "nextTurn": "Következő kör",
-    "actions": "A te lépésed"
+    "actions": "A te lépésed",
+    "players": "Játékosok"
   },
   "listening": {
     "title": "Hallgatás",
-    "hint": "Mondd ki hangosan a válaszod. {name} értékeli.",
-    "stage": "{stage}. szint a {total}-ból"
+    "hint": "Mondd ki hangosan a válaszod. {name} értékeli."
   },
   "deck": {
     "title": "Kazettás magnó",
     "play": "Lejátszás",
     "replay": "Újra",
-    "nextStage": "Következő szint",
-    "stage": "{stage}. szint a {total}-ból",
     "peek": "A dal megnézése",
     "hidePeek": "A dal elrejtése",
     "judge": "A válasz értékelése",
     "judgeHint": "{name} hangosan mondja a választ.",
-    "betPlaced": "{name} feltett egy kazettát",
     "trouble": "Nem szól a dal?",
     "playerError": "A YouTube nem tudta lejátszani ezt a dalt.",
     "fallback": "Megnyitás a YouTube Musicban",
@@ -150,10 +158,9 @@
     "clipLength": "Részlet: {seconds} másodperc"
   },
   "judge": {
-    "correct": "Helyes",
-    "wrong": "Rossz",
-    "exact": "Pontos év",
-    "within_one": "Legfeljebb 1 évet téved"
+    "both": "Mindkettő jó",
+    "one": "Az egyik jó",
+    "none": "Egyik sem jó"
   },
   "reveal": {
     "title": "A dal",
@@ -161,13 +168,11 @@
     "year": "Év",
     "moved": "{name} 1 mezőt lép: {start} → {end}. | {name} {steps} mezőt lép: {start} → {end}.",
     "stays": "{name} helyben marad ({end}. mező).",
-    "cassetteLost": "A feltett kazetta elveszett.",
     "doubled": "Duplán!",
     "results": {
-      "correct": "Helyes",
-      "wrong": "Rossz",
-      "exact": "Pontos év",
-      "within_one": "Legfeljebb 1 évet téved"
+      "both": "Mindkettő jó",
+      "one": "Az egyik jó",
+      "none": "Egyik sem jó"
     }
   },
   "gift": {
@@ -176,31 +181,15 @@
     "cards": {
       "sleigh_boost": {
         "title": "Szánlökés",
-        "description": "A szán előreszáguld: lépj 2 mezőt előre."
-      },
-      "slippery_ice": {
-        "title": "Csúszós jég",
-        "description": "Csúszz vissza 2 mezőt, de a Rajt alá nem."
-      },
-      "swap_seats": {
-        "title": "Helycsere",
-        "description": "A két játékos helyet cserél a táblán."
-      },
-      "mixtape_thief": {
-        "title": "Kazettatolvaj",
-        "description": "Vegyél el 1 kazettát a másik játékostól."
-      },
-      "snowed_in": {
-        "title": "Behavazva",
-        "description": "A másik játékos kihagyja a következő kört. Ugyanaz a tippelő játszik újra."
+        "description": "A szán előreszáguld: lépj {steps} mezőt előre."
       },
       "double_dip": {
         "title": "Dupla adag",
-        "description": "A következő helyes válasz duplán számít."
+        "description": "A következő válaszod duplán számít, ha mindkettő vagy az egyik jó."
       },
-      "rewind": {
-        "title": "Visszatekerés",
-        "description": "Még egy próba az utoljára elvétett dalnál. Ha nincs ilyen, lépj 1 mezőt előre."
+      "encore": {
+        "title": "Ráadás",
+        "description": "Újra te jössz a következő körben, a DJ pedig DJ marad."
       }
     }
   },
@@ -216,17 +205,64 @@
     "no_songs": "Nincs több dal erre a körre. A kör kimarad."
   },
   "announce": {
-    "yourTurn": "Te jössz. Dobj a kockával.",
-    "turnOf": "{name} tippel. Te vagy a DJ.",
-    "category": "Dobás: {roll}. Kategória: {category}.",
-    "blizzardGuesser": "Hóvihar! {name} választ kategóriát.",
-    "blizzardDj": "Hóvihar! Válassz kategóriát.",
-    "clipStarted": "Szól a részlet. Figyelj jól.",
-    "clipDj": "Szól a részlet. Értékeld a választ, ha készen állsz.",
+    "yourTurn": "Te jössz. Hallgasd meg a részletet, és mondd ki hangosan az előadót és a címet.",
+    "turnOf": "{name} tippel. Te vagy a DJ. Játszd le a részletet, és értékeld a választ.",
     "gift": "Ajándékkártya: {title}. {description}",
     "reveal": "{title}, előadó: {artist}, {year}. {result}",
     "gameOver": "Vége a játéknak. {name} nyert!",
     "peerOffline": "{name} kilépett a kapcsolatból.",
     "peerOnline": "{name} visszatért."
+  },
+  "review": {
+    "title": "Dalok ellenőrzése",
+    "hint": "Csak a dalokat ellenőrző személynek.",
+    "passphrase": "Jelmondat",
+    "login": "Belépés",
+    "logout": "Kilépés",
+    "errors": {
+      "wrong": "Hibás jelmondat",
+      "wait": "Túl sok próbálkozás. Várj egy percet, és próbáld újra.",
+      "off": "Az ellenőrzés ezen a szerveren ki van kapcsolva.",
+      "start_invalid": "Egész másodpercet adj meg, 0 vagy több."
+    },
+    "statuses": {
+      "needs_check": "Ellenőrizendő",
+      "unreviewed": "Nem ellenőrzött",
+      "broken": "Hibás",
+      "good": "Jó"
+    },
+    "values": {
+      "low": "alacsony",
+      "high": "magas"
+    },
+    "reasons": {
+      "yearMismatch": "Év: lista {list}, MusicBrainz {mb}",
+      "confidence": "Találat biztossága: {value}",
+      "embed": "Beágyazás: {value}",
+      "playTest": "Lejátszási teszt: {value}",
+      "flags": "Jelzések: {value}"
+    },
+    "summaryLabel": "Dalok állapot szerint",
+    "total": "{count} dal",
+    "filters": "Szűrők",
+    "filterAll": "Mind",
+    "search": "Előadó vagy cím keresése",
+    "loading": "Dalok betöltése…",
+    "loadError": "A dalokat nem sikerült betölteni.",
+    "retry": "Próbáld újra",
+    "empty": "Nincs találat.",
+    "play": "Lejátszás",
+    "good": "Jó",
+    "broken": "Hibás",
+    "editStart": "Kezdési idő szerkesztése",
+    "startLabel": "Kezdési idő másodpercben",
+    "useTime": "A jelenlegi lejátszási idő használata",
+    "saveStart": "Mentés",
+    "start": "kezdés: {seconds} mp",
+    "nowPlaying": "Szól: {title}",
+    "paging": "Oldalak",
+    "prev": "Előző",
+    "next": "Következő",
+    "pageInfo": "{from}–{to} / {total}"
   }
 }

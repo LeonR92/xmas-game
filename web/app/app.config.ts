@@ -25,6 +25,9 @@ export default defineAppConfig({
         // Keep the label readable on hover and press in every theme.
         { color: 'primary', variant: 'solid', class: 'hover:bg-primary/90 active:bg-primary/90' },
         { color: 'secondary', variant: 'solid', class: 'hover:bg-secondary/90 active:bg-secondary/90' },
+        // Judge buttons: the full token color as a 2px ring, so Correct and Wrong weigh the same.
+        { color: 'success', variant: 'outline', class: 'ring-2 ring-success hover:bg-success/10' },
+        { color: 'error', variant: 'outline', class: 'ring-2 ring-error hover:bg-error/10' },
       ],
     },
   },
