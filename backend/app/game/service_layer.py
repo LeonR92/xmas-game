@@ -32,6 +32,7 @@ from app.game.views import BOARD, build_view
 from app.rooms.service_layer import Room, RoomService
 from app.songs import service_layer as songs_service
 from app.songs.models import ReviewStatus, Song
+from app.songs.schema import Era
 
 NO_SONGS_NOTICE = "no_songs"
 SLEIGH_BOOST_STEPS = 2
@@ -78,7 +79,7 @@ class GameService:
 
     # ---- room listener -------------------------------------------------------------------
     async def room_filled(self, room: Room) -> None:
-        self.games[room.code] = await self.new_game(set())
+        self.games[room.code] = await self.new_game(set(), room.era)
         await self.broadcast(room)
 
     def room_expired(self, code: str) -> None:
@@ -87,13 +88,14 @@ class GameService:
         self.hub.forget_room(code)
 
     # ---- game set-up ---------------------------------------------------------------------
-    async def new_game(self, used_song_ids: set[int]) -> GameState:
+    async def new_game(self, used_song_ids: set[int], era: Era) -> GameState:
         guesser = self.rng.choice([0, 1])
         game = GameState(
             players=[Player(), Player()],
             deck=self.fresh_deck(),
             turn=Turn(number=1, guesser=guesser, square_category=BOARD[rules.START_SQUARE]),
             used_song_ids=used_song_ids,
+            era=era,
         )
         await self.begin_turn(game, 1, guesser)
         return game
@@ -195,7 +197,7 @@ class GameService:
         authorize(game, seat, None, "any", {Phase.GAME_OVER})
         game.rematch.add(seat)
         if len(game.rematch) == len(room.seats):
-            self.games[room.code] = await self.new_game(set(game.used_song_ids))
+            self.games[room.code] = await self.new_game(set(game.used_song_ids), game.era)
 
     # ---- helpers of the state machine -----------------------------------------------------
     def win(self, game: GameState, seat: int) -> None:
@@ -232,12 +234,12 @@ class GameService:
         """Pick an unused eligible song. Reset the used list once when none is left (G18)."""
         async with self.sessionmaker() as session:
             song = await songs_service.pick_song(
-                session, self.rng, game.used_song_ids, christmas=christmas
+                session, self.rng, game.used_song_ids, christmas=christmas, era=game.era
             )
             if song is None and game.used_song_ids:
                 game.used_song_ids.clear()
                 song = await songs_service.pick_song(
-                    session, self.rng, game.used_song_ids, christmas=christmas
+                    session, self.rng, game.used_song_ids, christmas=christmas, era=game.era
                 )
         if song is None:
             return None

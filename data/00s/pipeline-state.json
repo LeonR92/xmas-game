@@ -14,32 +14,34 @@
     "needs_check": true
   },
   "*NSYNC|Bye Bye Bye": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "fxHjlCBHuzA",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2000,
+    "mb_length_seconds": 200
   },
   "Baha Men|Who Let the Dogs Out": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "KYgK97aioNA",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2000,
+    "mb_length_seconds": 198
   },
   "Eminem|Stan": {
     "year_diff": 0,
@@ -74,7 +76,7 @@
     "mb_length_seconds": 221,
     "search_status": "found",
     "confidence": "low",
-    "play_video_id": "2ZE9-YOW3tY",
+    "play_video_id": "2EZ45YkNwX8",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
@@ -218,102 +220,112 @@
     "needs_check": false
   },
   "Linkin Park|In the End": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "BLZWkjBXfN8",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2000,
+    "mb_length_seconds": 90
   },
   "Nickelback|How You Remind Me": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "vkvrbbtnp6s",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2000,
+    "mb_length_seconds": 224
   },
   "Gorillaz|Clint Eastwood": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "I7yqFVEvdY0",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2001,
+    "mb_length_seconds": 400
   },
   "Outkast|Ms. Jackson": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "CSD2J8yaMmM",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2000,
+    "mb_length_seconds": 240
   },
   "Alicia Keys|Fallin'": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "j0RpfTEZZYc",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2001,
+    "mb_length_seconds": 120
   },
   "Avril Lavigne|Complicated": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "DTtb9rt1tnk",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 245
   },
   "Eminem|Lose Yourself": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "4wOLVrGHiIU",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 322
   },
   "Las Ketchup|The Ketchup Song (Aserejé)": {
     "year_diff": 15,
@@ -386,46 +398,49 @@
     "needs_check": false
   },
   "t.A.T.u.|All the Things She Said": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "ujpvNvSgcic",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 210
   },
   "Christina Aguilera|Dirrty": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "CdP2lLODk-A",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 282
   },
   "Eminem|Without Me": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "tqxRidAWER8",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 262
   },
   "Beyoncé|Crazy in Love": {
     "year_diff": -4,
@@ -444,46 +459,49 @@
     "needs_check": true
   },
   "The White Stripes|Seven Nation Army": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "D_QLxj8jCF0",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2003,
+    "mb_length_seconds": 232
   },
   "Outkast|Hey Ya!": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "ubk1skSE9OA",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2003,
+    "mb_length_seconds": 235
   },
   "Evanescence|Bring Me to Life": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "-eGM0IJc70Y",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2003,
+    "mb_length_seconds": 253
   },
   "50 Cent|In da Club": {
     "year_status": "error",
@@ -611,74 +629,81 @@
     "needs_check": false
   },
   "Maroon 5|This Love": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "AqQuRw0S6b4",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -2,
+    "mb_year": 2002,
+    "mb_length_seconds": 206
   },
   "O-Zone|Dragostea din tei": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "f7P5Q2IIT4U",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2004,
+    "mb_length_seconds": 164
   },
   "Britney Spears|Toxic": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "tVdr_JWmnsA",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2003,
+    "mb_length_seconds": 200
   },
   "Green Day|American Idiot": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "VyV54YwPAkk",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2004,
+    "mb_length_seconds": 174
   },
   "Natasha Bedingfield|Unwritten": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "iKejQrGq04w",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2004,
+    "mb_length_seconds": 259
   },
   "Snoop Dogg|Drop It Like It's Hot": {
     "year_diff": 0,
@@ -834,46 +859,51 @@
     "needs_check": false
   },
   "Kaiser Chiefs|I Predict a Riot": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "oCd9qhWTGso",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2004,
+    "mb_length_seconds": 241
   },
   "Gnarls Barkley|Crazy": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "vBtvhPM2GHc",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2006,
+    "mb_length_seconds": 179
   },
   "Shakira|Hips Don't Lie": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "nOj6d-HOw2w",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2005,
+    "mb_length_seconds": 218
   },
   "Snow Patrol|Chasing Cars": {
     "year_status": "error",
@@ -1005,7 +1035,7 @@
     "mb_length_seconds": 188,
     "search_status": "found",
     "confidence": "low",
-    "play_video_id": "Chzo-g9sths",
+    "play_video_id": "OAX4nJAK_wg",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
@@ -1085,18 +1115,19 @@
     "needs_check": true
   },
   "Mark Ronson|Valerie": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "-WrSLR5oEao",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2007,
+    "mb_length_seconds": 219
   },
   "Rihanna|Don't Stop the Music": {
     "year_diff": 0,
@@ -1334,59 +1365,66 @@
     "needs_check": false
   },
   "Florence + the Machine|Dog Days Are Over": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "v3cgdlHzQDQ",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2008,
+    "mb_length_seconds": 253
   },
   "Kesha|TiK ToK": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "RxUZLmN5RsY",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 1,
+    "mb_year": 2010,
+    "mb_length_seconds": 202
   },
   "Lady Gaga|Christmas Tree": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "mismatch",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "m5DQ9N2oi9E",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
+      "year_mismatch",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": -1,
+    "mb_year": 2008,
+    "mb_length_seconds": 142
   },
   "The Black Eyed Peas|Boom Boom Pow": {
-    "year_status": "error",
-    "year_error": "HTTP 503",
+    "year_status": "match",
     "search_status": "found",
     "confidence": "low",
     "play_video_id": "DjR25AI7BGU",
     "play_status": "playing",
     "play_error_code": null,
     "flags": [
-      "year_check_failed",
       "low_confidence"
     ],
-    "needs_check": true
+    "needs_check": true,
+    "year_diff": 0,
+    "mb_year": 2009,
+    "mb_length_seconds": 308
   }
 }

@@ -1,12 +1,14 @@
 {
   "app": {
-    "title": "Xmas 80s",
+    "title": "Xmas Hits",
     "skip": "Skip to the game",
-    "tagline": "The 80s music board game for Christmas"
+    "tagline": "The music board game for Christmas"
   },
   "start": {
-    "title": "Xmas 80s",
-    "subtitle": "Two players. One board. Hit songs from the 80s.",
+    "title": "Xmas Hits",
+    "subtitle": "Two players. One board. Hit songs from the 80s to today.",
+    "eraLabel": "Music",
+    "eras": {"80s": "80s", "90s": "90s", "00s": "2000s", "modern": "Modern", "mix": "Mix"},
     "nameLabel": "Your name",
     "namePlaceholder": "For example Anna",
     "newRoom": "New room",

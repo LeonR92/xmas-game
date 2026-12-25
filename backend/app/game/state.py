@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 from enum import StrEnum
 
 from app.game.rules import Card
+from app.songs.schema import Era
 
 
 class Phase(StrEnum):
@@ -56,6 +57,7 @@ class GameState:
     players: list[Player]
     deck: list[Card]
     turn: Turn
+    era: Era = Era.MIX
     pending_skips: int = 0
     winner: int | None = None
     rematch: set[int] = field(default_factory=set)

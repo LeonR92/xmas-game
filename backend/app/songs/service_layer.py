@@ -10,11 +10,17 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.songs.exceptions import InvalidSongFile, SongNotFound
 from app.songs.models import ReviewStatus, Song
 from app.songs.pipeline_state import PipelineEntry, load_pipeline_state, song_key
-from app.songs.schema import SongSeed, SongStats
+from app.songs.schema import Era, SongSeed, SongStats
 
 CHRISTMAS_TAG = "christmas"
 ELIGIBLE_STATUSES = (ReviewStatus.GOOD, ReviewStatus.UNREVIEWED)
 SEED_ADAPTER = TypeAdapter(list[SongSeed])
+ERA_YEARS = {
+    Era.EIGHTIES: range(1980, 1990),
+    Era.NINETIES: range(1990, 2000),
+    Era.NOUGHTIES: range(2000, 2010),
+    Era.MODERN: range(2010, 2100),
+}
 
 
 def parse_seed_file(path: Path) -> list[SongSeed]:
@@ -121,13 +127,28 @@ async def build_stats(session: AsyncSession) -> SongStats:
 
 
 async def pick_song(
-    session: AsyncSession, rng: Random, exclude_ids: set[int], *, christmas: bool
+    session: AsyncSession,
+    rng: Random,
+    exclude_ids: set[int],
+    *,
+    christmas: bool,
+    era: Era = Era.MIX,
 ) -> Song | None:
-    """Pick an unused song that is good or unreviewed. Christmas songs only in the bonus."""
+    """Pick an unused song that is good or unreviewed. Christmas songs only in the bonus.
+
+    Mix picks a decade first, so a large decade does not crowd out the others.
+    """
     query = select(Song).where(Song.review_status.in_(ELIGIBLE_STATUSES)).order_by(Song.id)
     pool = [song for song in (await session.scalars(query)) if song.id not in exclude_ids]
+    if era is not Era.MIX:
+        pool = [song for song in pool if song.year in ERA_YEARS[era]]
     if christmas:
         candidates = [song for song in pool if CHRISTMAS_TAG in song.tags] or pool
     else:
         candidates = [song for song in pool if CHRISTMAS_TAG not in song.tags]
+    if era is Era.MIX:
+        groups = [[s for s in candidates if s.year in years] for years in ERA_YEARS.values()]
+        groups = [group for group in groups if group]
+        if len(groups) > 1:
+            candidates = rng.choice(groups)
     return rng.choice(candidates) if candidates else None

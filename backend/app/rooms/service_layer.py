@@ -8,6 +8,7 @@ from random import Random
 from typing import Protocol
 
 from app.rooms.exceptions import InvalidSeatToken, RoomFull, RoomNotFound
+from app.songs.schema import Era
 
 CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ"  # A to Z without I and O
 CODE_LENGTH = 4
@@ -26,6 +27,7 @@ class Seat:
 class Room:
     code: str
     last_activity: float
+    era: Era = Era.MIX
     seats: list[Seat] = field(default_factory=list)
 
 
@@ -69,9 +71,9 @@ class RoomService:
         room.seats.append(seat)
         return seat
 
-    def create_room(self, name: str) -> tuple[Room, Seat]:
+    def create_room(self, name: str, era: Era = Era.MIX) -> tuple[Room, Seat]:
         self.purge_expired()
-        room = Room(code=self.new_code(), last_activity=self.clock())
+        room = Room(code=self.new_code(), last_activity=self.clock(), era=era)
         seat = self.add_seat(room, name)
         self.rooms[room.code] = room
         return room, seat

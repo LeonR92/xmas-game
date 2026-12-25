@@ -1,3 +1,4 @@
+import type { Era } from '~/utils/eras'
 import { ApiError } from '~/services/apiError'
 import { createRoom, joinRoom } from '~/services/roomService'
 import type { Seat } from '~/types/game'
@@ -29,7 +30,7 @@ export function useRoom() {
     }
   }
 
-  const create = (name: string) => run(() => createRoom(cleanName(name)))
+  const create = (name: string, era: Era) => run(() => createRoom(cleanName(name), era))
   const join = (code: string, name: string) => run(() => joinRoom(cleanCode(code), cleanName(name)))
 
   function restore(code: string): Seat | null {

@@ -1,4 +1,16 @@
+from enum import StrEnum
+
 from pydantic import BaseModel, ConfigDict, Field
+
+
+class Era(StrEnum):
+    """Which release years a room plays."""
+
+    EIGHTIES = "80s"
+    NINETIES = "90s"
+    NOUGHTIES = "00s"
+    MODERN = "modern"
+    MIX = "mix"
 
 
 class SongSeed(BaseModel):

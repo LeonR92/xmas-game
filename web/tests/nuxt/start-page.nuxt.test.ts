@@ -32,7 +32,7 @@ describe('start page: create a room (R1, T2)', () => {
     await byId(wrapper, 'new-room-button').trigger('click')
     await settle()
 
-    expect(create).toHaveBeenCalledWith('Anna')
+    expect(create).toHaveBeenCalledWith('Anna', 'mix')
     const socket = await nextSocket()
     expect(socket.url).toContain('/ws/rooms/WXYZ')
     socket.open()
@@ -149,5 +149,17 @@ describe('start page: join a room (R1, T6)', () => {
   it('prefills the code from a shared link', async () => {
     const wrapper = await mountApp('/?code=wxyz')
     expect((byId(wrapper, 'code-input').element as HTMLInputElement).value).toBe('WXYZ')
+  })
+})
+
+describe('start page: music choice', () => {
+  it('creates the room with the chosen era', async () => {
+    create.mockResolvedValue({ code: 'WXYZ', seat: 0, name: 'Anna', token: 'tok-a' })
+    const wrapper = await mountApp('/')
+    await fill(wrapper, 'name-input', 'Anna')
+    await byId(wrapper, 'era-option-90s').setValue(true)
+    await byId(wrapper, 'new-room-button').trigger('click')
+    await settle()
+    expect(create).toHaveBeenCalledWith('Anna', '90s')
   })
 })

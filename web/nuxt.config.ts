@@ -57,7 +57,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: 'Xmas 80s',
+      title: 'Xmas Hits',
       // Sets the stored theme and language before the first paint, so there is no flash.
       script: [
         {

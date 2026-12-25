@@ -1,4 +1,5 @@
 import type { Seat, StateView } from '~/types/game'
+import type { Era } from '~/utils/eras'
 import { request } from './http'
 
 interface SeatResponse {
@@ -10,8 +11,8 @@ interface SeatResponse {
 
 const toSeat = (r: SeatResponse): Seat => ({ code: r.code, seat: r.seat, name: r.name, token: r.token })
 
-export async function createRoom(name: string): Promise<Seat> {
-  return toSeat(await request<SeatResponse>('/api/rooms', { method: 'POST', body: { name } }))
+export async function createRoom(name: string, era: Era): Promise<Seat> {
+  return toSeat(await request<SeatResponse>('/api/rooms', { method: 'POST', body: { name, era } }))
 }
 
 export async function joinRoom(code: string, name: string): Promise<Seat> {

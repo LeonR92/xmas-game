@@ -1,12 +1,14 @@
 {
   "app": {
-    "title": "Xmas 80s",
+    "title": "Xmas Hits",
     "skip": "Ugrás a játékra",
-    "tagline": "A 80-as évek zenei társasjátéka karácsonyra"
+    "tagline": "Zenei társasjáték karácsonyra"
   },
   "start": {
-    "title": "Xmas 80s",
-    "subtitle": "Két játékos. Egy tábla. Slágerek a nyolcvanas évekből.",
+    "title": "Xmas Hits",
+    "subtitle": "Két játékos. Egy tábla. Slágerek a 80-as évektől máig.",
+    "eraLabel": "Zene",
+    "eras": {"80s": "80-as évek", "90s": "90-es évek", "00s": "2000-es évek", "modern": "Modern", "mix": "Vegyes"},
     "nameLabel": "A neved",
     "namePlaceholder": "Például Anna",
     "newRoom": "Új szoba",

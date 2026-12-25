@@ -1,10 +1,12 @@
 <script setup lang="ts">
+import { ERAS, type Era } from '~/utils/eras'
 import { cleanCode, codeError, nameError } from '~/utils/validation'
 
 const route = useRoute()
 const { create, join, status, error, clearError } = useRoom()
 
 const name = ref('')
+const era = ref<Era>('mix')
 const code = ref(typeof route.query.code === 'string' ? cleanCode(route.query.code) : '')
 const localError = ref<string | null>(null)
 const busy = computed(() => status.value === 'loading')
@@ -26,7 +28,7 @@ async function afterSeat(seat: { code: string } | null) {
 async function onCreate() {
   clearError()
   if (!check(false)) return
-  await afterSeat(await create(name.value))
+  await afterSeat(await create(name.value, era.value))
 }
 
 async function onJoin() {
@@ -62,6 +64,20 @@ onMounted(() => clearError())
           @keydown.enter.prevent="onCreate"
         />
       </UFormField>
+
+      <fieldset>
+        <legend class="mb-2">{{ $t('start.eraLabel') }}</legend>
+        <div class="flex flex-wrap gap-2">
+          <label
+            v-for="id in ERAS"
+            :key="id"
+            class="flex min-h-11 flex-1 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-xl border-2 border-default px-3 has-[:checked]:border-secondary has-[:checked]:bg-elevated"
+          >
+            <input v-model="era" type="radio" name="era" :value="id" :data-testid="`era-option-${id}`" class="size-4 accent-[var(--ui-secondary)]">
+            {{ $t(`start.eras.${id}`) }}
+          </label>
+        </div>
+      </fieldset>
 
       <div class="flex flex-col gap-2">
         <UButton

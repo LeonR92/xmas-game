@@ -1,0 +1,7050 @@
+{
+  "Blondie|Call Me": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1980,
+    "mb_length_seconds": 210,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "tykf2xYPNdc",
+    "region_checked": true,
+    "video_length_seconds": 213,
+    "embed_status": "ok"
+  },
+  "AC/DC|Back in Black": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1980,
+    "mb_length_seconds": 253,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "9vWNauaZAgg",
+    "region_checked": true,
+    "video_length_seconds": 256,
+    "embed_status": "ok"
+  },
+  "Jona Lewie|Stop the Cavalry": {
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 176,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "jnc8166dPeY",
+    "region_checked": true,
+    "video_length_seconds": 179,
+    "embed_status": "ok"
+  },
+  "Soft Cell|Tainted Love": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 159,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "l9AfVtrPnuw",
+    "region_checked": true,
+    "video_length_seconds": 160,
+    "embed_status": "ok"
+  },
+  "The Human League|Don't You Want Me": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 237,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "6EhG9giKZvo",
+    "region_checked": true,
+    "video_length_seconds": 241,
+    "embed_status": "ok"
+  },
+  "Journey|Don't Stop Believin'": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 248,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "sXcyiA38z9I",
+    "region_checked": true,
+    "video_length_seconds": 249,
+    "embed_status": "ok"
+  },
+  "Queen & David Bowie|Under Pressure": {
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 243,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "BaxnrepwXck",
+    "region_checked": true,
+    "video_length_seconds": 249,
+    "embed_status": "ok"
+  },
+  "Joan Jett & the Blackhearts|I Love Rock 'n' Roll": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 175,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "8-hM3bTmV48",
+    "region_checked": true,
+    "video_length_seconds": 176,
+    "embed_status": "ok"
+  },
+  "Kim Wilde|Kids in America": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 206,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "TVY4-N1xZeA",
+    "region_checked": true,
+    "video_length_seconds": 207,
+    "embed_status": "ok"
+  },
+  "Men at Work|Down Under": {
+    "year_status": "mismatch",
+    "mb_year": 1980,
+    "mb_length_seconds": 219,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "hfmxO-HQ5rU",
+    "region_checked": true,
+    "video_length_seconds": 223,
+    "embed_status": "ok"
+  },
+  "The Waitresses|Christmas Wrapping": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1981,
+    "mb_length_seconds": 315,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "0BIBvul7_jg",
+    "region_checked": true,
+    "video_length_seconds": 320,
+    "embed_status": "ok"
+  },
+  "Survivor|Eye of the Tiger": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 228,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "S-LO6dctBms",
+    "region_checked": true,
+    "video_length_seconds": 244,
+    "embed_status": "ok"
+  },
+  "The Clash|Should I Stay or Should I Go": {
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 188,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "wjZMcWaniA4",
+    "region_checked": true,
+    "video_length_seconds": 189,
+    "embed_status": "ok"
+  },
+  "Michael Jackson|Billie Jean": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 295,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Kr4EQDVETuA",
+    "region_checked": true,
+    "video_length_seconds": 295,
+    "embed_status": "ok"
+  },
+  "Michael Jackson|Beat It": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 258,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "WlTlUseVt7E",
+    "region_checked": true,
+    "video_length_seconds": 259,
+    "embed_status": "ok"
+  },
+  "Michael Jackson|Thriller": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 358,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Z85lxckrtzg",
+    "region_checked": true,
+    "video_length_seconds": 358,
+    "embed_status": "ok"
+  },
+  "The Police|Every Breath You Take": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 253,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "-SaUrDhp034",
+    "region_checked": true,
+    "video_length_seconds": 254,
+    "embed_status": "ok"
+  },
+  "Eurythmics|Sweet Dreams (Are Made of This)": {
+    "year_status": "mismatch",
+    "mb_year": 1982,
+    "mb_length_seconds": 293,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "ozSe_W2C86g",
+    "region_checked": true,
+    "video_length_seconds": 293,
+    "embed_status": "ok"
+  },
+  "Irene Cara|Flashdance... What a Feeling": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 233,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "nWJr-AIV9YE",
+    "region_checked": true,
+    "video_length_seconds": 234,
+    "embed_status": "ok"
+  },
+  "David Bowie|Let's Dance": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 457,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "gHlwJvPv9C0",
+    "region_checked": true,
+    "video_length_seconds": 458,
+    "embed_status": "ok"
+  },
+  "Cyndi Lauper|Girls Just Want to Have Fun": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "gvLMhpzYic0",
+    "region_checked": true,
+    "video_length_seconds": 239,
+    "embed_status": "ok"
+  },
+  "Culture Club|Karma Chameleon": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 253,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "h5WA79F4UCs",
+    "region_checked": true,
+    "video_length_seconds": 253,
+    "embed_status": "ok"
+  },
+  "Spandau Ballet|True": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 332,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Fvqe9_v2WC0",
+    "region_checked": true,
+    "video_length_seconds": 330,
+    "embed_status": "ok"
+  },
+  "Spandau Ballet|Gold": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "3VYgLmHIbls",
+    "region_checked": true,
+    "video_length_seconds": 232,
+    "embed_status": "ok"
+  },
+  "Lionel Richie|All Night Long (All Night)": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 383,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "5sBGUyUnqwM",
+    "region_checked": true,
+    "video_length_seconds": 383,
+    "embed_status": "ok"
+  },
+  "Billy Joel|Uptown Girl": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 196,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "H6M0EulApMM",
+    "region_checked": true,
+    "video_length_seconds": 198,
+    "embed_status": "ok"
+  },
+  "Elton John|I'm Still Standing": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 183,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Ye9hGotPPVk",
+    "region_checked": true,
+    "video_length_seconds": 184,
+    "embed_status": "ok"
+  },
+  "Madonna|Holiday": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 368,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "uGdMBRZDEAY",
+    "region_checked": true,
+    "video_length_seconds": 369,
+    "embed_status": "ok"
+  },
+  "Frankie Goes to Hollywood|Relax": {
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 264,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "AKBbMlp0nEA",
+    "region_checked": true,
+    "video_length_seconds": 238,
+    "embed_status": "ok"
+  },
+  "Wham!|Wake Me Up Before You Go-Go": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 231,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "R14lGgHgVJM",
+    "region_checked": true,
+    "video_length_seconds": 232,
+    "embed_status": "ok"
+  },
+  "Wham!|Last Christmas": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 287,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "cNag6odKosY",
+    "region_checked": true,
+    "video_length_seconds": 272,
+    "embed_status": "ok"
+  },
+  "Band Aid|Do They Know It's Christmas?": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 225,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "DM4pJh9ECuU",
+    "region_checked": true,
+    "video_length_seconds": 225,
+    "embed_status": "ok"
+  },
+  "Prince|Purple Rain": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 273,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "d0lLDyknUjw",
+    "region_checked": true,
+    "video_length_seconds": 284,
+    "embed_status": "ok"
+  },
+  "Van Halen|Jump": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 244,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "bX9RMdcFQAw",
+    "region_checked": true,
+    "video_length_seconds": 242,
+    "embed_status": "ok"
+  },
+  "Kenny Loggins|Footloose": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 227,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "cZci6M4e0WE",
+    "region_checked": true,
+    "video_length_seconds": 227,
+    "embed_status": "ok"
+  },
+  "Ray Parker Jr.|Ghostbusters": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 226,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "TaV1r341wYk",
+    "region_checked": true,
+    "video_length_seconds": 246,
+    "embed_status": "ok"
+  },
+  "Cyndi Lauper|Time After Time": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 240,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "7wBgcalM4c4",
+    "region_checked": true,
+    "video_length_seconds": 242,
+    "embed_status": "ok"
+  },
+  "Madonna|Like a Virgin": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 219,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "j5Y3u2D8kxg",
+    "region_checked": true,
+    "video_length_seconds": 219,
+    "embed_status": "ok"
+  },
+  "Tina Turner|What's Love Got to Do with It": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 228,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "qsfeg7k34c0",
+    "region_checked": true,
+    "video_length_seconds": 227,
+    "embed_status": "ok"
+  },
+  "Stevie Wonder|I Just Called to Say I Love You": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 376,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "djHiBp5oRnY",
+    "region_checked": true,
+    "video_length_seconds": 377,
+    "embed_status": "ok"
+  },
+  "Lionel Richie|Hello": {
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 249,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "zjbrkbgKH58",
+    "region_checked": true,
+    "video_length_seconds": 249,
+    "embed_status": "ok"
+  },
+  "Alphaville|Forever Young": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 226,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "9OUurVdRGsc",
+    "region_checked": true,
+    "video_length_seconds": 226,
+    "embed_status": "ok"
+  },
+  "Queen|Radio Ga Ga": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 346,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "g9L-hOwKcHQ",
+    "region_checked": true,
+    "video_length_seconds": 349,
+    "embed_status": "ok"
+  },
+  "Queen|I Want to Break Free": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 200,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "jAJOtR8IJZs",
+    "region_checked": true,
+    "video_length_seconds": 199,
+    "embed_status": "ok"
+  },
+  "Foreigner|I Want to Know What Love Is": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 377,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "ODEqJPipw6U",
+    "region_checked": true,
+    "video_length_seconds": 373,
+    "embed_status": "ok"
+  },
+  "George Michael|Careless Whisper": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 392,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "_u0zg4p9cV4",
+    "region_checked": true,
+    "video_length_seconds": 393,
+    "embed_status": "ok"
+  },
+  "Tears for Fears|Shout": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 361,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "hMSnIFbglNY",
+    "region_checked": true,
+    "video_length_seconds": 394,
+    "embed_status": "ok"
+  },
+  "Bonnie Tyler|Holding Out for a Hero": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1984,
+    "mb_length_seconds": 350,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "lLFL4hyXV4U",
+    "region_checked": true,
+    "video_length_seconds": 347,
+    "embed_status": "ok"
+  },
+  "Dead or Alive|You Spin Me Round (Like a Record)": {
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 195,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "BUYLdVeny5g",
+    "region_checked": true,
+    "video_length_seconds": 197,
+    "embed_status": "ok"
+  },
+  "Tears for Fears|Everybody Wants to Rule the World": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 251,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "U4zA0xnBEJU",
+    "region_checked": true,
+    "video_length_seconds": 252,
+    "embed_status": "ok"
+  },
+  "Simple Minds|Don't You (Forget About Me)": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1985,
+    "mb_length_seconds": 261,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "IL5TvxJqRBU",
+    "region_checked": true,
+    "video_length_seconds": 261,
+    "embed_status": "ok"
+  },
+  "Dire Straits|Walk of Life": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "21bm9uJYuRo",
+    "region_checked": true,
+    "video_length_seconds": 249,
+    "embed_status": "ok"
+  },
+  "Madonna|Material Girl": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 241,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "IlPCW6nLheM",
+    "region_checked": true,
+    "video_length_seconds": 241,
+    "embed_status": "ok"
+  },
+  "Kate Bush|Running Up That Hill": {
+    "year_status": "mismatch",
+    "mb_year": 2019,
+    "mb_length_seconds": 297,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": 34,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "D1Fw6CbGAX4",
+    "region_checked": true,
+    "video_length_seconds": 299,
+    "embed_status": "ok"
+  },
+  "Pet Shop Boys|West End Girls": {
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 252,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "RVz4MMxq7Es",
+    "region_checked": true,
+    "video_length_seconds": 242,
+    "embed_status": "ok"
+  },
+  "Shakin' Stevens|Merry Christmas Everyone": {
+    "year_status": "match",
+    "mb_year": 1985,
+    "mb_length_seconds": 220,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "ectgjkpq6As",
+    "region_checked": true,
+    "video_length_seconds": 221,
+    "embed_status": "ok"
+  },
+  "Berlin|Take My Breath Away": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 252,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "_T7Mb3hj1Ls",
+    "region_checked": true,
+    "video_length_seconds": 252,
+    "embed_status": "ok"
+  },
+  "Bon Jovi|Livin' on a Prayer": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "YBdyc1WDlBQ",
+    "region_checked": true,
+    "video_length_seconds": 250,
+    "embed_status": "ok"
+  },
+  "Bon Jovi|You Give Love a Bad Name": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 222,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Aqc3VTpz9HQ",
+    "region_checked": true,
+    "video_length_seconds": 223,
+    "embed_status": "ok"
+  },
+  "Peter Gabriel|Sledgehammer": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 295,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "TsfbVuCEd4E",
+    "region_checked": true,
+    "video_length_seconds": 314,
+    "embed_status": "ok"
+  },
+  "The Bangles|Manic Monday": {
+    "year_status": "mismatch",
+    "mb_year": 2004,
+    "mb_length_seconds": 184,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": 18,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "rHQrSx9LRN8",
+    "region_checked": true,
+    "video_length_seconds": 185,
+    "embed_status": "ok"
+  },
+  "Chris de Burgh|The Lady in Red": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 256,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "9HMDUtirtJM",
+    "region_checked": true,
+    "video_length_seconds": 257,
+    "embed_status": "ok"
+  },
+  "Robert Palmer|Addicted to Love": {
+    "year_status": "mismatch",
+    "mb_year": 1985,
+    "mb_length_seconds": 361,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "1-BBI9cZw_U",
+    "region_checked": true,
+    "video_length_seconds": 364,
+    "embed_status": "ok"
+  },
+  "Kenny Loggins|Danger Zone": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 215,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "7PWsIld-QoU",
+    "region_checked": true,
+    "video_length_seconds": 212,
+    "embed_status": "ok"
+  },
+  "Paul Simon|You Can Call Me Al": {
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 280,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "eoNy9UM0leU",
+    "region_checked": true,
+    "video_length_seconds": 280,
+    "embed_status": "ok"
+  },
+  "Chris Rea|Driving Home for Christmas": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 240,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": 2,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "LVKB5Q8UAUk",
+    "region_checked": true,
+    "video_length_seconds": 242,
+    "embed_status": "ok"
+  },
+  "Rick Astley|Never Gonna Give You Up": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 213,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "lYBUbBu4W08",
+    "region_checked": true,
+    "video_length_seconds": 214,
+    "embed_status": "ok"
+  },
+  "Whitney Houston|I Wanna Dance with Somebody (Who Loves Me)": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 290,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "6xzN8Nt0Pok",
+    "region_checked": true,
+    "video_length_seconds": 292,
+    "embed_status": "ok"
+  },
+  "Bill Medley & Jennifer Warnes|(I've Had) The Time of My Life": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 281,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "6eyCDj1s4NI",
+    "region_checked": true,
+    "video_length_seconds": 291,
+    "embed_status": "ok"
+  },
+  "Michael Jackson|Bad": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 247,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "-DlMoJ2V6uk",
+    "region_checked": true,
+    "video_length_seconds": 248,
+    "embed_status": "ok"
+  },
+  "Guns N' Roses|Sweet Child o' Mine": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 356,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "oMfMUfgjiLg",
+    "region_checked": true,
+    "video_length_seconds": 357,
+    "embed_status": "ok"
+  },
+  "Def Leppard|Pour Some Sugar on Me": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 267,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Rqs4cMyMLnY",
+    "region_checked": true,
+    "video_length_seconds": 268,
+    "embed_status": "ok"
+  },
+  "Starship|Nothing's Gonna Stop Us Now": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "SZ_I0KZvezw",
+    "region_checked": true,
+    "video_length_seconds": 271,
+    "embed_status": "ok"
+  },
+  "George Michael|Faith": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 196,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "N61LHFFfiik",
+    "region_checked": true,
+    "video_length_seconds": 196,
+    "embed_status": "ok"
+  },
+  "Belinda Carlisle|Heaven Is a Place on Earth": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 245,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "8Va1IendJsA",
+    "region_checked": true,
+    "video_length_seconds": 248,
+    "embed_status": "ok"
+  },
+  "The Pogues|Fairytale of New York": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 273,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "YBM156DuxvA",
+    "region_checked": true,
+    "video_length_seconds": 273,
+    "embed_status": "ok"
+  },
+  "Mel & Kim|Rockin' Around the Christmas Tree": {
+    "year_status": "match",
+    "mb_year": 1987,
+    "mb_length_seconds": 214,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Ec3WbRP_ysQ",
+    "region_checked": true,
+    "video_length_seconds": 224,
+    "embed_status": "ok"
+  },
+  "Tracy Chapman|Fast Car": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 297,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "IJ8i49EqgYI",
+    "region_checked": true,
+    "video_length_seconds": 297,
+    "embed_status": "ok"
+  },
+  "Roxette|Listen to Your Heart": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 328,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "0j0H482NPJI",
+    "region_checked": true,
+    "video_length_seconds": 329,
+    "embed_status": "ok"
+  },
+  "Michael Jackson|Man in the Mirror": {
+    "year_status": "mismatch",
+    "mb_year": 1987,
+    "mb_length_seconds": 319,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "Z9NYDgbKsBE",
+    "region_checked": true,
+    "video_length_seconds": 319,
+    "embed_status": "ok"
+  },
+  "Michael Jackson|Smooth Criminal": {
+    "year_status": "mismatch",
+    "mb_year": 1987,
+    "mb_length_seconds": 258,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "XzNWRmqibNE",
+    "region_checked": true,
+    "video_length_seconds": 258,
+    "embed_status": "ok"
+  },
+  "Cliff Richard|Mistletoe and Wine": {
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 233,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "L9HtT-jShi0",
+    "region_checked": true,
+    "video_length_seconds": 246,
+    "embed_status": "ok"
+  },
+  "Madonna|Like a Prayer": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 342,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "ilottRbDnGY",
+    "region_checked": true,
+    "video_length_seconds": 341,
+    "embed_status": "ok"
+  },
+  "Roxette|The Look": {
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 237,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "SV_AFU9SADI",
+    "region_checked": true,
+    "video_length_seconds": 238,
+    "embed_status": "ok"
+  },
+  "Billy Joel|We Didn't Start the Fire": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 269,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "55q6jrfBDdk",
+    "region_checked": true,
+    "video_length_seconds": 288,
+    "embed_status": "ok"
+  },
+  "Tom Petty|Free Fallin'": {
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 256,
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "PIuAFrLeXfY",
+    "region_checked": true,
+    "video_length_seconds": 256,
+    "embed_status": "ok"
+  },
+  "ABBA|The Winner Takes It All": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1980,
+    "mb_length_seconds": 295,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "WbnG3eAGb6Y",
+    "region_checked": true,
+    "video_length_seconds": 295,
+    "embed_status": "ok"
+  },
+  "The Rolling Stones|Start Me Up": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 255,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "QShYXdiZ75A",
+    "region_checked": true,
+    "video_length_seconds": 251,
+    "embed_status": "ok"
+  },
+  "Rick James|Super Freak": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1981,
+    "mb_length_seconds": 204,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "wnKc4zi0MLA",
+    "region_checked": true,
+    "video_length_seconds": 205,
+    "embed_status": "ok"
+  },
+  "Paul McCartney & Stevie Wonder|Ebony and Ivory": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 223,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "r4mlhcFKzXQ",
+    "region_checked": true,
+    "video_length_seconds": 221,
+    "embed_status": "ok"
+  },
+  "Prince|1999": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1982,
+    "mb_length_seconds": 378,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "weUhBGA8mxo",
+    "region_checked": true,
+    "video_length_seconds": 380,
+    "embed_status": "ok"
+  },
+  "Michael Sembello|Maniac": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1983,
+    "mb_length_seconds": 257,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "mSxLn4ZI-1o",
+    "region_checked": true,
+    "video_length_seconds": 260,
+    "embed_status": "ok"
+  },
+  "Frankie Goes to Hollywood|The Power of Love": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 329,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "3-APuH5b46M",
+    "region_checked": true,
+    "video_length_seconds": 333,
+    "embed_status": "ok"
+  },
+  "Queen|Thank God It's Christmas": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1984,
+    "mb_length_seconds": 259,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "EmKFK4xCxiU",
+    "region_checked": true,
+    "video_length_seconds": 262,
+    "embed_status": "ok"
+  },
+  "Harold Faltermeyer|Axel F": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1984,
+    "mb_length_seconds": 431,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "o_Z1y4a353Y",
+    "region_checked": true,
+    "video_length_seconds": 432,
+    "embed_status": "ok"
+  },
+  "Katrina and the Waves|Walking on Sunshine": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 1983,
+    "mb_length_seconds": 201,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "hcCNcxx8N1w",
+    "region_checked": true,
+    "video_length_seconds": 220,
+    "embed_status": "ok"
+  },
+  "Beastie Boys|(You Gotta) Fight for Your Right (To Party!)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1986,
+    "mb_length_seconds": 208,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "pYoN9OraOWM",
+    "region_checked": true,
+    "video_length_seconds": 209,
+    "embed_status": "ok"
+  },
+  "The Proclaimers|I'm Gonna Be (500 Miles)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1988,
+    "mb_length_seconds": 218,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "aJ9usrpAPao",
+    "region_checked": true,
+    "video_length_seconds": 219,
+    "embed_status": "ok"
+  },
+  "INXS|Never Tear Us Apart": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1987,
+    "mb_length_seconds": 184,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "MS3uiQ1-Nq4",
+    "region_checked": true,
+    "video_length_seconds": 185,
+    "embed_status": "ok"
+  },
+  "Tina Turner|The Best": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1989,
+    "mb_length_seconds": 250,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "embed_video_id": "IW-JlWCkc9k",
+    "region_checked": true,
+    "video_length_seconds": 246,
+    "embed_status": "ok"
+  },
+  "MC Hammer|U Can't Touch This": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 255,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "gDCRrvtY78g",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Vanilla Ice|Ice Ice Baby": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 301,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "jewmMjnbfzE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Sinéad O'Connor|Nothing Compares 2 U": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 307,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Ouf9-bOqJVk",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Madonna|Vogue": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 290,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "LaPW_jbwJNA",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Roxette|It Must Have Been Love": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 259,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "dsMZtkmGHaM",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Deee-Lite|Groove Is in the Heart": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 232,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-XlhF7tftP8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Snap!|The Power": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 342,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "fUwf21uaVvw",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Depeche Mode|Enjoy the Silence": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1990,
+    "mb_length_seconds": 256,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ojvldIzbaMo",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "George Michael|Freedom! '90": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1990,
+    "mb_length_seconds": 390,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ZEULmgsz7-8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Nirvana|Smells Like Teen Spirit": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 302,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ljUtuoFt-8c",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "R.E.M.|Losing My Religion": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 268,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Efa6BAWPm9o",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Bryan Adams|(Everything I Do) I Do It for You": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 249,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "qTT1wlXOIiA",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Michael Jackson|Black or White": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 274,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "oBFSc75QNxo",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Metallica|Enter Sandman": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 332,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "CHIWNDAwTqQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Right Said Fred|I'm Too Sexy": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 171,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "NzPyTrvrtD4",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Scorpions|Wind of Change": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1990,
+    "mb_length_seconds": 312,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Ukh1zoiV304",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "EMF|Unbelievable": {
+    "year_diff": -3,
+    "year_status": "mismatch",
+    "mb_year": 1988,
+    "mb_length_seconds": 210,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XQxSM5AVO9o",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Red Hot Chili Peppers|Under the Bridge": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1991,
+    "mb_length_seconds": 274,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "4UnU3r0M3zg",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Whitney Houston|I Will Always Love You": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 271,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "m4QZL7whs10",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Snow|Informer": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 218,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "2uds84hLuAk",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "House of Pain|Jump Around": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 215,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "G8hrXmfzhBo",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Billy Ray Cyrus|Achy Breaky Heart": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 204,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "tgbYAdmb8WM",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Guns N' Roses|November Rain": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1991,
+    "mb_length_seconds": 537,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "y6lfK3bH4z8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Sir Mix-a-Lot|Baby Got Back": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 262,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-TsEFYY95mE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Kris Kross|Jump": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 196,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "MS9qGfK3Z30",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "The Cure|Friday I'm in Love": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 215,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "_1RYVmLFaK8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Dr. Alban|It's My Life": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1992,
+    "mb_length_seconds": 241,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "aBJZsHDJvf0",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "2 Unlimited|No Limit": {
+    "year_diff": 1,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 211,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "HMTCw8CtX0E",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Haddaway|What Is Love": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1992,
+    "mb_length_seconds": 236,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "dEOmR6b0IqM",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "4 Non Blondes|What's Up?": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1992,
+    "mb_length_seconds": 295,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "B6GdsRIbTSk",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Radiohead|Creep": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1992,
+    "mb_length_seconds": 237,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9RfVp-GhKfs",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Ace of Base|All That She Wants": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1992,
+    "mb_length_seconds": 211,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "FpkawF5GWMI",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "UB40|Can't Help Falling in Love": {
+    "year_diff": 13,
+    "year_status": "mismatch",
+    "mb_year": 2006,
+    "mb_length_seconds": 208,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "2mDZNAIVKns",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Culture Beat|Mr. Vain": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1993,
+    "mb_length_seconds": 337,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "V3qUoiwr5kQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Spin Doctors|Two Princes": {
+    "year_status": "mismatch",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -2,
+    "mb_year": 1991,
+    "mb_length_seconds": 256,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "rGBEiPsPiHw",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Oasis|Live Forever": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 277,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "1HqpFoHv6qg",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Coolio|Fantastic Voyage": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 246,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "2tuDuxIYeTc",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Ace of Base|The Sign": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 234,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Cmzbffrk65U",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "The Cranberries|Zombie": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 252,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "R5SwRvAbpe8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Rednex|Cotton Eye Joe": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 114,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "mOYZaiDZ7BM",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "All-4-One|I Swear": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 260,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "CA-aneBpSEQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Green Day|Basket Case": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 183,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "gS86jipcKzw",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Sheryl Crow|All I Wanna Do": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 274,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "7OwfGDbJ7wQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "TLC|Creep": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1994,
+    "mb_length_seconds": 267,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-jv1YB1iNnQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Corona|The Rhythm of the Night": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 263,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "LL8zTK1Ffu0",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Coolio|Gangsta's Paradise": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1995,
+    "mb_length_seconds": 241,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-5qqrMu_AZc",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Oasis|Wonderwall": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1995,
+    "mb_length_seconds": 259,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "hpSrLjc5SMs",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Alanis Morissette|Ironic": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1995,
+    "mb_length_seconds": 229,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Adu-EfJbuBs",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Los del Río|Macarena": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 252,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Z7EsuR5I8SE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Scatman John|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1994,
+    "mb_length_seconds": 212,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "VnULE-d14TA",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Pulp|Common People": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1995,
+    "mb_length_seconds": 351,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "lkpLbEM06qE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "TLC|Waterfalls": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1994,
+    "mb_length_seconds": 280,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "A_iTphwVNYs",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Seal|Kiss from a Rose": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1994,
+    "mb_length_seconds": 288,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "vx-Lzo9NxAQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Take That|Back for Good": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1995,
+    "mb_length_seconds": 241,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "kOrZNbYhtiI",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Joan Osborne|One of Us": {
+    "year_status": "match",
+    "flags": [],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1995,
+    "mb_length_seconds": 320,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "gbuq-vzrMTY",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "La Bouche|Be My Lover": {
+    "year_status": "mismatch",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 1994,
+    "mb_length_seconds": 241,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "P3MtiifXp9k",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Spice Girls|Wannabe": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1996,
+    "mb_length_seconds": 173,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "tscL_I2v7pU",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Fugees|Killing Me Softly with His Song": {
+    "year_diff": 14,
+    "year_status": "mismatch",
+    "mb_year": 2010,
+    "mb_length_seconds": 282,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "H-RBJNqdnoM",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Backstreet Boys|Quit Playing Games (With My Heart)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1996,
+    "mb_length_seconds": 233,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "KJzeFRAbcy8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "No Doubt|Don't Speak": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1995,
+    "mb_length_seconds": 263,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Q7uiJcxIsK4",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Robert Miles|Children": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1995,
+    "mb_length_seconds": 428,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "DMJgiky90pE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "The Prodigy|Firestarter": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1995,
+    "mb_length_seconds": 283,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Hb9hvRSEel8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Toni Braxton|Un-Break My Heart": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1996,
+    "mb_length_seconds": 270,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "O596XpES1rI",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "The Cardigans|Lovefool": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1996,
+    "mb_length_seconds": 196,
+    "flags": [],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "c0fHs7THj4k",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "2Pac|California Love": {
+    "year_diff": 7,
+    "year_status": "mismatch",
+    "mb_year": 2003,
+    "mb_length_seconds": 241,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "LRt6TdSvHag",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Aqua|Barbie Girl": {
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "year_diff": 0,
+    "mb_year": 1997,
+    "mb_length_seconds": 201,
+    "play_video_id": "za3gK5IqW1w",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Hanson|MMMBop": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1997,
+    "mb_length_seconds": 269,
+    "play_video_id": "S3Oyipl36YQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Chumbawamba|Tubthumping": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1997,
+    "mb_length_seconds": 279,
+    "play_video_id": "yW5oTzftgjY",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "The Verve|Bitter Sweet Symphony": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1997,
+    "mb_length_seconds": 275,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "_UWOHofs0kA",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Will Smith|Men in Black": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1997,
+    "mb_length_seconds": 212,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "fzMXRGroHGk",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Natalie Imbruglia|Torn": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1997,
+    "mb_length_seconds": 245,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "dGJfoztZhuQ",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Celine Dion|My Heart Will Go On": {
+    "year_diff": null,
+    "year_status": "not_verified",
+    "mb_year": null,
+    "mb_length_seconds": null,
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "year_not_verified",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "play_video_id": "Siz-xBfIqpg",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Blur|Song 2": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1997,
+    "mb_length_seconds": 121,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "SQrKCytWbj8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Third Eye Blind|Semi-Charmed Life": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1997,
+    "mb_length_seconds": 222,
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "play_video_id": "gjdLAsnR_Ws",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Daft Punk|Around the World": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1996,
+    "mb_length_seconds": 430,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "Jb6gcoR266U",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Robbie Williams|Angels": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1997,
+    "mb_length_seconds": 265,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "ezvBR_jakk0",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Britney Spears|...Baby One More Time": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 211,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "91Niv2q4gvc",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Cher|Believe": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 239,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "oOGxKLUMbbc",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Aerosmith|I Don't Want to Miss a Thing": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 299,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "GLFp_C0Zi3M",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Goo Goo Dolls|Iris": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 290,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "Dy_eP-mqWow",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Lou Bega|Mambo No. 5": {
+    "year_diff": 1,
+    "year_status": "mismatch",
+    "mb_year": 1999,
+    "mb_length_seconds": 217,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "RUBvqz3ozv8",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "The Offspring|Pretty Fly (for a White Guy)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 188,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "BepGmpLT9HA",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "New Radicals|You Get What You Give": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 248,
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "play_video_id": "j91RZ01PZwA",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Lauryn Hill|Doo Wop (That Thing)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 320,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "2yu0O7_PPpM",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Eiffel 65|Blue (Da Ba Dee)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 220,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "kyzIQKuSqBs",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Backstreet Boys|I Want It That Way": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 213,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "LwkrXybZ1uo",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Smash Mouth|All Star": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 1997,
+    "mb_length_seconds": 200,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "8ay_BkRuv-o",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Santana|Smooth": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 241,
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "play_video_id": "mom2TLs3Fi0",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "TLC|No Scrubs": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 247,
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "play_video_id": "q3MkrF5fPew",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Ricky Martin|Livin' la Vida Loca": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 223,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "98B9ZHOlk2E",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Christina Aguilera|Genie in a Bottle": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 216,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "yz4me7Vwr1w",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Vengaboys|Boom, Boom, Boom, Boom!!": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": 203,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "gM65SDMiXBE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Destiny's Child|Say My Name": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1999,
+    "mb_length_seconds": 270,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "KzMw3Pp0aqg",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Blink-182|All the Small Things": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1999,
+    "mb_length_seconds": 171,
+    "play_video_id": "5_PBNZXlzp0",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Mariah Carey|All I Want for Christmas Is You": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1994,
+    "mb_length_seconds": 241,
+    "play_video_id": "fRyhqobl0sk",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "East 17|Stay Another Day": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 1994,
+    "mb_length_seconds": 265,
+    "play_video_id": "1r747dvWc0o",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "NSYNC|Merry Christmas, Happy Holidays": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 1998,
+    "mb_length_seconds": 254,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [],
+    "needs_check": false,
+    "play_video_id": "lH-N1ZauGHc",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Boyz II Men|Let It Snow": {
+    "year_diff": 1,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 252,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "diwjhMcazoE",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Spice Girls|Christmas Wrapping": {
+    "year_diff": 1,
+    "year_status": "mismatch",
+    "mb_year": 1998,
+    "mb_length_seconds": 257,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "lmI7hPBfm30",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Cliff Richard|Saviour's Day": {
+    "year_diff": 5,
+    "year_status": "mismatch",
+    "mb_year": 1995,
+    "mb_length_seconds": 295,
+    "search_status": "found",
+    "confidence": "high",
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false,
+    "play_video_id": "12XodDfsXxw",
+    "play_status": "playing",
+    "play_error_code": null
+  },
+  "Britney Spears|Oops!... I Did It Again": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "QBtVFL0Qefs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "*NSYNC|Bye Bye Bye": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "fxHjlCBHuzA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2000,
+    "mb_length_seconds": 200
+  },
+  "Baha Men|Who Let the Dogs Out": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "KYgK97aioNA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2000,
+    "mb_length_seconds": 198
+  },
+  "Eminem|Stan": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 404,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "HIqQ0PfuPo8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Coldplay|Yellow": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 269,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9qnqYL0eNNI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Destiny's Child|Independent Women Part I": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 221,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "2EZ45YkNwX8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Bon Jovi|It's My Life": {
+    "year_diff": -7,
+    "year_status": "mismatch",
+    "mb_year": 1993,
+    "mb_length_seconds": 539,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "bY3vXr7fm8k",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Wheatus|Teenage Dirtbag": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 242,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "vj6attxE5Gw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Robbie Williams|Rock DJ": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 257,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ZLyyT9yW9kA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Modjo|Lady (Hear Me Tonight)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 222,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "MR3uP7IYz44",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Christina Aguilera|Christmas Time": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 242,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ozz9Q6J3anA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Daft Punk|One More Time": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 321,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "wU26xVT_vBU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Britney Spears|My Only Wish (This Year)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2000,
+    "mb_length_seconds": 256,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "qx7LlwBhZoE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kylie Minogue|Can't Get You Out of My Head": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2001,
+    "mb_length_seconds": 230,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "o6nYFg2fzkU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Shakira|Whenever, Wherever": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2001,
+    "mb_length_seconds": 197,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "fFW91xwQFXk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Afroman|Because I Got High": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2001,
+    "mb_length_seconds": 198,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XZQ3Wa64oLU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Linkin Park|In the End": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "BLZWkjBXfN8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2000,
+    "mb_length_seconds": 90
+  },
+  "Nickelback|How You Remind Me": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "vkvrbbtnp6s",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2000,
+    "mb_length_seconds": 224
+  },
+  "Gorillaz|Clint Eastwood": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "I7yqFVEvdY0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2001,
+    "mb_length_seconds": 400
+  },
+  "Outkast|Ms. Jackson": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "CSD2J8yaMmM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2000,
+    "mb_length_seconds": 240
+  },
+  "Alicia Keys|Fallin'": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "j0RpfTEZZYc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2001,
+    "mb_length_seconds": 120
+  },
+  "Avril Lavigne|Complicated": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DTtb9rt1tnk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 245
+  },
+  "Eminem|Lose Yourself": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "4wOLVrGHiIU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 322
+  },
+  "Las Ketchup|The Ketchup Song (Aserejé)": {
+    "year_diff": 15,
+    "year_status": "mismatch",
+    "mb_year": 2017,
+    "mb_length_seconds": 124,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Y6Lsr_z4hN0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Nelly|Hot in Herre": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2002,
+    "mb_length_seconds": 228,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "F6JPc0779Ys",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Shakira|Underneath Your Clothes": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2001,
+    "mb_length_seconds": 225,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "41z3FqQ5V2w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Vanessa Carlton|A Thousand Miles": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2002,
+    "mb_length_seconds": 237,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "PNoIn1WKiEc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Red Hot Chili Peppers|By the Way": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2002,
+    "mb_length_seconds": 216,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "JDHoc9qzC5I",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "t.A.T.u.|All the Things She Said": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "ujpvNvSgcic",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 210
+  },
+  "Christina Aguilera|Dirrty": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "CdP2lLODk-A",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 282
+  },
+  "Eminem|Without Me": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "tqxRidAWER8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2002,
+    "mb_length_seconds": 262
+  },
+  "Beyoncé|Crazy in Love": {
+    "year_diff": -4,
+    "year_status": "mismatch",
+    "mb_year": 1999,
+    "mb_length_seconds": 134,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "OWmPA6_uOvY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "The White Stripes|Seven Nation Army": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "D_QLxj8jCF0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2003,
+    "mb_length_seconds": 232
+  },
+  "Outkast|Hey Ya!": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "ubk1skSE9OA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2003,
+    "mb_length_seconds": 235
+  },
+  "Evanescence|Bring Me to Life": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "-eGM0IJc70Y",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2003,
+    "mb_length_seconds": 253
+  },
+  "50 Cent|In da Club": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_VXUiAJi5KY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "The Black Eyed Peas|Where Is the Love?": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "RuPr33Jk2A4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Sean Paul|Get Busy": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "tshxBEBMaA8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Justin Timberlake|Rock Your Body": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "7EJbFg_LxjY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Junior Senior|Move Your Feet": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "xI9NfAetZyk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "The Darkness|Christmas Time (Don't Let the Bells End)": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DlQAzhcBzmY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Usher|Yeah!": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "XGXZOQ8yTU4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "The Killers|Mr. Brightside": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "m2zUrruKjDQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Franz Ferdinand|Take Me Out": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2004,
+    "mb_length_seconds": 238,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "d11xns8lE4w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Maroon 5|This Love": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "AqQuRw0S6b4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -2,
+    "mb_year": 2002,
+    "mb_length_seconds": 206
+  },
+  "O-Zone|Dragostea din tei": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "f7P5Q2IIT4U",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2004,
+    "mb_length_seconds": 164
+  },
+  "Britney Spears|Toxic": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "tVdr_JWmnsA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2003,
+    "mb_length_seconds": 200
+  },
+  "Green Day|American Idiot": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "VyV54YwPAkk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2004,
+    "mb_length_seconds": 174
+  },
+  "Natasha Bedingfield|Unwritten": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "iKejQrGq04w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2004,
+    "mb_length_seconds": 259
+  },
+  "Snoop Dogg|Drop It Like It's Hot": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2004,
+    "mb_length_seconds": 267,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ldjajgAHAu4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Band Aid 20|Do They Know It's Christmas?": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2004,
+    "mb_length_seconds": 223,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XsCbFpn7fDo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "James Blunt|You're Beautiful": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2004,
+    "mb_length_seconds": 212,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9piyWrfULSk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Gorillaz|Feel Good Inc.": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2005,
+    "mb_length_seconds": 221,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "NxxjLD2pmlk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kelly Clarkson|Since U Been Gone": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 2003,
+    "mb_length_seconds": 189,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "p0BiGek2bKA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Coldplay|Fix You": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2005,
+    "mb_length_seconds": 247,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Oncu0bgdcXU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Gwen Stefani|Hollaback Girl": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2004,
+    "mb_length_seconds": 200,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "r2AqGffHuZI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Daniel Powter|Bad Day": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2004,
+    "mb_length_seconds": 235,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-reIEyYxgxA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Mariah Carey|We Belong Together": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2005,
+    "mb_length_seconds": 201,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Yg9KJW2Zi3c",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kanye West|Gold Digger": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2005,
+    "mb_length_seconds": 209,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "uVL4d8P44eM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Madonna|Hung Up": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2005,
+    "mb_length_seconds": 339,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "20OGm_-RebE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kaiser Chiefs|I Predict a Riot": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "oCd9qhWTGso",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2004,
+    "mb_length_seconds": 241
+  },
+  "Gnarls Barkley|Crazy": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "vBtvhPM2GHc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2006,
+    "mb_length_seconds": 179
+  },
+  "Shakira|Hips Don't Lie": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "nOj6d-HOw2w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2005,
+    "mb_length_seconds": 218
+  },
+  "Snow Patrol|Chasing Cars": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "sgj04v5sDm4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Nelly Furtado|Maneater": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "nVq_Gua4wsQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Justin Timberlake|SexyBack": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2006,
+    "mb_length_seconds": 243,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "g_V6wqBlADw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Amy Winehouse|Rehab": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2006,
+    "mb_length_seconds": 215,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "t2TKqJ2FXGM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Scissor Sisters|I Don't Feel Like Dancin'": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2006,
+    "mb_length_seconds": 288,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "JBUs7P2kIAs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Arctic Monkeys|I Bet You Look Good on the Dancefloor": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 2004,
+    "mb_length_seconds": 175,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "CYpn8yUnX_c",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Fergie|Fergalicious": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2006,
+    "mb_length_seconds": 292,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "U3OyPLbokM4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Sarah McLachlan|Wintersong": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2006,
+    "mb_length_seconds": 211,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "QVVlyWeaMN4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Rihanna|Umbrella": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2007,
+    "mb_length_seconds": 14,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "xXD5tltX9Pg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Mika|Grace Kelly": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2006,
+    "mb_length_seconds": 188,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "OAX4nJAK_wg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Timbaland|Apologize": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "RObFa5oJAYU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Leona Lewis|Bleeding Love": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "89DcAh2Mlyk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Plain White T's|Hey There Delilah": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "oEeet9t--tI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Amy Winehouse|Back to Black": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "rbBbQ-jldvQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Yael Naim|New Soul": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_TLMco7T2dc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Mark Ronson|Valerie": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "-WrSLR5oEao",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2007,
+    "mb_length_seconds": 219
+  },
+  "Rihanna|Don't Stop the Music": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2007,
+    "mb_length_seconds": 267,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "C75J03JXz24",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Katy Perry|I Kissed a Girl": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2008,
+    "mb_length_seconds": 191,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "usvTbqTHwyw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Lady Gaga|Poker Face": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2008,
+    "mb_length_seconds": 237,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "oG-4Uvhm4lI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Coldplay|Viva la Vida": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2008,
+    "mb_length_seconds": 241,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ALsvdSA9tOU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kings of Leon|Sex on Fire": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2008,
+    "mb_length_seconds": 207,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "EOjm4SEDMu8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Beyoncé|Single Ladies (Put a Ring on It)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2008,
+    "mb_length_seconds": 193,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "4z-bOdAdias",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Jason Mraz|I'm Yours": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 2006,
+    "mb_length_seconds": 491,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "A93OQy81TYs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "MGMT|Kids": {
+    "year_diff": -3,
+    "year_status": "mismatch",
+    "mb_year": 2005,
+    "mb_length_seconds": 330,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "VHb_XIql_gU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Duffy|Mercy": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2007,
+    "mb_length_seconds": 220,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "RSCnkhfSIjc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Estelle|American Boy": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2007,
+    "mb_length_seconds": 285,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "HSkyD7lWxkY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "The Killers|Human": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2008,
+    "mb_length_seconds": 259,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9VMVxftlIu0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "The Black Eyed Peas|I Gotta Feeling": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2008,
+    "mb_length_seconds": 246,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Wnn6M1nNiKQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lady Gaga|Bad Romance": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2009,
+    "mb_length_seconds": 295,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "QdaG6pDOz5A",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Owl City|Fireflies": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2009,
+    "mb_length_seconds": 228,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "KWLGyeg74es",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Jay-Z|Empire State of Mind": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2009,
+    "mb_length_seconds": 277,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_ydMlTassYc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Train|Hey, Soul Sister": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2009,
+    "mb_length_seconds": 217,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "_2qJy5r-WAY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "La Roux|Bulletproof": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2009,
+    "mb_length_seconds": 207,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "7D2Hswtf9EI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Florence + the Machine|Dog Days Are Over": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "v3cgdlHzQDQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2008,
+    "mb_length_seconds": 253
+  },
+  "Kesha|TiK ToK": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "RxUZLmN5RsY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 1,
+    "mb_year": 2010,
+    "mb_length_seconds": 202
+  },
+  "Lady Gaga|Christmas Tree": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "m5DQ9N2oi9E",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2008,
+    "mb_length_seconds": 142
+  },
+  "The Black Eyed Peas|Boom Boom Pow": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DjR25AI7BGU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2009,
+    "mb_length_seconds": 308
+  },
+  "Mumford & Sons|Little Lion Man": {
+    "year_diff": -2,
+    "year_status": "mismatch",
+    "mb_year": 2008,
+    "mb_length_seconds": 254,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "AwMi5zVmY5M",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Adele|Rolling in the Deep": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "4ujBQOzs6Lw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Katy Perry|Firework": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "n55j6OfP25k",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Bruno Mars|Just the Way You Are": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "GnUW4AF1LZo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2010,
+    "mb_length_seconds": 220
+  },
+  "Rihanna|Only Girl (In the World)": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "JhCA0y_ya6w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Eminem|Love the Way You Lie": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2010,
+    "mb_length_seconds": 263,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "RnkShwdXfyc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Robyn|Dancing On My Own": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2010,
+    "mb_length_seconds": 288,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "8OB2uJ1-MBo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Foster the People|Pumped Up Kicks": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2010,
+    "mb_length_seconds": 253,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "rnO-MflYxCw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Train|Marry Me": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DNbKs0Na_sc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "CeeLo Green|Forget You": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "fsENefUX4rA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Kesha|We R Who We R": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Utj4Caf7HiY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Taio Cruz|Dynamite": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_sneY99N0pU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Usher|DJ Got Us Fallin' in Love": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "yqsJsO8H-oA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Florence + the Machine|You've Got the Love": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "B54JPZHDoXw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Plan B|She Said": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2010,
+    "mb_length_seconds": 209,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "wpsL7uZxqHo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Adele|Someone Like You": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 285,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XqoanTj5pNY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Gotye|Somebody That I Used to Know": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 244,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "_iRmr3_GRxw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "LMFAO|Party Rock Anthem": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 262,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "kmioyMNkgx4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Maroon 5|Moves Like Jagger": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2010,
+    "mb_length_seconds": 202,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "2UfIXzKXic0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Avicii|Levels": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 199,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "xAgv1mAyxr8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "M83|Midnight City": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 240,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "K8v_DaCcORQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Michael Bublé|It's Beginning to Look a Lot Like Christmas": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "EVctSiqceA0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2011,
+    "mb_length_seconds": 207
+  },
+  "Justin Bieber|Mistletoe": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "g-HR0e4gLzQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2011,
+    "mb_length_seconds": 185
+  },
+  "Lady Gaga|Born This Way": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 260,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "fn8JP4rUP2I",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Katy Perry|Last Friday Night (T.G.I.F.)": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2010,
+    "mb_length_seconds": 231,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "hCFxVNm98Rs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Bruno Mars|Grenade": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2010,
+    "mb_length_seconds": 222,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "h8slzEkObi8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Coldplay|Paradise": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 279,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Q0TEUMPIhk8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Rihanna|We Found Love": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 215,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "tVuW4wg9G2Y",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "The Black Keys|Lonely Boy": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 193,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9DYPfItb2fk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Lana Del Rey|Video Games": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2011,
+    "mb_length_seconds": 282,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "1wEVjlVlM18",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Carly Rae Jepsen|Call Me Maybe": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "dlObDivWgx8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2011,
+    "mb_length_seconds": 194
+  },
+  "PSY|Gangnam Style": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "4AgDYTuZWOw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2012,
+    "mb_length_seconds": 253
+  },
+  "fun.|We Are Young": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "f_K_0SNaRk0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2011,
+    "mb_length_seconds": 251
+  },
+  "Macklemore & Ryan Lewis|Thrift Shop": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "27WDAYaVS-s",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2012,
+    "mb_length_seconds": 236
+  },
+  "The Lumineers|Ho Hey": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "SuZytYa71lk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2011,
+    "mb_length_seconds": 155
+  },
+  "Taylor Swift|We Are Never Ever Getting Back Together": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2012,
+    "mb_length_seconds": 216,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "65Q7EdWnjqM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Of Monsters and Men|Little Talks": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "SnfmVNPN4Mg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -2,
+    "mb_year": 2010,
+    "mb_length_seconds": 246
+  },
+  "Passenger|Let Her Go": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2012,
+    "mb_length_seconds": 267,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "7-EFnutI4dY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "One Direction|What Makes You Beautiful": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2011,
+    "mb_length_seconds": 199,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "d57qSDCxVA4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Rihanna|Diamonds": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2012,
+    "mb_length_seconds": 225,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "4mVo93E9wpU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Bruno Mars|Locked Out of Heaven": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "zuaBRqUBhyw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Imagine Dragons|Radioactive": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "R_BO8C05XLA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Alex Clare|Too Close": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "BXWzpnHXYOw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Phillip Phillips|Home": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "9Fxfzqn--GU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Alt-J|Breezeblocks": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "egNb0DVaRoA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Daft Punk|Get Lucky": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Rgrt_8mXrK8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Pharrell Williams|Happy": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "dJqxQzxLbHM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Avicii|Wake Me Up": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "2NiyrtYegso",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2013,
+    "mb_length_seconds": 247
+  },
+  "Lorde|Royals": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "cVWOEx4Xdhs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2012,
+    "mb_length_seconds": 190
+  },
+  "Robin Thicke|Blurred Lines": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 231,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "UJHEK0GIdYE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Arctic Monkeys|Do I Wanna Know?": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 272,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "pqrUQrAcfo4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kelly Clarkson|Underneath the Tree": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 230,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "IuaW6w3Mh4c",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Leona Lewis|One More Sleep": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 240,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "WtMK954NXio",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Hozier|Take Me to Church": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2013,
+    "mb_length_seconds": 242,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "JKlYOUfviXM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "George Ezra|Budapest": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2013,
+    "mb_length_seconds": 202,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "NqEwn5sCxos",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Katy Perry|Roar": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 223,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "6nJuUdc2qNg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "OneRepublic|Counting Stars": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 257,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "_GWKkqNoyEA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Miley Cyrus|Wrecking Ball": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2013,
+    "mb_length_seconds": 222,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "iqXxfOnk-Z4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "John Legend|All of Me": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "sQtnhwU2R9Y",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Bastille|Pompeii": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "gXLzCTQ76I4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Capital Cities|Safe and Sound": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "jWpZuFM0Qtk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Naughty Boy|La La La": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "4dmT9D6Upzs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Mark Ronson|Uptown Funk": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2014,
+    "mb_length_seconds": 270,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "tYvFa2ARD24",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Taylor Swift|Shake It Off": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2014,
+    "mb_length_seconds": 219,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "sWMk8dwljFU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Ed Sheeran|Thinking Out Loud": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2014,
+    "mb_length_seconds": 281,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "fdz_cabS9BU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Sia|Chandelier": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2014,
+    "mb_length_seconds": 215,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "uzaYLK3k0DQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Meghan Trainor|All About That Bass": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2014,
+    "mb_length_seconds": 190,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Fccz4gz5erM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Ariana Grande|Santa Tell Me": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2014,
+    "mb_length_seconds": 204,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "2TEAh5SHZGs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Sam Smith|Stay with Me": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "xQmfvh54uL4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Milky Chance|Stolen Dance": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "JnYr3wlVF08",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Clean Bandit|Rather Be": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "dHdMAdh4Xgc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Magic!|Rude": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "3WzamI8QD2s",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Mr. Probz|Waves": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "kAt6H_JkVxQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Kiesza|Hideaway": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "oFhVq7rZ2_k",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Vance Joy|Riptide": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "En_6WWOWh8E",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Adele|Hello": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2015,
+    "mb_length_seconds": 295,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Ei8UnOPJX7w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "The Weeknd|Can't Feel My Face": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2015,
+    "mb_length_seconds": 214,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ricvj03PHSU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Wiz Khalifa|See You Again": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2015,
+    "mb_length_seconds": 230,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "nugmZqIP0uk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Major Lazer|Lean On": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_mmHxzGjUZQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Justin Bieber|Sorry": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "v16qZcBllUU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Walk the Moon|Shut Up and Dance": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "GGsuLVlLObc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2014,
+    "mb_length_seconds": 198
+  },
+  "Twenty One Pilots|Stressed Out": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "K1FlAphL2p8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Alan Walker|Faded": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2015,
+    "mb_length_seconds": 212,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "pIWaVJPl0-c",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Ellie Goulding|Love Me Like You Do": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "6eW99oNNRvI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Omi|Cheerleader": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "BKN3FLg0Qn4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Charlie Puth|Marvin Gaye": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "NvpSsGX6pEU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Shawn Mendes|Stitches": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DqO1lLavWGo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lost Frequencies|Are You with Me": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "SmVGZdLVVhc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Jess Glynne|Hold My Hand": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "QD3CQlFGTRU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "James Bay|Hold Back the River": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "hEk-8U7s6zQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Justin Timberlake|Can't Stop the Feeling!": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "6p3E7OMw52g",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2016,
+    "mb_length_seconds": 236
+  },
+  "Sia|Cheap Thrills": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "K_idN3P5_yk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2016,
+    "mb_length_seconds": 211
+  },
+  "The Chainsmokers|Closer": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "r7zTKRonHXM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2016,
+    "mb_length_seconds": 245
+  },
+  "Drake|One Dance": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2016,
+    "mb_length_seconds": 174,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "4IbRT6Vfl_U",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Rag'n'Bone Man|Human": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2016,
+    "mb_length_seconds": 199,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "52vehHn8KfQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Twenty One Pilots|Ride": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2015,
+    "mb_length_seconds": 215,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "w1Smzzw_w7Q",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Lukas Graham|7 Years": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2015,
+    "mb_length_seconds": 237,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "f5TVko1BjIM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "DNCE|Cake by the Ocean": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2015,
+    "mb_length_seconds": 219,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "M4T_k33CI1M",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Shawn Mendes|Treat You Better": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2016,
+    "mb_length_seconds": 188,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "qSay_8xzijg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Clean Bandit|Rockabye": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2016,
+    "mb_length_seconds": 250,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "mVw5KiGwqaQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Mike Posner|I Took a Pill in Ibiza": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2015,
+    "mb_length_seconds": 281,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "fNACEOJrOzA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Kungs|This Girl": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2016,
+    "mb_length_seconds": 196,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "kNtk-CnpL-Y",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Ed Sheeran|Shape of You": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 234,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "xTvyyoF_LZY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Luis Fonsi|Despacito": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 229,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "FXovf5dsRTw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Harry Styles|Sign of the Times": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 340,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "oHVVoe2Vj8s",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Imagine Dragons|Believer": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 204,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Kx7B-XvmFtE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Camila Cabello|Havana": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 177,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "mJLDjIWuPXU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Portugal. The Man|Feel It Still": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 169,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "OPKTk5vUtDY",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Sia|Snowman": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 165,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ZSRzCbpIxZo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Gwen Stefani|You Make It Feel Like Christmas": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 158,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "dIolHAtDZg0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Måneskin|Beggin'": {
+    "year_diff": -4,
+    "year_status": "mismatch",
+    "mb_year": 2017,
+    "mb_length_seconds": 212,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ZWKpPDI1M-o",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Charlie Puth|Attention": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 231,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "vxUBYHz_q1I",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Dua Lipa|New Rules": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 210,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "WwvbtEQ0kek",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Kygo|It Ain't Me": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 220,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "OK848_DSj6k",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Rita Ora|Your Song": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 180,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "4HHZEx-NIzU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Maroon 5|What Lovers Do": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 199,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "0siKyXL_h08",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Lorde|Green Light": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 235,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "gp3T60xhvBw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "French Montana|Unforgettable": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2017,
+    "mb_length_seconds": 233,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "48ydDUQ16RE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Lady Gaga & Bradley Cooper|Shallow": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 216,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "DPXHMBKY39M",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Childish Gambino|This Is America": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 226,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "3P3w9Y50cxU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Ariana Grande|thank u, next": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 207,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "GftZ601-pXs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "George Ezra|Shotgun": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 199,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "nS7Yoj8qOwU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Calvin Harris|One Kiss": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 214,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XWCPbRsMb0Q",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Post Malone|Sunflower": {
+    "year_diff": null,
+    "year_status": "not_verified",
+    "mb_year": null,
+    "mb_length_seconds": 248,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "r7Rn4ryE_w8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_not_verified",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lil Nas X|Old Town Road": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2018,
+    "mb_length_seconds": 114,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9YpvNgCSaCU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Dean Lewis|Be Alright": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 196,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "td8ofu69z0E",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Marshmello|Happier": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2018,
+    "mb_length_seconds": 214,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "kfCTO9PPtVo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Maroon 5|Girls Like You": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "XDbW5bXrm7I",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Zedd|The Middle": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "rYPQtWOcGmQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Dynoro|In My Mind": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "VWQ-e0qXX0M",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lauv|I Like Me Better": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "MsSIVZlqC9w",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Alice Merton|No Roots": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "N1rXoRwh_ig",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Ava Max|Sweet but Psycho": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "ttznokjeSnw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Billie Eilish|bad guy": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2019,
+    "mb_length_seconds": 194,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "ZD6rXLXZOEI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "The Weeknd|Blinding Lights": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "J7p4bzqLvCw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lewis Capaldi|Someone You Loved": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "pRIZohFFOMo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2018,
+    "mb_length_seconds": 182
+  },
+  "Tones and I|Dance Monkey": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_3E7AnwYFNE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2019,
+    "mb_length_seconds": 209
+  },
+  "Harry Styles|Watermelon Sugar": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "KPM_BYl-EaQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2019,
+    "mb_length_seconds": 174
+  },
+  "Jonas Brothers|Like It's Christmas": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "2pPhuG_VJgA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Shawn Mendes|Señorita": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "VKC_hzJ3jzg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Ed Sheeran|I Don't Care": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "7hDam9i-Aps",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Jonas Brothers|Sucker": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "73ouhDibImA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lizzo|Juice": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2019,
+    "mb_length_seconds": 195,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "9y4sFUmiwB0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Freya Ridings|Castles": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2019,
+    "mb_length_seconds": 212,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "L0a2kpbgbX8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Mabel|Don't Call Me Up": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2019,
+    "mb_length_seconds": 178,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "m2ibM-RFliU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Dua Lipa|Don't Start Now": {
+    "year_status": "mismatch",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "tHvRpsrnEbc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch",
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": -1,
+    "mb_year": 2019,
+    "mb_length_seconds": 183
+  },
+  "BTS|Dynamite": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2020,
+    "mb_length_seconds": 199,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "HaEYUJ2aRHs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Master KG|Jerusalema": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2020,
+    "mb_length_seconds": 342,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "sHatfoYEQo0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Glass Animals|Heat Waves": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2020,
+    "mb_length_seconds": 239,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XDjB9E3YtUE",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Cardi B|WAP": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2020,
+    "mb_length_seconds": 188,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-tmSSWl-ZoA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Harry Styles|Adore You": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2019,
+    "mb_length_seconds": 207,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "vum2bUJwfkI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Doja Cat|Say So": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2019,
+    "mb_length_seconds": 238,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "mEhYtnHQAUw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Joel Corry|Head & Heart": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "3JaG_-gx7Qk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "SAINt JHN|Roses (Imanbek Remix)": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Ypw7cVsnQxU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Miley Cyrus|Midnight Sky": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "ytiqx4Qrias",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Surf Mesa|ily (i love you baby)": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "U5AfCwh1J9Y",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Ava Max|Kings & Queens": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Gy_ExjhjA-4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Olivia Rodrigo|drivers license": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 247,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "l0txe6yk8Kc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "The Kid LAROI|Stay": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 142,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "XfEMj-z3TtA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Ed Sheeran|Bad Habits": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 231,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "hJWSZDJb-W4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Elton John & Dua Lipa|Cold Heart": {
+    "year_diff": null,
+    "year_status": "not_verified",
+    "mb_year": null,
+    "mb_length_seconds": null,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "e-S1k9-soT4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_not_verified",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Olivia Rodrigo|good 4 u": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "Bc9ijogGmtU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Doja Cat|Kiss Me More": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "ui7M7j7caHA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lil Nas X|MONTERO (Call Me by Your Name)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 138,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "oz0Oz5tBOg8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Adele|Easy on Me": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 224,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "H9NJenpBV2I",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Ed Sheeran|Shivers": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 208,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "G1ej5up7JG0",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Tiësto|The Business": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2020,
+    "mb_length_seconds": 164,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "bpGJqJ53oEc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Wet Leg|Chaise Longue": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2021,
+    "mb_length_seconds": 197,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "MQldSE5gGkw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Harry Styles|As It Was": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 167,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "nujn6wbr-e8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Lizzo|About Damn Time": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 192,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "wnWxeBfV2ZQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Sam Smith|Unholy": {
+    "year_diff": 1,
+    "year_status": "mismatch",
+    "mb_year": 2023,
+    "mb_length_seconds": 157,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "8VKD-IlvibI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Taylor Swift|Anti-Hero": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 309,
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "3YgtjHZyCIQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Lady Gaga|Hold My Hand": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 225,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "nkzaMdWoqPU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Elton John & Britney Spears|Hold Me Closer": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2021,
+    "mb_length_seconds": 202,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-A1tuJSRBJQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "David Guetta|I'm Good (Blue)": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 175,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "pIb7QoXdP_k",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "OneRepublic|I Ain't Worried": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 148,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "-K9VwBEOI-Q",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Tom Odell|Another Love": {
+    "year_diff": -10,
+    "year_status": "mismatch",
+    "mb_year": 2012,
+    "mb_length_seconds": 244,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "YKMFQRqz_xM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Rosa Linn|Snap": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2022,
+    "mb_length_seconds": 180,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "uziIDxPrjJc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Miley Cyrus|Flowers": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2023,
+    "mb_length_seconds": 200,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "BkSSOGNeWTM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Billie Eilish|What Was I Made For?": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2023,
+    "mb_length_seconds": 222,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "FcXRwUsA6xs",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Dua Lipa|Houdini": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2023,
+    "mb_length_seconds": 188,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "nJBVje1IK5s",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Tate McRae|greedy": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "_QtN6qocpKU",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2023,
+    "mb_length_seconds": 132
+  },
+  "Loreen|Tattoo": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2023,
+    "mb_length_seconds": 183,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "PYlar41MkvM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Olivia Rodrigo|vampire": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "aHmg0jsmNhg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Tyla|Water": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "xynO0CdiE6Q",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Taylor Swift|Cruel Summer": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "aC9HkZW2hZk",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Noah Kahan|Stick Season": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "gLA6VyT4QOw",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Sabrina Carpenter|Espresso": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "kIft-LUHHVA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2024,
+    "mb_length_seconds": 175
+  },
+  "Benson Boone|Beautiful Things": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "eLhSxOAaWmg",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2024,
+    "mb_length_seconds": 180
+  },
+  "Shaboozey|A Bar Song (Tipsy)": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DPaqlPFznBI",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2024,
+    "mb_length_seconds": 171
+  },
+  "Chappell Roan|Good Luck, Babe!": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "VZ-oGLluGAc",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2024,
+    "mb_length_seconds": 218
+  },
+  "Lady Gaga & Bruno Mars|Die with a Smile": {
+    "year_status": "match",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "DlFXDl_ROAM",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "low_confidence"
+    ],
+    "needs_check": false,
+    "year_diff": 0,
+    "mb_year": 2024,
+    "mb_length_seconds": 252
+  },
+  "Lola Young|Messy": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2024,
+    "mb_length_seconds": 284,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "Y03n19YRXD4",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Billie Eilish|Birds of a Feather": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2024,
+    "mb_length_seconds": 210,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "WKZO-CWeOVA",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Teddy Swims|Lose Control": {
+    "year_diff": -1,
+    "year_status": "mismatch",
+    "mb_year": 2023,
+    "mb_length_seconds": 211,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "AeedWEyMYYo",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_mismatch"
+    ],
+    "needs_check": false
+  },
+  "Hozier|Too Sweet": {
+    "year_diff": 0,
+    "year_status": "match",
+    "mb_year": 2024,
+    "mb_length_seconds": 251,
+    "search_status": "found",
+    "confidence": "high",
+    "play_video_id": "IN-PeAZDi7g",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [],
+    "needs_check": false
+  },
+  "Gracie Abrams|That's So True": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "AOz9V0NhJe8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Alex Warren|Ordinary": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "TR19QSL7WuQ",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Olivia Dean|Man I Need": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "fsGjRf-N71I",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  },
+  "Sombr|Undressed": {
+    "year_status": "error",
+    "year_error": "HTTP 503",
+    "search_status": "found",
+    "confidence": "low",
+    "play_video_id": "O565VNcMCg8",
+    "play_status": "playing",
+    "play_error_code": null,
+    "flags": [
+      "year_check_failed",
+      "low_confidence"
+    ],
+    "needs_check": false
+  }
+}

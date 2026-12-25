@@ -200,7 +200,7 @@
   {
     "artist": "Linkin Park",
     "title": "In the End",
-    "year": 2001,
+    "year": 2000,
     "tags": [
       "early"
     ],
@@ -236,7 +236,7 @@
   {
     "artist": "Outkast",
     "title": "Ms. Jackson",
-    "year": 2001,
+    "year": 2000,
     "tags": [
       "early"
     ],
@@ -541,9 +541,9 @@
   {
     "artist": "Maroon 5",
     "title": "This Love",
-    "year": 2004,
+    "year": 2002,
     "tags": [
-      "mid"
+      "early"
     ],
     "difficulty": 1,
     "video_id": "AqQuRw0S6b4",
@@ -566,9 +566,9 @@
   {
     "artist": "Britney Spears",
     "title": "Toxic",
-    "year": 2004,
+    "year": 2003,
     "tags": [
-      "mid"
+      "early"
     ],
     "difficulty": 2,
     "video_id": "tVdr_JWmnsA",
@@ -736,7 +736,7 @@
   {
     "artist": "Kaiser Chiefs",
     "title": "I Predict a Riot",
-    "year": 2005,
+    "year": 2004,
     "tags": [
       "mid"
     ],
@@ -1174,7 +1174,7 @@
   {
     "artist": "Florence + the Machine",
     "title": "Dog Days Are Over",
-    "year": 2009,
+    "year": 2008,
     "tags": [
       "late"
     ],
@@ -1198,7 +1198,7 @@
   {
     "artist": "Lady Gaga",
     "title": "Christmas Tree",
-    "year": 2009,
+    "year": 2008,
     "tags": [
       "late",
       "christmas"
