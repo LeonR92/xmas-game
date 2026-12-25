@@ -7,9 +7,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "b72gdhV_rXM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+Another+One+Bites+the+Dust"
+    "fallback_url": "https://music.youtube.com/watch?v=b72gdhV_rXM"
   },
   {
     "artist": "Blondie",
@@ -19,9 +19,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "tykf2xYPNdc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Blondie+Call+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=tykf2xYPNdc"
   },
   {
     "artist": "AC/DC",
@@ -31,9 +31,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "9vWNauaZAgg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=AC%2FDC+Back+in+Black"
+    "fallback_url": "https://music.youtube.com/watch?v=9vWNauaZAgg"
   },
   {
     "artist": "Dolly Parton",
@@ -43,9 +43,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "OPoSuyu0dsY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dolly+Parton+9+to+5"
+    "fallback_url": "https://music.youtube.com/watch?v=OPoSuyu0dsY"
   },
   {
     "artist": "Kool & the Gang",
@@ -55,9 +55,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "sAIph5lhcLs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kool+%26+the+Gang+Celebration"
+    "fallback_url": "https://music.youtube.com/watch?v=sAIph5lhcLs"
   },
   {
     "artist": "Diana Ross",
@@ -67,9 +67,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "lZ9OP5dzkQg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Diana+Ross+Upside+Down"
+    "fallback_url": "https://music.youtube.com/watch?v=lZ9OP5dzkQg"
   },
   {
     "artist": "The Police",
@@ -79,9 +79,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "EuuX_t3c_2A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Police+Don%27t+Stand+So+Close+to+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=EuuX_t3c_2A"
   },
   {
     "artist": "Pat Benatar",
@@ -91,9 +91,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "aU5aDqLUvug",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pat+Benatar+Hit+Me+with+Your+Best+Shot"
+    "fallback_url": "https://music.youtube.com/watch?v=aU5aDqLUvug"
   },
   {
     "artist": "Joy Division",
@@ -103,9 +103,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "lCnU8hT3W5o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Joy+Division+Love+Will+Tear+Us+Apart"
+    "fallback_url": "https://music.youtube.com/watch?v=lCnU8hT3W5o"
   },
   {
     "artist": "Blondie",
@@ -115,9 +115,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "VQJQ1bvW-ac",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Blondie+The+Tide+Is+High"
+    "fallback_url": "https://music.youtube.com/watch?v=VQJQ1bvW-ac"
   },
   {
     "artist": "Irene Cara",
@@ -127,9 +127,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "0DT74ZZnFKM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Irene+Cara+Fame"
+    "fallback_url": "https://music.youtube.com/watch?v=0DT74ZZnFKM"
   },
   {
     "artist": "Lipps Inc.",
@@ -140,9 +140,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "hbp53NNBzTw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lipps+Inc.+Funkytown"
+    "fallback_url": "https://music.youtube.com/watch?v=hbp53NNBzTw"
   },
   {
     "artist": "Visage",
@@ -152,9 +152,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "5k0z1G_Tj8g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Visage+Fade+to+Grey"
+    "fallback_url": "https://music.youtube.com/watch?v=5k0z1G_Tj8g"
   },
   {
     "artist": "Orchestral Manoeuvres in the Dark",
@@ -164,9 +164,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "n4mqwJ569_M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Orchestral+Manoeuvres+in+the+Dark+Enola+Gay"
+    "fallback_url": "https://music.youtube.com/watch?v=n4mqwJ569_M"
   },
   {
     "artist": "The Jam",
@@ -176,9 +176,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "1qj6GNy1GqY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Jam+Going+Underground"
+    "fallback_url": "https://music.youtube.com/watch?v=1qj6GNy1GqY"
   },
   {
     "artist": "Jona Lewie",
@@ -189,9 +189,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "jnc8166dPeY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Jona+Lewie+Stop+the+Cavalry"
+    "fallback_url": "https://music.youtube.com/watch?v=jnc8166dPeY"
   },
   {
     "artist": "Kim Carnes",
@@ -201,9 +201,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qAqXDZoa624",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kim+Carnes+Bette+Davis+Eyes"
+    "fallback_url": "https://music.youtube.com/watch?v=qAqXDZoa624"
   },
   {
     "artist": "Soft Cell",
@@ -213,9 +213,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "l9AfVtrPnuw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Soft+Cell+Tainted+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=l9AfVtrPnuw"
   },
   {
     "artist": "The Human League",
@@ -225,9 +225,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "6EhG9giKZvo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Human+League+Don%27t+You+Want+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=6EhG9giKZvo"
   },
   {
     "artist": "Journey",
@@ -237,9 +237,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "sXcyiA38z9I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Journey+Don%27t+Stop+Believin%27"
+    "fallback_url": "https://music.youtube.com/watch?v=sXcyiA38z9I"
   },
   {
     "artist": "Olivia Newton-John",
@@ -249,9 +249,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "-pJnLxpU9JI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Olivia+Newton-John+Physical"
+    "fallback_url": "https://music.youtube.com/watch?v=-pJnLxpU9JI"
   },
   {
     "artist": "Rick Springfield",
@@ -261,9 +261,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "mI1sxQi7USA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rick+Springfield+Jessie%27s+Girl"
+    "fallback_url": "https://music.youtube.com/watch?v=mI1sxQi7USA"
   },
   {
     "artist": "Phil Collins",
@@ -273,9 +273,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "NX39p_UMJ_0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+In+the+Air+Tonight"
+    "fallback_url": "https://music.youtube.com/watch?v=NX39p_UMJ_0"
   },
   {
     "artist": "Queen & David Bowie",
@@ -285,9 +285,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "BaxnrepwXck",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+%26+David+Bowie+Under+Pressure"
+    "fallback_url": "https://music.youtube.com/watch?v=BaxnrepwXck"
   },
   {
     "artist": "Joan Jett & the Blackhearts",
@@ -297,9 +297,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "8-hM3bTmV48",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Joan+Jett+%26+the+Blackhearts+I+Love+Rock+%27n%27+Roll"
+    "fallback_url": "https://music.youtube.com/watch?v=8-hM3bTmV48"
   },
   {
     "artist": "Ultravox",
@@ -309,9 +309,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "2biSdr0uuo0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Ultravox+Vienna"
+    "fallback_url": "https://music.youtube.com/watch?v=2biSdr0uuo0"
   },
   {
     "artist": "Tommy Tutone",
@@ -322,9 +322,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "tHL2XeuA6Yg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tommy+Tutone+867-5309%2FJenny"
+    "fallback_url": "https://music.youtube.com/watch?v=tHL2XeuA6Yg"
   },
   {
     "artist": "Depeche Mode",
@@ -334,9 +334,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "kcaEdOBAQXU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Depeche+Mode+Just+Can%27t+Get+Enough"
+    "fallback_url": "https://music.youtube.com/watch?v=kcaEdOBAQXU"
   },
   {
     "artist": "Duran Duran",
@@ -346,9 +346,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qtAYUnaA9Mg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+Girls+on+Film"
+    "fallback_url": "https://music.youtube.com/watch?v=qtAYUnaA9Mg"
   },
   {
     "artist": "The Specials",
@@ -358,9 +358,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "obaLybBJJ5w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Specials+Ghost+Town"
+    "fallback_url": "https://music.youtube.com/watch?v=obaLybBJJ5w"
   },
   {
     "artist": "Daryl Hall & John Oates",
@@ -370,9 +370,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Ry04tCx4Bqw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Daryl+Hall+%26+John+Oates+I+Can%27t+Go+for+That+%28No+Can+Do%29"
+    "fallback_url": "https://music.youtube.com/watch?v=Ry04tCx4Bqw"
   },
   {
     "artist": "Kim Wilde",
@@ -382,9 +382,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "TVY4-N1xZeA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kim+Wilde+Kids+in+America"
+    "fallback_url": "https://music.youtube.com/watch?v=TVY4-N1xZeA"
   },
   {
     "artist": "Men at Work",
@@ -394,9 +394,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "hfmxO-HQ5rU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Men+at+Work+Down+Under"
+    "fallback_url": "https://music.youtube.com/watch?v=hfmxO-HQ5rU"
   },
   {
     "artist": "The Waitresses",
@@ -407,9 +407,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "0BIBvul7_jg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Waitresses+Christmas+Wrapping"
+    "fallback_url": "https://music.youtube.com/watch?v=0BIBvul7_jg"
   },
   {
     "artist": "Survivor",
@@ -419,9 +419,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "S-LO6dctBms",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Survivor+Eye+of+the+Tiger"
+    "fallback_url": "https://music.youtube.com/watch?v=S-LO6dctBms"
   },
   {
     "artist": "Dexys Midnight Runners",
@@ -431,9 +431,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "GbpnAGajyMc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dexys+Midnight+Runners+Come+On+Eileen"
+    "fallback_url": "https://music.youtube.com/watch?v=GbpnAGajyMc"
   },
   {
     "artist": "Toto",
@@ -443,9 +443,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "QAo_Ycocl1E",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Toto+Africa"
+    "fallback_url": "https://music.youtube.com/watch?v=QAo_Ycocl1E"
   },
   {
     "artist": "Toto",
@@ -455,9 +455,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "SGtVZgCYVgk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Toto+Rosanna"
+    "fallback_url": "https://music.youtube.com/watch?v=SGtVZgCYVgk"
   },
   {
     "artist": "A Flock of Seagulls",
@@ -468,9 +468,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qMluVpU4svQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=A+Flock+of+Seagulls+I+Ran+%28So+Far+Away%29"
+    "fallback_url": "https://music.youtube.com/watch?v=qMluVpU4svQ"
   },
   {
     "artist": "The Clash",
@@ -480,9 +480,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "wjZMcWaniA4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Clash+Should+I+Stay+or+Should+I+Go"
+    "fallback_url": "https://music.youtube.com/watch?v=wjZMcWaniA4"
   },
   {
     "artist": "Duran Duran",
@@ -492,9 +492,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "DjcCQsRCHUs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+Hungry+Like+the+Wolf"
+    "fallback_url": "https://music.youtube.com/watch?v=DjcCQsRCHUs"
   },
   {
     "artist": "Duran Duran",
@@ -504,9 +504,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "V-qYYZrky1Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+Rio"
+    "fallback_url": "https://music.youtube.com/watch?v=V-qYYZrky1Y"
   },
   {
     "artist": "Asia",
@@ -516,9 +516,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "nvdYll1euGU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Asia+Heat+of+the+Moment"
+    "fallback_url": "https://music.youtube.com/watch?v=nvdYll1euGU"
   },
   {
     "artist": "Marvin Gaye",
@@ -528,9 +528,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "9LxPoJ4QoSk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Marvin+Gaye+Sexual+Healing"
+    "fallback_url": "https://music.youtube.com/watch?v=9LxPoJ4QoSk"
   },
   {
     "artist": "Yazoo",
@@ -540,9 +540,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "KKBXBj1O4GQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Yazoo+Only+You"
+    "fallback_url": "https://music.youtube.com/watch?v=KKBXBj1O4GQ"
   },
   {
     "artist": "Culture Club",
@@ -552,9 +552,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "DLZtqLrzbfs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Culture+Club+Do+You+Really+Want+to+Hurt+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=DLZtqLrzbfs"
   },
   {
     "artist": "Daryl Hall & John Oates",
@@ -564,9 +564,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "oqy2N1jM2tU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Daryl+Hall+%26+John+Oates+Maneater"
+    "fallback_url": "https://music.youtube.com/watch?v=oqy2N1jM2tU"
   },
   {
     "artist": "John Cougar",
@@ -576,9 +576,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qcca2DzOlOc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=John+Cougar+Jack+%26+Diane"
+    "fallback_url": "https://music.youtube.com/watch?v=qcca2DzOlOc"
   },
   {
     "artist": "Laura Branigan",
@@ -588,9 +588,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "fxf2y8Tl9Ts",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Laura+Branigan+Gloria"
+    "fallback_url": "https://music.youtube.com/watch?v=fxf2y8Tl9Ts"
   },
   {
     "artist": "Tears for Fears",
@@ -600,9 +600,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "vlRAstW6cCQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tears+for+Fears+Mad+World"
+    "fallback_url": "https://music.youtube.com/watch?v=vlRAstW6cCQ"
   },
   {
     "artist": "Men Without Hats",
@@ -613,9 +613,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "r2p2yEahtE4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Men+Without+Hats+The+Safety+Dance"
+    "fallback_url": "https://music.youtube.com/watch?v=r2p2yEahtE4"
   },
   {
     "artist": "Madness",
@@ -625,9 +625,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "1h-rhqw-Wy0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madness+Our+House"
+    "fallback_url": "https://music.youtube.com/watch?v=1h-rhqw-Wy0"
   },
   {
     "artist": "Billy Idol",
@@ -637,9 +637,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "fadsu8UC5nI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Idol+White+Wedding"
+    "fallback_url": "https://music.youtube.com/watch?v=fadsu8UC5nI"
   },
   {
     "artist": "ABC",
@@ -649,9 +649,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "QwpqN9v_9uM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=ABC+The+Look+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=QwpqN9v_9uM"
   },
   {
     "artist": "Haircut 100",
@@ -661,9 +661,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "GMrUoWZUNVI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Haircut+100+Love+Plus+One"
+    "fallback_url": "https://music.youtube.com/watch?v=GMrUoWZUNVI"
   },
   {
     "artist": "Michael Jackson",
@@ -673,9 +673,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Kr4EQDVETuA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Billie+Jean"
+    "fallback_url": "https://music.youtube.com/watch?v=Kr4EQDVETuA"
   },
   {
     "artist": "Michael Jackson",
@@ -685,9 +685,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "WlTlUseVt7E",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Beat+It"
+    "fallback_url": "https://music.youtube.com/watch?v=WlTlUseVt7E"
   },
   {
     "artist": "Michael Jackson",
@@ -697,9 +697,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Z85lxckrtzg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Thriller"
+    "fallback_url": "https://music.youtube.com/watch?v=Z85lxckrtzg"
   },
   {
     "artist": "The Police",
@@ -709,9 +709,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "-SaUrDhp034",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Police+Every+Breath+You+Take"
+    "fallback_url": "https://music.youtube.com/watch?v=-SaUrDhp034"
   },
   {
     "artist": "Eurythmics",
@@ -721,9 +721,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "ozSe_W2C86g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+Sweet+Dreams+%28Are+Made+of+This%29"
+    "fallback_url": "https://music.youtube.com/watch?v=ozSe_W2C86g"
   },
   {
     "artist": "Irene Cara",
@@ -733,9 +733,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "nWJr-AIV9YE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Irene+Cara+Flashdance...+What+a+Feeling"
+    "fallback_url": "https://music.youtube.com/watch?v=nWJr-AIV9YE"
   },
   {
     "artist": "David Bowie",
@@ -745,9 +745,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "gHlwJvPv9C0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=David+Bowie+Let%27s+Dance"
+    "fallback_url": "https://music.youtube.com/watch?v=gHlwJvPv9C0"
   },
   {
     "artist": "Cyndi Lauper",
@@ -757,9 +757,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "gvLMhpzYic0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cyndi+Lauper+Girls+Just+Want+to+Have+Fun"
+    "fallback_url": "https://music.youtube.com/watch?v=gvLMhpzYic0"
   },
   {
     "artist": "Culture Club",
@@ -769,9 +769,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "h5WA79F4UCs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Culture+Club+Karma+Chameleon"
+    "fallback_url": "https://music.youtube.com/watch?v=h5WA79F4UCs"
   },
   {
     "artist": "Spandau Ballet",
@@ -781,9 +781,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Fvqe9_v2WC0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Spandau+Ballet+True"
+    "fallback_url": "https://music.youtube.com/watch?v=Fvqe9_v2WC0"
   },
   {
     "artist": "Spandau Ballet",
@@ -793,9 +793,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3VYgLmHIbls",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Spandau+Ballet+Gold"
+    "fallback_url": "https://music.youtube.com/watch?v=3VYgLmHIbls"
   },
   {
     "artist": "Kajagoogoo",
@@ -806,9 +806,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ixshJIg2hPs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kajagoogoo+Too+Shy"
+    "fallback_url": "https://music.youtube.com/watch?v=ixshJIg2hPs"
   },
   {
     "artist": "Bonnie Tyler",
@@ -818,9 +818,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "g8geAROMW6w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bonnie+Tyler+Total+Eclipse+of+the+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=g8geAROMW6w"
   },
   {
     "artist": "Lionel Richie",
@@ -830,9 +830,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "5sBGUyUnqwM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lionel+Richie+All+Night+Long+%28All+Night%29"
+    "fallback_url": "https://music.youtube.com/watch?v=5sBGUyUnqwM"
   },
   {
     "artist": "Yes",
@@ -842,9 +842,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "IG_VDj8Eh_g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Yes+Owner+of+a+Lonely+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=IG_VDj8Eh_g"
   },
   {
     "artist": "New Order",
@@ -854,9 +854,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "iOEJHNZpeck",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=New+Order+Blue+Monday"
+    "fallback_url": "https://music.youtube.com/watch?v=iOEJHNZpeck"
   },
   {
     "artist": "Billy Joel",
@@ -866,9 +866,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "H6M0EulApMM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Joel+Uptown+Girl"
+    "fallback_url": "https://music.youtube.com/watch?v=H6M0EulApMM"
   },
   {
     "artist": "UB40",
@@ -878,9 +878,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "2DTrMa-r56Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=UB40+Red+Red+Wine"
+    "fallback_url": "https://music.youtube.com/watch?v=2DTrMa-r56Y"
   },
   {
     "artist": "Elton John",
@@ -890,9 +890,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Ye9hGotPPVk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Elton+John+I%27m+Still+Standing"
+    "fallback_url": "https://music.youtube.com/watch?v=Ye9hGotPPVk"
   },
   {
     "artist": "Bananarama",
@@ -902,9 +902,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "bO5mu4xLJbk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bananarama+Cruel+Summer"
+    "fallback_url": "https://music.youtube.com/watch?v=bO5mu4xLJbk"
   },
   {
     "artist": "Madonna",
@@ -914,9 +914,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "uGdMBRZDEAY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Holiday"
+    "fallback_url": "https://music.youtube.com/watch?v=uGdMBRZDEAY"
   },
   {
     "artist": "Journey",
@@ -926,9 +926,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "UsdGgRL1xHc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Journey+Separate+Ways+%28Worlds+Apart%29"
+    "fallback_url": "https://music.youtube.com/watch?v=UsdGgRL1xHc"
   },
   {
     "artist": "Pat Benatar",
@@ -938,9 +938,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "k8tMVJ1fo5c",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pat+Benatar+Love+Is+a+Battlefield"
+    "fallback_url": "https://music.youtube.com/watch?v=k8tMVJ1fo5c"
   },
   {
     "artist": "Billy Idol",
@@ -950,9 +950,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ESIKf_wtLnM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Idol+Rebel+Yell"
+    "fallback_url": "https://music.youtube.com/watch?v=ESIKf_wtLnM"
   },
   {
     "artist": "Frankie Goes to Hollywood",
@@ -962,9 +962,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "AKBbMlp0nEA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Frankie+Goes+to+Hollywood+Relax"
+    "fallback_url": "https://music.youtube.com/watch?v=AKBbMlp0nEA"
   },
   {
     "artist": "Talking Heads",
@@ -974,9 +974,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "bgJ-hyzl6jg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Talking+Heads+Burning+Down+the+House"
+    "fallback_url": "https://music.youtube.com/watch?v=bgJ-hyzl6jg"
   },
   {
     "artist": "Big Country",
@@ -986,9 +986,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "daeqb6f7GrY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Big+Country+In+a+Big+Country"
+    "fallback_url": "https://music.youtube.com/watch?v=daeqb6f7GrY"
   },
   {
     "artist": "Wham!",
@@ -998,9 +998,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "R14lGgHgVJM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Wake+Me+Up+Before+You+Go-Go"
+    "fallback_url": "https://music.youtube.com/watch?v=R14lGgHgVJM"
   },
   {
     "artist": "Wham!",
@@ -1011,9 +1011,9 @@
       "christmas"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "cNag6odKosY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Last+Christmas"
+    "fallback_url": "https://music.youtube.com/watch?v=cNag6odKosY"
   },
   {
     "artist": "Band Aid",
@@ -1024,9 +1024,9 @@
       "christmas"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "DM4pJh9ECuU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Band+Aid+Do+They+Know+It%27s+Christmas%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=DM4pJh9ECuU"
   },
   {
     "artist": "Prince",
@@ -1036,9 +1036,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "MtHV9ti4W34",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+When+Doves+Cry"
+    "fallback_url": "https://music.youtube.com/watch?v=MtHV9ti4W34"
   },
   {
     "artist": "Prince",
@@ -1048,9 +1048,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "d0lLDyknUjw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+Purple+Rain"
+    "fallback_url": "https://music.youtube.com/watch?v=d0lLDyknUjw"
   },
   {
     "artist": "Bruce Springsteen",
@@ -1060,9 +1060,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "nCFTL4IO6t4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+Dancing+in+the+Dark"
+    "fallback_url": "https://music.youtube.com/watch?v=nCFTL4IO6t4"
   },
   {
     "artist": "Bruce Springsteen",
@@ -1072,9 +1072,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "tRx212PUa4g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+Born+in+the+U.S.A."
+    "fallback_url": "https://music.youtube.com/watch?v=tRx212PUa4g"
   },
   {
     "artist": "Van Halen",
@@ -1084,9 +1084,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "bX9RMdcFQAw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Van+Halen+Jump"
+    "fallback_url": "https://music.youtube.com/watch?v=bX9RMdcFQAw"
   },
   {
     "artist": "Kenny Loggins",
@@ -1096,9 +1096,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "cZci6M4e0WE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kenny+Loggins+Footloose"
+    "fallback_url": "https://music.youtube.com/watch?v=cZci6M4e0WE"
   },
   {
     "artist": "Ray Parker Jr.",
@@ -1108,9 +1108,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "TaV1r341wYk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Ray+Parker+Jr.+Ghostbusters"
+    "fallback_url": "https://music.youtube.com/watch?v=TaV1r341wYk"
   },
   {
     "artist": "Cyndi Lauper",
@@ -1120,9 +1120,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "7wBgcalM4c4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cyndi+Lauper+Time+After+Time"
+    "fallback_url": "https://music.youtube.com/watch?v=7wBgcalM4c4"
   },
   {
     "artist": "Frankie Goes to Hollywood",
@@ -1132,9 +1132,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "hAGluLPtlNg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Frankie+Goes+to+Hollywood+Two+Tribes"
+    "fallback_url": "https://music.youtube.com/watch?v=hAGluLPtlNg"
   },
   {
     "artist": "Madonna",
@@ -1144,9 +1144,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "j5Y3u2D8kxg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Like+a+Virgin"
+    "fallback_url": "https://music.youtube.com/watch?v=j5Y3u2D8kxg"
   },
   {
     "artist": "Tina Turner",
@@ -1156,9 +1156,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "qsfeg7k34c0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tina+Turner+What%27s+Love+Got+to+Do+with+It"
+    "fallback_url": "https://music.youtube.com/watch?v=qsfeg7k34c0"
   },
   {
     "artist": "Stevie Wonder",
@@ -1168,9 +1168,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "djHiBp5oRnY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Stevie+Wonder+I+Just+Called+to+Say+I+Love+You"
+    "fallback_url": "https://music.youtube.com/watch?v=djHiBp5oRnY"
   },
   {
     "artist": "Lionel Richie",
@@ -1180,9 +1180,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "zjbrkbgKH58",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lionel+Richie+Hello"
+    "fallback_url": "https://music.youtube.com/watch?v=zjbrkbgKH58"
   },
   {
     "artist": "Duran Duran",
@@ -1192,9 +1192,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "xl_mWGyEUm8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+The+Reflex"
+    "fallback_url": "https://music.youtube.com/watch?v=xl_mWGyEUm8"
   },
   {
     "artist": "Phil Collins",
@@ -1204,9 +1204,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "vyNMya8S4B4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+Against+All+Odds+%28Take+a+Look+at+Me+Now%29"
+    "fallback_url": "https://music.youtube.com/watch?v=vyNMya8S4B4"
   },
   {
     "artist": "Billy Ocean",
@@ -1216,9 +1216,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "cY1x7QwZtSk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Ocean+Caribbean+Queen+%28No+More+Love+on+the+Run%29"
+    "fallback_url": "https://music.youtube.com/watch?v=cY1x7QwZtSk"
   },
   {
     "artist": "Twisted Sister",
@@ -1228,9 +1228,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "PqQdbevaB-Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Twisted+Sister+We%27re+Not+Gonna+Take+It"
+    "fallback_url": "https://music.youtube.com/watch?v=PqQdbevaB-Q"
   },
   {
     "artist": "Alphaville",
@@ -1240,9 +1240,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "9OUurVdRGsc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Alphaville+Forever+Young"
+    "fallback_url": "https://music.youtube.com/watch?v=9OUurVdRGsc"
   },
   {
     "artist": "Alphaville",
@@ -1252,9 +1252,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "WlKhxulA4O8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Alphaville+Big+in+Japan"
+    "fallback_url": "https://music.youtube.com/watch?v=WlKhxulA4O8"
   },
   {
     "artist": "Nena",
@@ -1264,9 +1264,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "LPHFhnPGM50",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Nena+99+Red+Balloons"
+    "fallback_url": "https://music.youtube.com/watch?v=LPHFhnPGM50"
   },
   {
     "artist": "Bronski Beat",
@@ -1276,9 +1276,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "WL8W-bAlMhA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bronski+Beat+Smalltown+Boy"
+    "fallback_url": "https://music.youtube.com/watch?v=WL8W-bAlMhA"
   },
   {
     "artist": "Queen",
@@ -1288,9 +1288,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "g9L-hOwKcHQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+Radio+Ga+Ga"
+    "fallback_url": "https://music.youtube.com/watch?v=g9L-hOwKcHQ"
   },
   {
     "artist": "Queen",
@@ -1300,9 +1300,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "jAJOtR8IJZs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+I+Want+to+Break+Free"
+    "fallback_url": "https://music.youtube.com/watch?v=jAJOtR8IJZs"
   },
   {
     "artist": "Rockwell",
@@ -1313,9 +1313,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "KFS9c852M_k",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rockwell+Somebody%27s+Watching+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=KFS9c852M_k"
   },
   {
     "artist": "Chaka Khan",
@@ -1325,9 +1325,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "duU0M38XGj8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Chaka+Khan+I+Feel+for+You"
+    "fallback_url": "https://music.youtube.com/watch?v=duU0M38XGj8"
   },
   {
     "artist": "Foreigner",
@@ -1337,9 +1337,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "ODEqJPipw6U",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Foreigner+I+Want+to+Know+What+Love+Is"
+    "fallback_url": "https://music.youtube.com/watch?v=ODEqJPipw6U"
   },
   {
     "artist": "George Michael",
@@ -1349,9 +1349,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "_u0zg4p9cV4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=George+Michael+Careless+Whisper"
+    "fallback_url": "https://music.youtube.com/watch?v=_u0zg4p9cV4"
   },
   {
     "artist": "Murray Head",
@@ -1362,9 +1362,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "YIOHSoaKPTk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Murray+Head+One+Night+in+Bangkok"
+    "fallback_url": "https://music.youtube.com/watch?v=YIOHSoaKPTk"
   },
   {
     "artist": "Sade",
@@ -1374,9 +1374,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "OPgmQc3OkFs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sade+Smooth+Operator"
+    "fallback_url": "https://music.youtube.com/watch?v=OPgmQc3OkFs"
   },
   {
     "artist": "Tears for Fears",
@@ -1386,9 +1386,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "hMSnIFbglNY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tears+for+Fears+Shout"
+    "fallback_url": "https://music.youtube.com/watch?v=hMSnIFbglNY"
   },
   {
     "artist": "Bonnie Tyler",
@@ -1398,9 +1398,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "lLFL4hyXV4U",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bonnie+Tyler+Holding+Out+for+a+Hero"
+    "fallback_url": "https://music.youtube.com/watch?v=lLFL4hyXV4U"
   },
   {
     "artist": "Dead or Alive",
@@ -1410,9 +1410,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "BUYLdVeny5g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dead+or+Alive+You+Spin+Me+Round+%28Like+a+Record%29"
+    "fallback_url": "https://music.youtube.com/watch?v=BUYLdVeny5g"
   },
   {
     "artist": "Scorpions",
@@ -1422,9 +1422,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "vJrYN-_BXws",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Scorpions+Still+Loving+You"
+    "fallback_url": "https://music.youtube.com/watch?v=vJrYN-_BXws"
   },
   {
     "artist": "Modern Talking",
@@ -1434,9 +1434,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "UkwgccfAW8w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Modern+Talking+You%27re+My+Heart%2C+You%27re+My+Soul"
+    "fallback_url": "https://music.youtube.com/watch?v=UkwgccfAW8w"
   },
   {
     "artist": "a-ha",
@@ -1446,9 +1446,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "HzdD8kbDzZA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=a-ha+Take+On+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=HzdD8kbDzZA"
   },
   {
     "artist": "Tears for Fears",
@@ -1458,9 +1458,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "U4zA0xnBEJU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tears+for+Fears+Everybody+Wants+to+Rule+the+World"
+    "fallback_url": "https://music.youtube.com/watch?v=U4zA0xnBEJU"
   },
   {
     "artist": "Simple Minds",
@@ -1470,9 +1470,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "IL5TvxJqRBU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simple+Minds+Don%27t+You+%28Forget+About+Me%29"
+    "fallback_url": "https://music.youtube.com/watch?v=IL5TvxJqRBU"
   },
   {
     "artist": "Dire Straits",
@@ -1482,9 +1482,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "FwADBQ3FXlw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dire+Straits+Money+for+Nothing"
+    "fallback_url": "https://music.youtube.com/watch?v=FwADBQ3FXlw"
   },
   {
     "artist": "Dire Straits",
@@ -1494,9 +1494,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "21bm9uJYuRo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dire+Straits+Walk+of+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=21bm9uJYuRo"
   },
   {
     "artist": "Madonna",
@@ -1506,9 +1506,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "IlPCW6nLheM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Material+Girl"
+    "fallback_url": "https://music.youtube.com/watch?v=IlPCW6nLheM"
   },
   {
     "artist": "Madonna",
@@ -1518,9 +1518,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "HjOlnZ8aPdg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Into+the+Groove"
+    "fallback_url": "https://music.youtube.com/watch?v=HjOlnZ8aPdg"
   },
   {
     "artist": "USA for Africa",
@@ -1530,9 +1530,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "MPYMgJWi394",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=USA+for+Africa+We+Are+the+World"
+    "fallback_url": "https://music.youtube.com/watch?v=MPYMgJWi394"
   },
   {
     "artist": "Starship",
@@ -1542,9 +1542,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "JmnFBkaOEws",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Starship+We+Built+This+City"
+    "fallback_url": "https://music.youtube.com/watch?v=JmnFBkaOEws"
   },
   {
     "artist": "Mr. Mister",
@@ -1554,9 +1554,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "_Hcq7r8VKuk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Mr.+Mister+Broken+Wings"
+    "fallback_url": "https://music.youtube.com/watch?v=_Hcq7r8VKuk"
   },
   {
     "artist": "Phil Collins",
@@ -1566,9 +1566,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "IlKT2nrd7BM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+Sussudio"
+    "fallback_url": "https://music.youtube.com/watch?v=IlKT2nrd7BM"
   },
   {
     "artist": "Paul Hardcastle",
@@ -1579,9 +1579,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "9m2dMZdH0k8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+Hardcastle+19"
+    "fallback_url": "https://music.youtube.com/watch?v=9m2dMZdH0k8"
   },
   {
     "artist": "Opus",
@@ -1592,9 +1592,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "HJs7vyuXlu4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Opus+Live+Is+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=HJs7vyuXlu4"
   },
   {
     "artist": "Whitney Houston",
@@ -1604,9 +1604,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "GpQbMAIZVn8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitney+Houston+Saving+All+My+Love+for+You"
+    "fallback_url": "https://music.youtube.com/watch?v=GpQbMAIZVn8"
   },
   {
     "artist": "Whitney Houston",
@@ -1616,9 +1616,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "d9sf4SE4wJE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitney+Houston+How+Will+I+Know"
+    "fallback_url": "https://music.youtube.com/watch?v=d9sf4SE4wJE"
   },
   {
     "artist": "Huey Lewis and the News",
@@ -1628,9 +1628,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "VBWGqXgZytw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Huey+Lewis+and+the+News+The+Power+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=VBWGqXgZytw"
   },
   {
     "artist": "Eurythmics",
@@ -1640,9 +1640,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ytvHnY-zWUg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+There+Must+Be+an+Angel+%28Playing+with+My+Heart%29"
+    "fallback_url": "https://music.youtube.com/watch?v=ytvHnY-zWUg"
   },
   {
     "artist": "Kate Bush",
@@ -1652,9 +1652,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "D1Fw6CbGAX4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kate+Bush+Running+Up+That+Hill"
+    "fallback_url": "https://music.youtube.com/watch?v=D1Fw6CbGAX4"
   },
   {
     "artist": "Baltimora",
@@ -1665,9 +1665,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "2-vdCfNr9Ks",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Baltimora+Tarzan+Boy"
+    "fallback_url": "https://music.youtube.com/watch?v=2-vdCfNr9Ks"
   },
   {
     "artist": "Bryan Adams",
@@ -1677,9 +1677,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "IOqXiyqNAnU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bryan+Adams+Summer+of+%2769"
+    "fallback_url": "https://music.youtube.com/watch?v=IOqXiyqNAnU"
   },
   {
     "artist": "Bryan Adams",
@@ -1689,9 +1689,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "0ZnURckdcyo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bryan+Adams+Heaven"
+    "fallback_url": "https://music.youtube.com/watch?v=0ZnURckdcyo"
   },
   {
     "artist": "Prince",
@@ -1701,9 +1701,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "UpiWVLcqm68",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+Raspberry+Beret"
+    "fallback_url": "https://music.youtube.com/watch?v=UpiWVLcqm68"
   },
   {
     "artist": "Duran Duran",
@@ -1713,9 +1713,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "AJAGgtWwvSk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+A+View+to+a+Kill"
+    "fallback_url": "https://music.youtube.com/watch?v=AJAGgtWwvSk"
   },
   {
     "artist": "Billy Ocean",
@@ -1725,9 +1725,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "oeEA4hm7lDQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Ocean+When+the+Going+Gets+Tough%2C+the+Tough+Get+Going"
+    "fallback_url": "https://music.youtube.com/watch?v=oeEA4hm7lDQ"
   },
   {
     "artist": "Paul Young",
@@ -1737,9 +1737,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "s_-QRNVbNM8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+Young+Every+Time+You+Go+Away"
+    "fallback_url": "https://music.youtube.com/watch?v=s_-QRNVbNM8"
   },
   {
     "artist": "Simple Minds",
@@ -1749,9 +1749,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "vt5vm6Uxj5Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simple+Minds+Alive+and+Kicking"
+    "fallback_url": "https://music.youtube.com/watch?v=vt5vm6Uxj5Y"
   },
   {
     "artist": "Pet Shop Boys",
@@ -1761,9 +1761,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "RVz4MMxq7Es",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pet+Shop+Boys+West+End+Girls"
+    "fallback_url": "https://music.youtube.com/watch?v=RVz4MMxq7Es"
   },
   {
     "artist": "Simply Red",
@@ -1773,9 +1773,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "0HB0giSCuFA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simply+Red+Holding+Back+the+Years"
+    "fallback_url": "https://music.youtube.com/watch?v=0HB0giSCuFA"
   },
   {
     "artist": "Lionel Richie",
@@ -1785,9 +1785,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "QCA5Dp6iQV4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lionel+Richie+Say+You%2C+Say+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=QCA5Dp6iQV4"
   },
   {
     "artist": "Shakin' Stevens",
@@ -1798,9 +1798,9 @@
       "christmas"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ectgjkpq6As",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Shakin%27+Stevens+Merry+Christmas+Everyone"
+    "fallback_url": "https://music.youtube.com/watch?v=ectgjkpq6As"
   },
   {
     "artist": "Europe",
@@ -1810,9 +1810,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "NNiTxUEnmKI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Europe+The+Final+Countdown"
+    "fallback_url": "https://music.youtube.com/watch?v=NNiTxUEnmKI"
   },
   {
     "artist": "Berlin",
@@ -1822,9 +1822,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "_T7Mb3hj1Ls",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Berlin+Take+My+Breath+Away"
+    "fallback_url": "https://music.youtube.com/watch?v=_T7Mb3hj1Ls"
   },
   {
     "artist": "Bon Jovi",
@@ -1834,9 +1834,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "YBdyc1WDlBQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+Livin%27+on+a+Prayer"
+    "fallback_url": "https://music.youtube.com/watch?v=YBdyc1WDlBQ"
   },
   {
     "artist": "Bon Jovi",
@@ -1846,9 +1846,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Aqc3VTpz9HQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+You+Give+Love+a+Bad+Name"
+    "fallback_url": "https://music.youtube.com/watch?v=Aqc3VTpz9HQ"
   },
   {
     "artist": "Run-DMC",
@@ -1858,9 +1858,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "dLB0P8nT2w8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Run-DMC+Walk+This+Way"
+    "fallback_url": "https://music.youtube.com/watch?v=dLB0P8nT2w8"
   },
   {
     "artist": "Peter Gabriel",
@@ -1870,9 +1870,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "TsfbVuCEd4E",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Peter+Gabriel+Sledgehammer"
+    "fallback_url": "https://music.youtube.com/watch?v=TsfbVuCEd4E"
   },
   {
     "artist": "The Bangles",
@@ -1882,9 +1882,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "nfBXugPNrq8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Bangles+Walk+Like+an+Egyptian"
+    "fallback_url": "https://music.youtube.com/watch?v=nfBXugPNrq8"
   },
   {
     "artist": "The Bangles",
@@ -1894,9 +1894,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "rHQrSx9LRN8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Bangles+Manic+Monday"
+    "fallback_url": "https://music.youtube.com/watch?v=rHQrSx9LRN8"
   },
   {
     "artist": "Madonna",
@@ -1906,9 +1906,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "6CuZARbr8o4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Papa+Don%27t+Preach"
+    "fallback_url": "https://music.youtube.com/watch?v=6CuZARbr8o4"
   },
   {
     "artist": "Chris de Burgh",
@@ -1918,9 +1918,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "9HMDUtirtJM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Chris+de+Burgh+The+Lady+in+Red"
+    "fallback_url": "https://music.youtube.com/watch?v=9HMDUtirtJM"
   },
   {
     "artist": "Robert Palmer",
@@ -1930,9 +1930,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "1-BBI9cZw_U",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Robert+Palmer+Addicted+to+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=1-BBI9cZw_U"
   },
   {
     "artist": "Kenny Loggins",
@@ -1942,9 +1942,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "7PWsIld-QoU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kenny+Loggins+Danger+Zone"
+    "fallback_url": "https://music.youtube.com/watch?v=7PWsIld-QoU"
   },
   {
     "artist": "Genesis",
@@ -1954,9 +1954,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "MHSGsIPMQIo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Genesis+Invisible+Touch"
+    "fallback_url": "https://music.youtube.com/watch?v=MHSGsIPMQIo"
   },
   {
     "artist": "Cyndi Lauper",
@@ -1966,9 +1966,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Uat_lTjrFpk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cyndi+Lauper+True+Colors"
+    "fallback_url": "https://music.youtube.com/watch?v=Uat_lTjrFpk"
   },
   {
     "artist": "Level 42",
@@ -1978,9 +1978,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "z0tZqG_WaUc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Level+42+Lessons+in+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=z0tZqG_WaUc"
   },
   {
     "artist": "Bananarama",
@@ -1990,9 +1990,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "T6DK_rJ7Kyw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bananarama+Venus"
+    "fallback_url": "https://music.youtube.com/watch?v=T6DK_rJ7Kyw"
   },
   {
     "artist": "Lionel Richie",
@@ -2002,9 +2002,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "-4JUMX4VjFA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lionel+Richie+Dancing+on+the+Ceiling"
+    "fallback_url": "https://music.youtube.com/watch?v=-4JUMX4VjFA"
   },
   {
     "artist": "Steve Winwood",
@@ -2014,9 +2014,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "1BT_3EWgA58",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Steve+Winwood+Higher+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=1BT_3EWgA58"
   },
   {
     "artist": "Paul Simon",
@@ -2026,9 +2026,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "eoNy9UM0leU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+Simon+You+Can+Call+Me+Al"
+    "fallback_url": "https://music.youtube.com/watch?v=eoNy9UM0leU"
   },
   {
     "artist": "Cutting Crew",
@@ -2039,9 +2039,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "2wf-MNzSbpA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cutting+Crew+%28I+Just%29+Died+in+Your+Arms"
+    "fallback_url": "https://music.youtube.com/watch?v=2wf-MNzSbpA"
   },
   {
     "artist": "Timbuk 3",
@@ -2052,9 +2052,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "J2NmSZLAmxc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Timbuk+3+The+Future%27s+So+Bright%2C+I+Gotta+Wear+Shades"
+    "fallback_url": "https://music.youtube.com/watch?v=J2NmSZLAmxc"
   },
   {
     "artist": "The Communards",
@@ -2064,9 +2064,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "O-M2RWPRN9E",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Communards+Don%27t+Leave+Me+This+Way"
+    "fallback_url": "https://music.youtube.com/watch?v=O-M2RWPRN9E"
   },
   {
     "artist": "Kim Wilde",
@@ -2076,9 +2076,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "JoO7opqXMhk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kim+Wilde+You+Keep+Me+Hangin%27+On"
+    "fallback_url": "https://music.youtube.com/watch?v=JoO7opqXMhk"
   },
   {
     "artist": "Chris Rea",
@@ -2089,9 +2089,9 @@
       "christmas"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "LVKB5Q8UAUk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Chris+Rea+Driving+Home+for+Christmas"
+    "fallback_url": "https://music.youtube.com/watch?v=LVKB5Q8UAUk"
   },
   {
     "artist": "U2",
@@ -2101,9 +2101,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "6Q2mFw4VYBo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=U2+With+or+Without+You"
+    "fallback_url": "https://music.youtube.com/watch?v=6Q2mFw4VYBo"
   },
   {
     "artist": "U2",
@@ -2113,9 +2113,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "fo2Q-YH6vow",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=U2+I+Still+Haven%27t+Found+What+I%27m+Looking+For"
+    "fallback_url": "https://music.youtube.com/watch?v=fo2Q-YH6vow"
   },
   {
     "artist": "Rick Astley",
@@ -2125,9 +2125,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "lYBUbBu4W08",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rick+Astley+Never+Gonna+Give+You+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=lYBUbBu4W08"
   },
   {
     "artist": "Whitney Houston",
@@ -2137,9 +2137,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "6xzN8Nt0Pok",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitney+Houston+I+Wanna+Dance+with+Somebody+%28Who+Loves+Me%29"
+    "fallback_url": "https://music.youtube.com/watch?v=6xzN8Nt0Pok"
   },
   {
     "artist": "Bill Medley & Jennifer Warnes",
@@ -2149,9 +2149,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "6eyCDj1s4NI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bill+Medley+%26+Jennifer+Warnes+%28I%27ve+Had%29+The+Time+of+My+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=6eyCDj1s4NI"
   },
   {
     "artist": "Michael Jackson",
@@ -2161,9 +2161,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "-DlMoJ2V6uk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Bad"
+    "fallback_url": "https://music.youtube.com/watch?v=-DlMoJ2V6uk"
   },
   {
     "artist": "Michael Jackson",
@@ -2173,9 +2173,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "VtM-rHPwN7o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+The+Way+You+Make+Me+Feel"
+    "fallback_url": "https://music.youtube.com/watch?v=VtM-rHPwN7o"
   },
   {
     "artist": "Guns N' Roses",
@@ -2185,9 +2185,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "oMfMUfgjiLg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Guns+N%27+Roses+Sweet+Child+o%27+Mine"
+    "fallback_url": "https://music.youtube.com/watch?v=oMfMUfgjiLg"
   },
   {
     "artist": "Guns N' Roses",
@@ -2197,9 +2197,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qwAyW9d9rBs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Guns+N%27+Roses+Welcome+to+the+Jungle"
+    "fallback_url": "https://music.youtube.com/watch?v=qwAyW9d9rBs"
   },
   {
     "artist": "Def Leppard",
@@ -2209,9 +2209,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Rqs4cMyMLnY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Def+Leppard+Pour+Some+Sugar+on+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=Rqs4cMyMLnY"
   },
   {
     "artist": "Whitesnake",
@@ -2221,9 +2221,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "0rUjAuJoi2c",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitesnake+Here+I+Go+Again"
+    "fallback_url": "https://music.youtube.com/watch?v=0rUjAuJoi2c"
   },
   {
     "artist": "Heart",
@@ -2233,9 +2233,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ArUxhUQZaQs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Heart+Alone"
+    "fallback_url": "https://music.youtube.com/watch?v=ArUxhUQZaQs"
   },
   {
     "artist": "Starship",
@@ -2245,9 +2245,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "SZ_I0KZvezw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Starship+Nothing%27s+Gonna+Stop+Us+Now"
+    "fallback_url": "https://music.youtube.com/watch?v=SZ_I0KZvezw"
   },
   {
     "artist": "Madonna",
@@ -2257,9 +2257,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "JZZWHnK6piM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+La+Isla+Bonita"
+    "fallback_url": "https://music.youtube.com/watch?v=JZZWHnK6piM"
   },
   {
     "artist": "George Michael",
@@ -2269,9 +2269,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "N61LHFFfiik",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=George+Michael+Faith"
+    "fallback_url": "https://music.youtube.com/watch?v=N61LHFFfiik"
   },
   {
     "artist": "Belinda Carlisle",
@@ -2281,9 +2281,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "8Va1IendJsA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Belinda+Carlisle+Heaven+Is+a+Place+on+Earth"
+    "fallback_url": "https://music.youtube.com/watch?v=8Va1IendJsA"
   },
   {
     "artist": "Fleetwood Mac",
@@ -2293,9 +2293,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "W87Tmvu7iz8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Fleetwood+Mac+Little+Lies"
+    "fallback_url": "https://music.youtube.com/watch?v=W87Tmvu7iz8"
   },
   {
     "artist": "Fleetwood Mac",
@@ -2305,9 +2305,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "7jH05dt9R68",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Fleetwood+Mac+Everywhere"
+    "fallback_url": "https://music.youtube.com/watch?v=7jH05dt9R68"
   },
   {
     "artist": "Pet Shop Boys",
@@ -2317,9 +2317,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "uastkmSSdZU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pet+Shop+Boys+It%27s+a+Sin"
+    "fallback_url": "https://music.youtube.com/watch?v=uastkmSSdZU"
   },
   {
     "artist": "Pet Shop Boys",
@@ -2329,9 +2329,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ClDgxVaWFrY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pet+Shop+Boys+Always+on+My+Mind"
+    "fallback_url": "https://music.youtube.com/watch?v=ClDgxVaWFrY"
   },
   {
     "artist": "Kylie Minogue",
@@ -2341,9 +2341,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "xLq0JpDk8po",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kylie+Minogue+I+Should+Be+So+Lucky"
+    "fallback_url": "https://music.youtube.com/watch?v=xLq0JpDk8po"
   },
   {
     "artist": "Tiffany",
@@ -2353,9 +2353,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "NHvaD1rkIXU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tiffany+I+Think+We%27re+Alone+Now"
+    "fallback_url": "https://music.youtube.com/watch?v=NHvaD1rkIXU"
   },
   {
     "artist": "INXS",
@@ -2365,9 +2365,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "M8YKRxV1puw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=INXS+Need+You+Tonight"
+    "fallback_url": "https://music.youtube.com/watch?v=M8YKRxV1puw"
   },
   {
     "artist": "Aerosmith",
@@ -2377,9 +2377,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Qs97ZmUeUa4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Aerosmith+Dude+%28Looks+Like+a+Lady%29"
+    "fallback_url": "https://music.youtube.com/watch?v=Qs97ZmUeUa4"
   },
   {
     "artist": "Terence Trent D'Arby",
@@ -2389,9 +2389,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ZoOlAI8oQS8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Terence+Trent+D%27Arby+Wishing+Well"
+    "fallback_url": "https://music.youtube.com/watch?v=ZoOlAI8oQS8"
   },
   {
     "artist": "M/A/R/R/S",
@@ -2402,9 +2402,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "D8VAn3MRfus",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=M%2FA%2FR%2FR%2FS+Pump+Up+the+Volume"
+    "fallback_url": "https://music.youtube.com/watch?v=D8VAn3MRfus"
   },
   {
     "artist": "The Pogues",
@@ -2415,9 +2415,9 @@
       "christmas"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "YBM156DuxvA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Pogues+Fairytale+of+New+York"
+    "fallback_url": "https://music.youtube.com/watch?v=YBM156DuxvA"
   },
   {
     "artist": "Run-DMC",
@@ -2428,9 +2428,9 @@
       "christmas"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "hm1DnMXHcrk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Run-DMC+Christmas+in+Hollis"
+    "fallback_url": "https://music.youtube.com/watch?v=hm1DnMXHcrk"
   },
   {
     "artist": "Mel & Kim",
@@ -2441,9 +2441,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Ec3WbRP_ysQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Mel+%26+Kim+Rockin%27+Around+the+Christmas+Tree"
+    "fallback_url": "https://music.youtube.com/watch?v=Ec3WbRP_ysQ"
   },
   {
     "artist": "Bobby McFerrin",
@@ -2454,9 +2454,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "qTuntvl6oLQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bobby+McFerrin+Don%27t+Worry%2C+Be+Happy"
+    "fallback_url": "https://music.youtube.com/watch?v=qTuntvl6oLQ"
   },
   {
     "artist": "Guns N' Roses",
@@ -2466,9 +2466,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "T0ZmErXkbxE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Guns+N%27+Roses+Paradise+City"
+    "fallback_url": "https://music.youtube.com/watch?v=T0ZmErXkbxE"
   },
   {
     "artist": "Tracy Chapman",
@@ -2478,9 +2478,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "IJ8i49EqgYI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tracy+Chapman+Fast+Car"
+    "fallback_url": "https://music.youtube.com/watch?v=IJ8i49EqgYI"
   },
   {
     "artist": "Roxette",
@@ -2490,9 +2490,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "0j0H482NPJI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Roxette+Listen+to+Your+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=0j0H482NPJI"
   },
   {
     "artist": "Phil Collins",
@@ -2502,9 +2502,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "p2fgx3c7v4o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+A+Groovy+Kind+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=p2fgx3c7v4o"
   },
   {
     "artist": "Michael Jackson",
@@ -2514,9 +2514,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Z9NYDgbKsBE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Man+in+the+Mirror"
+    "fallback_url": "https://music.youtube.com/watch?v=Z9NYDgbKsBE"
   },
   {
     "artist": "Michael Jackson",
@@ -2526,9 +2526,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "XzNWRmqibNE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Smooth+Criminal"
+    "fallback_url": "https://music.youtube.com/watch?v=XzNWRmqibNE"
   },
   {
     "artist": "Whitney Houston",
@@ -2538,9 +2538,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "4Yp2eZ-TMuI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitney+Houston+One+Moment+in+Time"
+    "fallback_url": "https://music.youtube.com/watch?v=4Yp2eZ-TMuI"
   },
   {
     "artist": "The Beach Boys",
@@ -2550,9 +2550,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "jD2PoRP_9uE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Beach+Boys+Kokomo"
+    "fallback_url": "https://music.youtube.com/watch?v=jD2PoRP_9uE"
   },
   {
     "artist": "Poison",
@@ -2562,9 +2562,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "yJw2qd3MtqE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Poison+Every+Rose+Has+Its+Thorn"
+    "fallback_url": "https://music.youtube.com/watch?v=yJw2qd3MtqE"
   },
   {
     "artist": "Erasure",
@@ -2574,9 +2574,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "_PE1YwGkCiQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Erasure+A+Little+Respect"
+    "fallback_url": "https://music.youtube.com/watch?v=_PE1YwGkCiQ"
   },
   {
     "artist": "Robert Palmer",
@@ -2586,9 +2586,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "KCtsp0wul0A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Robert+Palmer+Simply+Irresistible"
+    "fallback_url": "https://music.youtube.com/watch?v=KCtsp0wul0A"
   },
   {
     "artist": "Fairground Attraction",
@@ -2599,9 +2599,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "IvoafFsw0kg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Fairground+Attraction+Perfect"
+    "fallback_url": "https://music.youtube.com/watch?v=IvoafFsw0kg"
   },
   {
     "artist": "Rick Astley",
@@ -2611,9 +2611,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "i_Q88T1HI_w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rick+Astley+Together+Forever"
+    "fallback_url": "https://music.youtube.com/watch?v=i_Q88T1HI_w"
   },
   {
     "artist": "Bon Jovi",
@@ -2623,9 +2623,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "AfI1QznxY5c",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+Bad+Medicine"
+    "fallback_url": "https://music.youtube.com/watch?v=AfI1QznxY5c"
   },
   {
     "artist": "Cliff Richard",
@@ -2636,9 +2636,9 @@
       "christmas"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "L9HtT-jShi0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cliff+Richard+Mistletoe+and+Wine"
+    "fallback_url": "https://music.youtube.com/watch?v=L9HtT-jShi0"
   },
   {
     "artist": "Milli Vanilli",
@@ -2648,9 +2648,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "jTWGjw1ZZrs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Milli+Vanilli+Girl+You+Know+It%27s+True"
+    "fallback_url": "https://music.youtube.com/watch?v=jTWGjw1ZZrs"
   },
   {
     "artist": "Paula Abdul",
@@ -2660,9 +2660,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "V26f420X9r4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paula+Abdul+Straight+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=V26f420X9r4"
   },
   {
     "artist": "Neneh Cherry",
@@ -2672,9 +2672,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ysPdibe1R3o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Neneh+Cherry+Buffalo+Stance"
+    "fallback_url": "https://music.youtube.com/watch?v=ysPdibe1R3o"
   },
   {
     "artist": "Mike + The Mechanics",
@@ -2684,9 +2684,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "HocT77o8tGo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Mike+%2B+The+Mechanics+The+Living+Years"
+    "fallback_url": "https://music.youtube.com/watch?v=HocT77o8tGo"
   },
   {
     "artist": "Yazz",
@@ -2696,9 +2696,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "d_srhCw5L4s",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Yazz+The+Only+Way+Is+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=d_srhCw5L4s"
   },
   {
     "artist": "Madonna",
@@ -2708,9 +2708,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "ilottRbDnGY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Like+a+Prayer"
+    "fallback_url": "https://music.youtube.com/watch?v=ilottRbDnGY"
   },
   {
     "artist": "Roxette",
@@ -2720,9 +2720,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "SV_AFU9SADI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Roxette+The+Look"
+    "fallback_url": "https://music.youtube.com/watch?v=SV_AFU9SADI"
   },
   {
     "artist": "Fine Young Cannibals",
@@ -2732,9 +2732,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "SLDpl3XSOpM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Fine+Young+Cannibals+She+Drives+Me+Crazy"
+    "fallback_url": "https://music.youtube.com/watch?v=SLDpl3XSOpM"
   },
   {
     "artist": "Phil Collins",
@@ -2744,9 +2744,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "x_XS5q0EUQs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+Another+Day+in+Paradise"
+    "fallback_url": "https://music.youtube.com/watch?v=x_XS5q0EUQs"
   },
   {
     "artist": "Billy Joel",
@@ -2756,9 +2756,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "55q6jrfBDdk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Joel+We+Didn%27t+Start+the+Fire"
+    "fallback_url": "https://music.youtube.com/watch?v=55q6jrfBDdk"
   },
   {
     "artist": "The Bangles",
@@ -2768,9 +2768,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "daG5ZQKlLgE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Bangles+Eternal+Flame"
+    "fallback_url": "https://music.youtube.com/watch?v=daG5ZQKlLgE"
   },
   {
     "artist": "Simply Red",
@@ -2780,9 +2780,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "eecrUUOiEwg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simply+Red+If+You+Don%27t+Know+Me+by+Now"
+    "fallback_url": "https://music.youtube.com/watch?v=eecrUUOiEwg"
   },
   {
     "artist": "Technotronic",
@@ -2792,9 +2792,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "y_-SP55sRig",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Technotronic+Pump+Up+the+Jam"
+    "fallback_url": "https://music.youtube.com/watch?v=y_-SP55sRig"
   },
   {
     "artist": "Black Box",
@@ -2804,9 +2804,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "yHS4If-jHCU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Black+Box+Ride+on+Time"
+    "fallback_url": "https://music.youtube.com/watch?v=yHS4If-jHCU"
   },
   {
     "artist": "Cher",
@@ -2816,9 +2816,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "BUbjmLrp9dc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cher+If+I+Could+Turn+Back+Time"
+    "fallback_url": "https://music.youtube.com/watch?v=BUbjmLrp9dc"
   },
   {
     "artist": "The B-52's",
@@ -2828,9 +2828,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Y5pjtcQlsr8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+B-52%27s+Love+Shack"
+    "fallback_url": "https://music.youtube.com/watch?v=Y5pjtcQlsr8"
   },
   {
     "artist": "Martika",
@@ -2840,9 +2840,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "b3v6dVDXtp0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Martika+Toy+Soldiers"
+    "fallback_url": "https://music.youtube.com/watch?v=b3v6dVDXtp0"
   },
   {
     "artist": "Richard Marx",
@@ -2852,9 +2852,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "lyGQD1cH4xI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Richard+Marx+Right+Here+Waiting"
+    "fallback_url": "https://music.youtube.com/watch?v=lyGQD1cH4xI"
   },
   {
     "artist": "Kylie Minogue",
@@ -2864,9 +2864,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "z1JS-WUNGOo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kylie+Minogue+Hand+on+Your+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=z1JS-WUNGOo"
   },
   {
     "artist": "Aerosmith",
@@ -2876,9 +2876,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "n5BJU9fHvdU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Aerosmith+Love+in+an+Elevator"
+    "fallback_url": "https://music.youtube.com/watch?v=n5BJU9fHvdU"
   },
   {
     "artist": "Alice Cooper",
@@ -2888,9 +2888,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "XUhjIoDC7Pg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Alice+Cooper+Poison"
+    "fallback_url": "https://music.youtube.com/watch?v=XUhjIoDC7Pg"
   },
   {
     "artist": "The Cure",
@@ -2900,9 +2900,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "kplT6ftFokA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Cure+Lovesong"
+    "fallback_url": "https://music.youtube.com/watch?v=kplT6ftFokA"
   },
   {
     "artist": "Queen",
@@ -2912,9 +2912,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "HwbDXredxRk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+I+Want+It+All"
+    "fallback_url": "https://music.youtube.com/watch?v=HwbDXredxRk"
   },
   {
     "artist": "Tom Petty",
@@ -2924,9 +2924,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "PIuAFrLeXfY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tom+Petty+Free+Fallin%27"
+    "fallback_url": "https://music.youtube.com/watch?v=PIuAFrLeXfY"
   },
   {
     "artist": "Soul II Soul",
@@ -2936,9 +2936,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "oUOKf-UzHVo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Soul+II+Soul+Back+to+Life+%28However+Do+You+Want+Me%29"
+    "fallback_url": "https://music.youtube.com/watch?v=oUOKf-UzHVo"
   },
   {
     "artist": "Tears for Fears",
@@ -2948,9 +2948,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "XEQKy8g5UK4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tears+for+Fears+Sowing+the+Seeds+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=XEQKy8g5UK4"
   },
   {
     "artist": "Bette Midler",
@@ -2960,9 +2960,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "_7uryK_Mb68",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bette+Midler+Wind+Beneath+My+Wings"
+    "fallback_url": "https://music.youtube.com/watch?v=_7uryK_Mb68"
   },
   {
     "artist": "Queen",
@@ -2972,9 +2972,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "qfrOxeXGUn0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+Play+the+Game"
+    "fallback_url": "https://music.youtube.com/watch?v=qfrOxeXGUn0"
   },
   {
     "artist": "Queen",
@@ -2984,9 +2984,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "g-3yE2WorJo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+Flash"
+    "fallback_url": "https://music.youtube.com/watch?v=g-3yE2WorJo"
   },
   {
     "artist": "Blondie",
@@ -2996,9 +2996,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "2pF0H8-ktoA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Blondie+Atomic"
+    "fallback_url": "https://music.youtube.com/watch?v=2pF0H8-ktoA"
   },
   {
     "artist": "David Bowie",
@@ -3008,9 +3008,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "wBDD37Xv6A0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=David+Bowie+Ashes+to+Ashes"
+    "fallback_url": "https://music.youtube.com/watch?v=wBDD37Xv6A0"
   },
   {
     "artist": "The Police",
@@ -3020,9 +3020,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "04mX46DNvAs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Police+De+Do+Do+Do%2C+De+Da+Da+Da"
+    "fallback_url": "https://music.youtube.com/watch?v=04mX46DNvAs"
   },
   {
     "artist": "Christopher Cross",
@@ -3032,9 +3032,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "IST-GfqUwDA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Christopher+Cross+Sailing"
+    "fallback_url": "https://music.youtube.com/watch?v=IST-GfqUwDA"
   },
   {
     "artist": "Christopher Cross",
@@ -3044,9 +3044,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "e1Hdlu3Slaw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Christopher+Cross+Ride+Like+the+Wind"
+    "fallback_url": "https://music.youtube.com/watch?v=e1Hdlu3Slaw"
   },
   {
     "artist": "Billy Joel",
@@ -3056,9 +3056,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "lvlPoBduEe4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Joel+It%27s+Still+Rock+and+Roll+to+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=lvlPoBduEe4"
   },
   {
     "artist": "Diana Ross",
@@ -3068,9 +3068,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "-xMvP6PsD9A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Diana+Ross+I%27m+Coming+Out"
+    "fallback_url": "https://music.youtube.com/watch?v=-xMvP6PsD9A"
   },
   {
     "artist": "ABBA",
@@ -3080,9 +3080,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "WbnG3eAGb6Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=ABBA+The+Winner+Takes+It+All"
+    "fallback_url": "https://music.youtube.com/watch?v=WbnG3eAGb6Y"
   },
   {
     "artist": "ABBA",
@@ -3092,9 +3092,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "cBjAZvpJDQs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=ABBA+Super+Trouper"
+    "fallback_url": "https://music.youtube.com/watch?v=cBjAZvpJDQs"
   },
   {
     "artist": "Barbra Streisand",
@@ -3104,9 +3104,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ryGlgkvqzKE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Barbra+Streisand+Woman+in+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=ryGlgkvqzKE"
   },
   {
     "artist": "Olivia Newton-John & Electric Light Orchestra",
@@ -3116,9 +3116,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "mX8Y_LUxIJo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Olivia+Newton-John+%26+Electric+Light+Orchestra+Xanadu"
+    "fallback_url": "https://music.youtube.com/watch?v=mX8Y_LUxIJo"
   },
   {
     "artist": "The Vapors",
@@ -3129,9 +3129,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "nhD9gyRSz0g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Vapors+Turning+Japanese"
+    "fallback_url": "https://music.youtube.com/watch?v=nhD9gyRSz0g"
   },
   {
     "artist": "The Korgis",
@@ -3142,9 +3142,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "eK5FZ1l5yl8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Korgis+Everybody%27s+Got+to+Learn+Sometime"
+    "fallback_url": "https://music.youtube.com/watch?v=eK5FZ1l5yl8"
   },
   {
     "artist": "Madness",
@@ -3154,9 +3154,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "VwseA1AvnXc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madness+Baggy+Trousers"
+    "fallback_url": "https://music.youtube.com/watch?v=VwseA1AvnXc"
   },
   {
     "artist": "Talking Heads",
@@ -3166,9 +3166,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "CHatn3_UxEU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Talking+Heads+Once+in+a+Lifetime"
+    "fallback_url": "https://music.youtube.com/watch?v=CHatn3_UxEU"
   },
   {
     "artist": "Devo",
@@ -3178,9 +3178,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "kUpUG6ar8Vw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Devo+Whip+It"
+    "fallback_url": "https://music.youtube.com/watch?v=kUpUG6ar8Vw"
   },
   {
     "artist": "Air Supply",
@@ -3190,9 +3190,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "GRQl9k71EBg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Air+Supply+All+Out+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=GRQl9k71EBg"
   },
   {
     "artist": "Paul McCartney",
@@ -3202,9 +3202,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "E1-G4zyIAs8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+McCartney+Coming+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=E1-G4zyIAs8"
   },
   {
     "artist": "Stevie Wonder",
@@ -3214,9 +3214,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "44F34jc7wGI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Stevie+Wonder+Master+Blaster+%28Jammin%27%29"
+    "fallback_url": "https://music.youtube.com/watch?v=44F34jc7wGI"
   },
   {
     "artist": "Kelly Marie",
@@ -3227,9 +3227,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "2DsYgtQf-zE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kelly+Marie+Feels+Like+I%27m+in+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=2DsYgtQf-zE"
   },
   {
     "artist": "Bruce Springsteen",
@@ -3239,9 +3239,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "SZ32qT7e1_M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+Hungry+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=SZ32qT7e1_M"
   },
   {
     "artist": "Sheena Easton",
@@ -3251,9 +3251,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "fWadtoHLPto",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sheena+Easton+9+to+5+%28Morning+Train%29"
+    "fallback_url": "https://music.youtube.com/watch?v=fWadtoHLPto"
   },
   {
     "artist": "Adam and the Ants",
@@ -3263,9 +3263,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "7pbzmbHVZuc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Adam+and+the+Ants+Antmusic"
+    "fallback_url": "https://music.youtube.com/watch?v=7pbzmbHVZuc"
   },
   {
     "artist": "REO Speedwagon",
@@ -3275,9 +3275,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "XKc7z-enzmA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=REO+Speedwagon+Keep+On+Loving+You"
+    "fallback_url": "https://music.youtube.com/watch?v=XKc7z-enzmA"
   },
   {
     "artist": "Daryl Hall & John Oates",
@@ -3287,9 +3287,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "YOuhYuZLNYw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Daryl+Hall+%26+John+Oates+Kiss+on+My+List"
+    "fallback_url": "https://music.youtube.com/watch?v=YOuhYuZLNYw"
   },
   {
     "artist": "Dan Fogelberg",
@@ -3300,9 +3300,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "27INql8fvt0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dan+Fogelberg+Same+Old+Lang+Syne"
+    "fallback_url": "https://music.youtube.com/watch?v=27INql8fvt0"
   },
   {
     "artist": "Daryl Hall & John Oates",
@@ -3312,9 +3312,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "zxFxl5NjBzc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Daryl+Hall+%26+John+Oates+Private+Eyes"
+    "fallback_url": "https://music.youtube.com/watch?v=zxFxl5NjBzc"
   },
   {
     "artist": "Bucks Fizz",
@@ -3324,9 +3324,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "SJxevlvRpAM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bucks+Fizz+Making+Your+Mind+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=SJxevlvRpAM"
   },
   {
     "artist": "Shakin' Stevens",
@@ -3336,9 +3336,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "i893TotpH0o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Shakin%27+Stevens+This+Ole+House"
+    "fallback_url": "https://music.youtube.com/watch?v=i893TotpH0o"
   },
   {
     "artist": "Adam and the Ants",
@@ -3348,9 +3348,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "KPgh7Vcqeoc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Adam+and+the+Ants+Prince+Charming"
+    "fallback_url": "https://music.youtube.com/watch?v=KPgh7Vcqeoc"
   },
   {
     "artist": "Adam and the Ants",
@@ -3360,9 +3360,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "KxCxbtGWmAo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Adam+and+the+Ants+Stand+and+Deliver"
+    "fallback_url": "https://music.youtube.com/watch?v=KxCxbtGWmAo"
   },
   {
     "artist": "The Rolling Stones",
@@ -3372,9 +3372,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "QShYXdiZ75A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Rolling+Stones+Start+Me+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=QShYXdiZ75A"
   },
   {
     "artist": "Foreigner",
@@ -3384,9 +3384,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "XIATjH1AxVc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Foreigner+Urgent"
+    "fallback_url": "https://music.youtube.com/watch?v=XIATjH1AxVc"
   },
   {
     "artist": "Foreigner",
@@ -3396,9 +3396,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "foX_Yc4PrDM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Foreigner+Waiting+for+a+Girl+Like+You"
+    "fallback_url": "https://music.youtube.com/watch?v=foX_Yc4PrDM"
   },
   {
     "artist": "Blondie",
@@ -3408,9 +3408,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Sp9An5OcdE4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Blondie+Rapture"
+    "fallback_url": "https://music.youtube.com/watch?v=Sp9An5OcdE4"
   },
   {
     "artist": "Diana Ross & Lionel Richie",
@@ -3420,9 +3420,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "eT1nWfcbCIo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Diana+Ross+%26+Lionel+Richie+Endless+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=eT1nWfcbCIo"
   },
   {
     "artist": "Christopher Cross",
@@ -3432,9 +3432,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "WOBHXxiZyZM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Christopher+Cross+Arthur%27s+Theme+%28Best+That+You+Can+Do%29"
+    "fallback_url": "https://music.youtube.com/watch?v=WOBHXxiZyZM"
   },
   {
     "artist": "Toyah",
@@ -3444,9 +3444,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "xPCuyDkAbnw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Toyah+It%27s+a+Mystery"
+    "fallback_url": "https://music.youtube.com/watch?v=xPCuyDkAbnw"
   },
   {
     "artist": "The Human League",
@@ -3456,9 +3456,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "wRo27TwTaWg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Human+League+Love+Action+%28I+Believe+in+Love%29"
+    "fallback_url": "https://music.youtube.com/watch?v=wRo27TwTaWg"
   },
   {
     "artist": "Altered Images",
@@ -3468,9 +3468,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Z17QrhBlYsI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Altered+Images+Happy+Birthday"
+    "fallback_url": "https://music.youtube.com/watch?v=Z17QrhBlYsI"
   },
   {
     "artist": "Stevie Nicks & Tom Petty",
@@ -3480,9 +3480,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "1J_AYJuwaE0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Stevie+Nicks+%26+Tom+Petty+Stop+Draggin%27+My+Heart+Around"
+    "fallback_url": "https://music.youtube.com/watch?v=1J_AYJuwaE0"
   },
   {
     "artist": "The Go-Go's",
@@ -3492,9 +3492,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "rpRbXM7uHxY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Go-Go%27s+Our+Lips+Are+Sealed"
+    "fallback_url": "https://music.youtube.com/watch?v=rpRbXM7uHxY"
   },
   {
     "artist": "The Go-Go's",
@@ -3504,9 +3504,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "TlInmhD2WVQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Go-Go%27s+We+Got+the+Beat"
+    "fallback_url": "https://music.youtube.com/watch?v=TlInmhD2WVQ"
   },
   {
     "artist": "Rick James",
@@ -3516,9 +3516,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "wnKc4zi0MLA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rick+James+Super+Freak"
+    "fallback_url": "https://music.youtube.com/watch?v=wnKc4zi0MLA"
   },
   {
     "artist": "Kool & the Gang",
@@ -3528,9 +3528,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "1AVxBedMP4I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kool+%26+the+Gang+Get+Down+On+It"
+    "fallback_url": "https://music.youtube.com/watch?v=1AVxBedMP4I"
   },
   {
     "artist": "Aneka",
@@ -3541,9 +3541,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "T-6xu8BU6_U",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Aneka+Japanese+Boy"
+    "fallback_url": "https://music.youtube.com/watch?v=T-6xu8BU6_U"
   },
   {
     "artist": "Tom Tom Club",
@@ -3553,9 +3553,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "__IB4ge7wxk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tom+Tom+Club+Genius+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=__IB4ge7wxk"
   },
   {
     "artist": "Earth, Wind & Fire",
@@ -3565,9 +3565,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ltjio4AM2uw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Earth%2C+Wind+%26+Fire+Let%27s+Groove"
+    "fallback_url": "https://music.youtube.com/watch?v=ltjio4AM2uw"
   },
   {
     "artist": "Grace Jones",
@@ -3577,9 +3577,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "mXL5fuiL2kY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Grace+Jones+Pull+Up+to+the+Bumper"
+    "fallback_url": "https://music.youtube.com/watch?v=mXL5fuiL2kY"
   },
   {
     "artist": "The J. Geils Band",
@@ -3589,9 +3589,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "zjcmeLEik0Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+J.+Geils+Band+Centerfold"
+    "fallback_url": "https://music.youtube.com/watch?v=zjcmeLEik0Q"
   },
   {
     "artist": "Men at Work",
@@ -3601,9 +3601,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Lc1Ll-euRSg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Men+at+Work+Who+Can+It+Be+Now%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=Lc1Ll-euRSg"
   },
   {
     "artist": "Quarterflash",
@@ -3613,9 +3613,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "R4q4NDGRyb0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Quarterflash+Harden+My+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=R4q4NDGRyb0"
   },
   {
     "artist": "Stray Cats",
@@ -3625,9 +3625,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "GeCuxguYBLs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Stray+Cats+Rock+This+Town"
+    "fallback_url": "https://music.youtube.com/watch?v=GeCuxguYBLs"
   },
   {
     "artist": "Paul McCartney & Stevie Wonder",
@@ -3637,9 +3637,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "r4mlhcFKzXQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+McCartney+%26+Stevie+Wonder+Ebony+and+Ivory"
+    "fallback_url": "https://music.youtube.com/watch?v=r4mlhcFKzXQ"
   },
   {
     "artist": "Chicago",
@@ -3649,9 +3649,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "SAohR5ebYz0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Chicago+Hard+to+Say+I%27m+Sorry"
+    "fallback_url": "https://music.youtube.com/watch?v=SAohR5ebYz0"
   },
   {
     "artist": "Lionel Richie",
@@ -3661,9 +3661,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "pt1OvAESVCQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lionel+Richie+Truly"
+    "fallback_url": "https://music.youtube.com/watch?v=pt1OvAESVCQ"
   },
   {
     "artist": "Fleetwood Mac",
@@ -3673,9 +3673,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "yaGFwKIJR7c",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Fleetwood+Mac+Hold+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=yaGFwKIJR7c"
   },
   {
     "artist": "Toni Basil",
@@ -3686,9 +3686,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "F8j1KVppRtc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Toni+Basil+Mickey"
+    "fallback_url": "https://music.youtube.com/watch?v=F8j1KVppRtc"
   },
   {
     "artist": "The Jam",
@@ -3698,9 +3698,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "3Ht3XFw4x1I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Jam+Town+Called+Malice"
+    "fallback_url": "https://music.youtube.com/watch?v=3Ht3XFw4x1I"
   },
   {
     "artist": "Duran Duran",
@@ -3710,9 +3710,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "zMNZ5Gw3Zbg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+Save+a+Prayer"
+    "fallback_url": "https://music.youtube.com/watch?v=zMNZ5Gw3Zbg"
   },
   {
     "artist": "ABC",
@@ -3722,9 +3722,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "2R0a3mCRSpU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=ABC+Poison+Arrow"
+    "fallback_url": "https://music.youtube.com/watch?v=2R0a3mCRSpU"
   },
   {
     "artist": "Yazoo",
@@ -3734,9 +3734,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Wg6VS3OL06Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Yazoo+Don%27t+Go"
+    "fallback_url": "https://music.youtube.com/watch?v=Wg6VS3OL06Q"
   },
   {
     "artist": "Simple Minds",
@@ -3746,9 +3746,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "kH43LyGyHXQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simple+Minds+Promised+You+a+Miracle"
+    "fallback_url": "https://music.youtube.com/watch?v=kH43LyGyHXQ"
   },
   {
     "artist": "Wham!",
@@ -3758,9 +3758,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "pqcQT_CyfH4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Young+Guns+%28Go+for+It%21%29"
+    "fallback_url": "https://music.youtube.com/watch?v=pqcQT_CyfH4"
   },
   {
     "artist": "Madness",
@@ -3770,9 +3770,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "UrV3Dbq0Eds",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madness+House+of+Fun"
+    "fallback_url": "https://music.youtube.com/watch?v=UrV3Dbq0Eds"
   },
   {
     "artist": "Steve Miller Band",
@@ -3782,9 +3782,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "dKCV8gzSlYw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Steve+Miller+Band+Abracadabra"
+    "fallback_url": "https://music.youtube.com/watch?v=dKCV8gzSlYw"
   },
   {
     "artist": "Eddy Grant",
@@ -3794,9 +3794,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "5IyZqw8UHHc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eddy+Grant+I+Don%27t+Wanna+Dance"
+    "fallback_url": "https://music.youtube.com/watch?v=5IyZqw8UHHc"
   },
   {
     "artist": "Joe Cocker & Jennifer Warnes",
@@ -3806,9 +3806,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "sZTSepCUm9I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Joe+Cocker+%26+Jennifer+Warnes+Up+Where+We+Belong"
+    "fallback_url": "https://music.youtube.com/watch?v=sZTSepCUm9I"
   },
   {
     "artist": "Shalamar",
@@ -3818,9 +3818,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "z2w3TWjr9Wk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Shalamar+A+Night+to+Remember"
+    "fallback_url": "https://music.youtube.com/watch?v=z2w3TWjr9Wk"
   },
   {
     "artist": "Musical Youth",
@@ -3831,9 +3831,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "s7-B-JXmhOs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Musical+Youth+Pass+the+Dutchie"
+    "fallback_url": "https://music.youtube.com/watch?v=s7-B-JXmhOs"
   },
   {
     "artist": "Phil Collins",
@@ -3843,9 +3843,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "cJQwYntOotY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+You+Can%27t+Hurry+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=cJQwYntOotY"
   },
   {
     "artist": "The Human League",
@@ -3855,9 +3855,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "8SZalcz4swY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Human+League+Mirror+Man"
+    "fallback_url": "https://music.youtube.com/watch?v=8SZalcz4swY"
   },
   {
     "artist": "Thomas Dolby",
@@ -3868,9 +3868,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "6-be2Txz9Wo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Thomas+Dolby+She+Blinded+Me+with+Science"
+    "fallback_url": "https://music.youtube.com/watch?v=6-be2Txz9Wo"
   },
   {
     "artist": "Prince",
@@ -3880,9 +3880,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "weUhBGA8mxo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+1999"
+    "fallback_url": "https://music.youtube.com/watch?v=weUhBGA8mxo"
   },
   {
     "artist": "Eurythmics",
@@ -3892,9 +3892,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "9cFzKPdImjo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+Love+Is+a+Stranger"
+    "fallback_url": "https://music.youtube.com/watch?v=9cFzKPdImjo"
   },
   {
     "artist": "Billy Joel",
@@ -3904,9 +3904,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "VtepNYNlLIU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Joel+Allentown"
+    "fallback_url": "https://music.youtube.com/watch?v=VtepNYNlLIU"
   },
   {
     "artist": "Prince",
@@ -3916,9 +3916,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "5d8RfdPkMck",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+Little+Red+Corvette"
+    "fallback_url": "https://music.youtube.com/watch?v=5d8RfdPkMck"
   },
   {
     "artist": "Def Leppard",
@@ -3928,9 +3928,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "hkG0P6OuTVM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Def+Leppard+Photograph"
+    "fallback_url": "https://music.youtube.com/watch?v=hkG0P6OuTVM"
   },
   {
     "artist": "Michael Jackson",
@@ -3940,9 +3940,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "4Ibtio5coYQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Wanna+Be+Startin%27+Somethin%27"
+    "fallback_url": "https://music.youtube.com/watch?v=4Ibtio5coYQ"
   },
   {
     "artist": "Paul McCartney & Michael Jackson",
@@ -3952,9 +3952,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3oKC-XZN7L4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+McCartney+%26+Michael+Jackson+Say+Say+Say"
+    "fallback_url": "https://music.youtube.com/watch?v=3oKC-XZN7L4"
   },
   {
     "artist": "Kenny Rogers & Dolly Parton",
@@ -3964,9 +3964,9 @@
       "early"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "Cvq6lHDatNs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kenny+Rogers+%26+Dolly+Parton+Islands+in+the+Stream"
+    "fallback_url": "https://music.youtube.com/watch?v=Cvq6lHDatNs"
   },
   {
     "artist": "Duran Duran",
@@ -3976,9 +3976,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "GiBzKtfXyZ8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+Is+There+Something+I+Should+Know%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=GiBzKtfXyZ8"
   },
   {
     "artist": "Duran Duran",
@@ -3988,9 +3988,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "cfrBSQT4wX8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+Union+of+the+Snake"
+    "fallback_url": "https://music.youtube.com/watch?v=cfrBSQT4wX8"
   },
   {
     "artist": "Wham!",
@@ -4000,9 +4000,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "27glBLQwxUM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Bad+Boys"
+    "fallback_url": "https://music.youtube.com/watch?v=27glBLQwxUM"
   },
   {
     "artist": "Naked Eyes",
@@ -4012,9 +4012,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "e2fQxbEshtA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Naked+Eyes+Always+Something+There+to+Remind+Me"
+    "fallback_url": "https://music.youtube.com/watch?v=e2fQxbEshtA"
   },
   {
     "artist": "Eddy Grant",
@@ -4024,9 +4024,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "-1QZLkPSz6s",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eddy+Grant+Electric+Avenue"
+    "fallback_url": "https://music.youtube.com/watch?v=-1QZLkPSz6s"
   },
   {
     "artist": "The Police",
@@ -4036,9 +4036,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "SZlRX03BzeA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Police+King+of+Pain"
+    "fallback_url": "https://music.youtube.com/watch?v=SZlRX03BzeA"
   },
   {
     "artist": "The Police",
@@ -4048,9 +4048,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "E8Yawr0LFUo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Police+Wrapped+Around+Your+Finger"
+    "fallback_url": "https://music.youtube.com/watch?v=E8Yawr0LFUo"
   },
   {
     "artist": "Billy Joel",
@@ -4060,9 +4060,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "xCnLyOYD1k0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Joel+Tell+Her+About+It"
+    "fallback_url": "https://music.youtube.com/watch?v=xCnLyOYD1k0"
   },
   {
     "artist": "Daryl Hall & John Oates",
@@ -4072,9 +4072,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "RXaUmxqivIc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Daryl+Hall+%26+John+Oates+Say+It+Isn%27t+So"
+    "fallback_url": "https://music.youtube.com/watch?v=RXaUmxqivIc"
   },
   {
     "artist": "Michael Sembello",
@@ -4085,9 +4085,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "mSxLn4ZI-1o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Sembello+Maniac"
+    "fallback_url": "https://music.youtube.com/watch?v=mSxLn4ZI-1o"
   },
   {
     "artist": "Def Leppard",
@@ -4097,9 +4097,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "fTAOLmEba4I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Def+Leppard+Rock+of+Ages"
+    "fallback_url": "https://music.youtube.com/watch?v=fTAOLmEba4I"
   },
   {
     "artist": "David Bowie",
@@ -4109,9 +4109,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "YhVctfNeTgU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=David+Bowie+Modern+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=YhVctfNeTgU"
   },
   {
     "artist": "David Bowie",
@@ -4121,9 +4121,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "wy8Q512awa4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=David+Bowie+China+Girl"
+    "fallback_url": "https://music.youtube.com/watch?v=wy8Q512awa4"
   },
   {
     "artist": "Culture Club",
@@ -4133,9 +4133,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "aDJ9aAEHhsk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Culture+Club+Church+of+the+Poison+Mind"
+    "fallback_url": "https://music.youtube.com/watch?v=aDJ9aAEHhsk"
   },
   {
     "artist": "Eurythmics",
@@ -4145,9 +4145,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "tKI9hyRnVZg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+Who%27s+That+Girl%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=tKI9hyRnVZg"
   },
   {
     "artist": "Eurythmics",
@@ -4157,9 +4157,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ZJFTln8lNVI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+Right+by+Your+Side"
+    "fallback_url": "https://music.youtube.com/watch?v=ZJFTln8lNVI"
   },
   {
     "artist": "Tears for Fears",
@@ -4169,9 +4169,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "-kU-jz8rVzw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tears+for+Fears+Change"
+    "fallback_url": "https://music.youtube.com/watch?v=-kU-jz8rVzw"
   },
   {
     "artist": "Howard Jones",
@@ -4181,9 +4181,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "f6joXZ6Zl6w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Howard+Jones+New+Song"
+    "fallback_url": "https://music.youtube.com/watch?v=f6joXZ6Zl6w"
   },
   {
     "artist": "Howard Jones",
@@ -4193,9 +4193,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Cm2s93UuIhk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Howard+Jones+What+Is+Love%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=Cm2s93UuIhk"
   },
   {
     "artist": "Paul Young",
@@ -4205,9 +4205,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "nu9l2Tplqcw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+Young+Love+of+the+Common+People"
+    "fallback_url": "https://music.youtube.com/watch?v=nu9l2Tplqcw"
   },
   {
     "artist": "Paul Young",
@@ -4217,9 +4217,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "mTJz-tq55NM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+Young+Wherever+I+Lay+My+Hat+%28That%27s+My+Home%29"
+    "fallback_url": "https://music.youtube.com/watch?v=mTJz-tq55NM"
   },
   {
     "artist": "Rod Stewart",
@@ -4229,9 +4229,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ugh01_NBtiA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rod+Stewart+Baby+Jane"
+    "fallback_url": "https://music.youtube.com/watch?v=ugh01_NBtiA"
   },
   {
     "artist": "KC and the Sunshine Band",
@@ -4241,9 +4241,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "-AkxUirASIQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=KC+and+the+Sunshine+Band+Give+It+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=-AkxUirASIQ"
   },
   {
     "artist": "Freeez",
@@ -4254,9 +4254,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "3q5ptuveNPw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Freeez+I.O.U."
+    "fallback_url": "https://music.youtube.com/watch?v=3q5ptuveNPw"
   },
   {
     "artist": "Heaven 17",
@@ -4266,9 +4266,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "vfgYiSHRX4g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Heaven+17+Temptation"
+    "fallback_url": "https://music.youtube.com/watch?v=vfgYiSHRX4g"
   },
   {
     "artist": "Ryan Paris",
@@ -4279,9 +4279,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "N0bXTgBSelM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Ryan+Paris+Dolce+Vita"
+    "fallback_url": "https://music.youtube.com/watch?v=N0bXTgBSelM"
   },
   {
     "artist": "Quiet Riot",
@@ -4291,9 +4291,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "cb7BO6jY9JM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Quiet+Riot+Cum+On+Feel+the+Noize"
+    "fallback_url": "https://music.youtube.com/watch?v=cb7BO6jY9JM"
   },
   {
     "artist": "Journey",
@@ -4303,9 +4303,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "thezSp1CvXM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Journey+Faithfully"
+    "fallback_url": "https://music.youtube.com/watch?v=thezSp1CvXM"
   },
   {
     "artist": "Elton John",
@@ -4315,9 +4315,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "XYn1JVBJz8U",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Elton+John+I+Guess+That%27s+Why+They+Call+It+the+Blues"
+    "fallback_url": "https://music.youtube.com/watch?v=XYn1JVBJz8U"
   },
   {
     "artist": "Genesis",
@@ -4327,9 +4327,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "KupJXWz-fz0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Genesis+Mama"
+    "fallback_url": "https://music.youtube.com/watch?v=KupJXWz-fz0"
   },
   {
     "artist": "Thompson Twins",
@@ -4339,9 +4339,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "_Rf8prOU5yw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Thompson+Twins+Hold+Me+Now"
+    "fallback_url": "https://music.youtube.com/watch?v=_Rf8prOU5yw"
   },
   {
     "artist": "Donna Summer",
@@ -4351,9 +4351,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "tuUEpbGVV2Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Donna+Summer+She+Works+Hard+for+the+Money"
+    "fallback_url": "https://music.youtube.com/watch?v=tuUEpbGVV2Y"
   },
   {
     "artist": "Shannon",
@@ -4364,9 +4364,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "wwc6cDAN-Hg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Shannon+Let+the+Music+Play"
+    "fallback_url": "https://music.youtube.com/watch?v=wwc6cDAN-Hg"
   },
   {
     "artist": "The Cure",
@@ -4376,9 +4376,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "bK-FhtcJaWE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Cure+The+Love+Cats"
+    "fallback_url": "https://music.youtube.com/watch?v=bK-FhtcJaWE"
   },
   {
     "artist": "The Pretenders",
@@ -4389,9 +4389,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "sLvBbrWV7ZQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Pretenders+2000+Miles"
+    "fallback_url": "https://music.youtube.com/watch?v=sLvBbrWV7ZQ"
   },
   {
     "artist": "Madonna",
@@ -4401,9 +4401,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "em-WvFGVChA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Lucky+Star"
+    "fallback_url": "https://music.youtube.com/watch?v=em-WvFGVChA"
   },
   {
     "artist": "Wham!",
@@ -4413,9 +4413,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "v2_UulzmUtY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Club+Tropicana"
+    "fallback_url": "https://music.youtube.com/watch?v=v2_UulzmUtY"
   },
   {
     "artist": "Huey Lewis and the News",
@@ -4425,9 +4425,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "_nlMn9A-6LA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Huey+Lewis+and+the+News+I+Want+a+New+Drug"
+    "fallback_url": "https://music.youtube.com/watch?v=_nlMn9A-6LA"
   },
   {
     "artist": "Daryl Hall & John Oates",
@@ -4437,9 +4437,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "DCkJ5lGPqFs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Daryl+Hall+%26+John+Oates+Out+of+Touch"
+    "fallback_url": "https://music.youtube.com/watch?v=DCkJ5lGPqFs"
   },
   {
     "artist": "Deniece Williams",
@@ -4449,9 +4449,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ziXVaxITmUc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Deniece+Williams+Let%27s+Hear+It+for+the+Boy"
+    "fallback_url": "https://music.youtube.com/watch?v=ziXVaxITmUc"
   },
   {
     "artist": "The Cars",
@@ -4461,9 +4461,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "cAxA-okbK_Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Cars+Drive"
+    "fallback_url": "https://music.youtube.com/watch?v=cAxA-okbK_Q"
   },
   {
     "artist": "Bananarama",
@@ -4473,9 +4473,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "IFfeJ7FD-tk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bananarama+Robert+De+Niro%27s+Waiting"
+    "fallback_url": "https://music.youtube.com/watch?v=IFfeJ7FD-tk"
   },
   {
     "artist": "Nik Kershaw",
@@ -4485,9 +4485,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "nbiZNn08qDg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Nik+Kershaw+Wouldn%27t+It+Be+Good"
+    "fallback_url": "https://music.youtube.com/watch?v=nbiZNn08qDg"
   },
   {
     "artist": "Nik Kershaw",
@@ -4497,9 +4497,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qLlpoiNvE2k",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Nik+Kershaw+The+Riddle"
+    "fallback_url": "https://music.youtube.com/watch?v=qLlpoiNvE2k"
   },
   {
     "artist": "Thompson Twins",
@@ -4509,9 +4509,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "iH3lAxCH3D4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Thompson+Twins+Doctor%21+Doctor%21"
+    "fallback_url": "https://music.youtube.com/watch?v=iH3lAxCH3D4"
   },
   {
     "artist": "Wham!",
@@ -4521,9 +4521,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "OjUGvIO2BQ8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Freedom"
+    "fallback_url": "https://music.youtube.com/watch?v=OjUGvIO2BQ8"
   },
   {
     "artist": "Wham!",
@@ -4533,9 +4533,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "7clk5w5g6bE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+Everything+She+Wants"
+    "fallback_url": "https://music.youtube.com/watch?v=7clk5w5g6bE"
   },
   {
     "artist": "Sade",
@@ -4545,9 +4545,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "TSXpYUPl1Hg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sade+Your+Love+Is+King"
+    "fallback_url": "https://music.youtube.com/watch?v=TSXpYUPl1Hg"
   },
   {
     "artist": "Elton John",
@@ -4557,9 +4557,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "-_3KBbX91jI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Elton+John+Sad+Songs+%28Say+So+Much%29"
+    "fallback_url": "https://music.youtube.com/watch?v=-_3KBbX91jI"
   },
   {
     "artist": "Bruce Springsteen",
@@ -4569,9 +4569,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "1VxFS5-klfk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+I%27m+on+Fire"
+    "fallback_url": "https://music.youtube.com/watch?v=1VxFS5-klfk"
   },
   {
     "artist": "Chicago",
@@ -4581,9 +4581,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "SZwa_10fBfc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Chicago+You%27re+the+Inspiration"
+    "fallback_url": "https://music.youtube.com/watch?v=SZwa_10fBfc"
   },
   {
     "artist": "Duran Duran",
@@ -4593,9 +4593,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "vjqeCMo6v5M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Duran+Duran+The+Wild+Boys"
+    "fallback_url": "https://music.youtube.com/watch?v=vjqeCMo6v5M"
   },
   {
     "artist": "John Waite",
@@ -4606,9 +4606,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "NBFc8k4C0Ys",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=John+Waite+Missing+You"
+    "fallback_url": "https://music.youtube.com/watch?v=NBFc8k4C0Ys"
   },
   {
     "artist": "Madonna",
@@ -4618,9 +4618,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "t9qeBJI0vbk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Borderline"
+    "fallback_url": "https://music.youtube.com/watch?v=t9qeBJI0vbk"
   },
   {
     "artist": "Prince",
@@ -4630,9 +4630,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "WGtCC7bUkIw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+Let%27s+Go+Crazy"
+    "fallback_url": "https://music.youtube.com/watch?v=WGtCC7bUkIw"
   },
   {
     "artist": "Sheila E.",
@@ -4642,9 +4642,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "HpO07s-Aw4I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sheila+E.+The+Glamorous+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=HpO07s-Aw4I"
   },
   {
     "artist": "The Pointer Sisters",
@@ -4654,9 +4654,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "nh1KSTs8G0Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Pointer+Sisters+Jump+%28For+My+Love%29"
+    "fallback_url": "https://music.youtube.com/watch?v=nh1KSTs8G0Y"
   },
   {
     "artist": "The Pointer Sisters",
@@ -4666,9 +4666,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "-qvTFnLwWOM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Pointer+Sisters+Automatic"
+    "fallback_url": "https://music.youtube.com/watch?v=-qvTFnLwWOM"
   },
   {
     "artist": "Steve Perry",
@@ -4678,9 +4678,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "krGdPoiCQ8I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Steve+Perry+Oh+Sherrie"
+    "fallback_url": "https://music.youtube.com/watch?v=krGdPoiCQ8I"
   },
   {
     "artist": "Talk Talk",
@@ -4690,9 +4690,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "5uu4ehsEE8U",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Talk+Talk+Such+a+Shame"
+    "fallback_url": "https://music.youtube.com/watch?v=5uu4ehsEE8U"
   },
   {
     "artist": "Talk Talk",
@@ -4702,9 +4702,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "yWQezjGjiqs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Talk+Talk+It%27s+My+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=yWQezjGjiqs"
   },
   {
     "artist": "Frankie Goes to Hollywood",
@@ -4714,9 +4714,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3-APuH5b46M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Frankie+Goes+to+Hollywood+The+Power+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=3-APuH5b46M"
   },
   {
     "artist": "Paul McCartney",
@@ -4726,9 +4726,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "rlplvX07Li0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paul+McCartney+No+More+Lonely+Nights"
+    "fallback_url": "https://music.youtube.com/watch?v=rlplvX07Li0"
   },
   {
     "artist": "Kool & the Gang",
@@ -4738,9 +4738,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "D5Bu8CkITtk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kool+%26+the+Gang+Fresh"
+    "fallback_url": "https://music.youtube.com/watch?v=D5Bu8CkITtk"
   },
   {
     "artist": "Billy Idol",
@@ -4750,9 +4750,9 @@
       "early"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "G_GxaoOJFTY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Idol+Eyes+Without+a+Face"
+    "fallback_url": "https://music.youtube.com/watch?v=G_GxaoOJFTY"
   },
   {
     "artist": "Van Halen",
@@ -4762,9 +4762,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "YRFKU6QvBJY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Van+Halen+Panama"
+    "fallback_url": "https://music.youtube.com/watch?v=YRFKU6QvBJY"
   },
   {
     "artist": "Scorpions",
@@ -4774,9 +4774,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "KpSGd-5c27s",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Scorpions+Rock+You+Like+a+Hurricane"
+    "fallback_url": "https://music.youtube.com/watch?v=KpSGd-5c27s"
   },
   {
     "artist": "Bon Jovi",
@@ -4786,9 +4786,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "kb2DgAF3egQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+Runaway"
+    "fallback_url": "https://music.youtube.com/watch?v=kb2DgAF3egQ"
   },
   {
     "artist": "Ratt",
@@ -4798,9 +4798,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "PVWKGnzdYtM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Ratt+Round+and+Round"
+    "fallback_url": "https://music.youtube.com/watch?v=PVWKGnzdYtM"
   },
   {
     "artist": "Night Ranger",
@@ -4810,9 +4810,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "D7S2qCKb6XE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Night+Ranger+Sister+Christian"
+    "fallback_url": "https://music.youtube.com/watch?v=D7S2qCKb6XE"
   },
   {
     "artist": "Laura Branigan",
@@ -4822,9 +4822,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "Ucmo6hDZRSY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Laura+Branigan+Self+Control"
+    "fallback_url": "https://music.youtube.com/watch?v=Ucmo6hDZRSY"
   },
   {
     "artist": "The Smiths",
@@ -4834,9 +4834,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "4PIi1LWkfDE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Smiths+How+Soon+Is+Now%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=4PIi1LWkfDE"
   },
   {
     "artist": "Limahl",
@@ -4846,9 +4846,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "cW5-h1pR6jE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Limahl+The+NeverEnding+Story"
+    "fallback_url": "https://music.youtube.com/watch?v=cW5-h1pR6jE"
   },
   {
     "artist": "Cyndi Lauper",
@@ -4858,9 +4858,9 @@
       "early"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "iMI9sUnIO4g",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cyndi+Lauper+She+Bop"
+    "fallback_url": "https://music.youtube.com/watch?v=iMI9sUnIO4g"
   },
   {
     "artist": "Bryan Adams",
@@ -4870,9 +4870,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "lMxCROYWrBg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bryan+Adams+Run+to+You"
+    "fallback_url": "https://music.youtube.com/watch?v=lMxCROYWrBg"
   },
   {
     "artist": "Glenn Frey",
@@ -4882,9 +4882,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "uKWgYKa2Fh0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Glenn+Frey+The+Heat+Is+On"
+    "fallback_url": "https://music.youtube.com/watch?v=uKWgYKa2Fh0"
   },
   {
     "artist": "Phil Collins & Philip Bailey",
@@ -4894,9 +4894,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "88QVKw7SFJA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+%26+Philip+Bailey+Easy+Lover"
+    "fallback_url": "https://music.youtube.com/watch?v=88QVKw7SFJA"
   },
   {
     "artist": "Animotion",
@@ -4907,9 +4907,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "VVyO_baQI-4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Animotion+Obsession"
+    "fallback_url": "https://music.youtube.com/watch?v=VVyO_baQI-4"
   },
   {
     "artist": "Queen",
@@ -4920,9 +4920,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "EmKFK4xCxiU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+Thank+God+It%27s+Christmas"
+    "fallback_url": "https://music.youtube.com/watch?v=EmKFK4xCxiU"
   },
   {
     "artist": "Bruce Springsteen",
@@ -4932,9 +4932,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "GLBnj159q3s",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+Glory+Days"
+    "fallback_url": "https://music.youtube.com/watch?v=GLBnj159q3s"
   },
   {
     "artist": "Madonna",
@@ -4944,9 +4944,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "mvCzOw8jkv8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Crazy+for+You"
+    "fallback_url": "https://music.youtube.com/watch?v=mvCzOw8jkv8"
   },
   {
     "artist": "Phil Collins",
@@ -4956,9 +4956,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "kcMqno0D0J0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+One+More+Night"
+    "fallback_url": "https://music.youtube.com/watch?v=kcMqno0D0J0"
   },
   {
     "artist": "Tears for Fears",
@@ -4968,9 +4968,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "726IPv--fko",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tears+for+Fears+Head+Over+Heels"
+    "fallback_url": "https://music.youtube.com/watch?v=726IPv--fko"
   },
   {
     "artist": "a-ha",
@@ -4980,9 +4980,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "9Rk_DBtjpDM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=a-ha+The+Sun+Always+Shines+on+T.V."
+    "fallback_url": "https://music.youtube.com/watch?v=9Rk_DBtjpDM"
   },
   {
     "artist": "Dire Straits",
@@ -4992,9 +4992,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Qm8FaNsIC4A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dire+Straits+Brothers+in+Arms"
+    "fallback_url": "https://music.youtube.com/watch?v=Qm8FaNsIC4A"
   },
   {
     "artist": "Simply Red",
@@ -5004,9 +5004,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "9S8qTwrg3_o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simply+Red+Money%27s+Too+Tight+%28to+Mention%29"
+    "fallback_url": "https://music.youtube.com/watch?v=9S8qTwrg3_o"
   },
   {
     "artist": "Mike + The Mechanics",
@@ -5016,9 +5016,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "cl477u8dKRc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Mike+%2B+The+Mechanics+Silent+Running+%28On+Dangerous+Ground%29"
+    "fallback_url": "https://music.youtube.com/watch?v=cl477u8dKRc"
   },
   {
     "artist": "Eurythmics & Aretha Franklin",
@@ -5028,9 +5028,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "g9tziRkNq18",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+%26+Aretha+Franklin+Sisters+Are+Doin%27+It+for+Themselves"
+    "fallback_url": "https://music.youtube.com/watch?v=g9tziRkNq18"
   },
   {
     "artist": "Billy Ocean",
@@ -5040,9 +5040,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "8uhX3YldA0M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Ocean+Suddenly"
+    "fallback_url": "https://music.youtube.com/watch?v=8uhX3YldA0M"
   },
   {
     "artist": "Tina Turner",
@@ -5052,9 +5052,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "8reyk0XqA6Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tina+Turner+We+Don%27t+Need+Another+Hero+%28Thunderdome%29"
+    "fallback_url": "https://music.youtube.com/watch?v=8reyk0XqA6Q"
   },
   {
     "artist": "The Power Station",
@@ -5064,9 +5064,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "rRifNARpNL4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Power+Station+Some+Like+It+Hot"
+    "fallback_url": "https://music.youtube.com/watch?v=rRifNARpNL4"
   },
   {
     "artist": "Survivor",
@@ -5076,9 +5076,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "jDAaIXvemw4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Survivor+Burning+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=jDAaIXvemw4"
   },
   {
     "artist": "Harold Faltermeyer",
@@ -5089,9 +5089,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "o_Z1y4a353Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Harold+Faltermeyer+Axel+F"
+    "fallback_url": "https://music.youtube.com/watch?v=o_Z1y4a353Y"
   },
   {
     "artist": "Kool & the Gang",
@@ -5101,9 +5101,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "SLaAbXMRxwI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kool+%26+the+Gang+Cherish"
+    "fallback_url": "https://music.youtube.com/watch?v=SLaAbXMRxwI"
   },
   {
     "artist": "Stevie Wonder",
@@ -5113,9 +5113,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "MpDM6ygsb20",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Stevie+Wonder+Part-Time+Lover"
+    "fallback_url": "https://music.youtube.com/watch?v=MpDM6ygsb20"
   },
   {
     "artist": "Sting",
@@ -5125,9 +5125,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "d8ZLqnfvoYQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sting+If+You+Love+Somebody+Set+Them+Free"
+    "fallback_url": "https://music.youtube.com/watch?v=d8ZLqnfvoYQ"
   },
   {
     "artist": "Feargal Sharkey",
@@ -5137,9 +5137,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "0nxsbNXhd5w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Feargal+Sharkey+A+Good+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=0nxsbNXhd5w"
   },
   {
     "artist": "Jennifer Rush",
@@ -5149,9 +5149,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "GIJCY1ZhRFo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Jennifer+Rush+The+Power+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=GIJCY1ZhRFo"
   },
   {
     "artist": "Talking Heads",
@@ -5161,9 +5161,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "B3nzvmov5KU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Talking+Heads+Road+to+Nowhere"
+    "fallback_url": "https://music.youtube.com/watch?v=B3nzvmov5KU"
   },
   {
     "artist": "Go West",
@@ -5173,9 +5173,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "mbfbN1pb09o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Go+West+We+Close+Our+Eyes"
+    "fallback_url": "https://music.youtube.com/watch?v=mbfbN1pb09o"
   },
   {
     "artist": "King",
@@ -5186,9 +5186,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "UjyLp4X9dPU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=King+Love+%26+Pride"
+    "fallback_url": "https://music.youtube.com/watch?v=UjyLp4X9dPU"
   },
   {
     "artist": "Midge Ure",
@@ -5198,9 +5198,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "oRgULb3WVvY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Midge+Ure+If+I+Was"
+    "fallback_url": "https://music.youtube.com/watch?v=oRgULb3WVvY"
   },
   {
     "artist": "Mr. Mister",
@@ -5210,9 +5210,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "NcfiSa5rSrw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Mr.+Mister+Kyrie"
+    "fallback_url": "https://music.youtube.com/watch?v=NcfiSa5rSrw"
   },
   {
     "artist": "Corey Hart",
@@ -5222,9 +5222,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ucfu4EaoNRM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Corey+Hart+Never+Surrender"
+    "fallback_url": "https://music.youtube.com/watch?v=ucfu4EaoNRM"
   },
   {
     "artist": "John Parr",
@@ -5234,9 +5234,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3h1O16-TGSk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=John+Parr+St.+Elmo%27s+Fire+%28Man+in+Motion%29"
+    "fallback_url": "https://music.youtube.com/watch?v=3h1O16-TGSk"
   },
   {
     "artist": "Katrina and the Waves",
@@ -5247,9 +5247,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "hcCNcxx8N1w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Katrina+and+the+Waves+Walking+on+Sunshine"
+    "fallback_url": "https://music.youtube.com/watch?v=hcCNcxx8N1w"
   },
   {
     "artist": "Starship",
@@ -5259,9 +5259,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "NPOBOk5_vwI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Starship+Sara"
+    "fallback_url": "https://music.youtube.com/watch?v=NPOBOk5_vwI"
   },
   {
     "artist": "Wham!",
@@ -5271,9 +5271,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "_TJwQbiv40M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wham%21+I%27m+Your+Man"
+    "fallback_url": "https://music.youtube.com/watch?v=_TJwQbiv40M"
   },
   {
     "artist": "Eurythmics",
@@ -5283,9 +5283,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "wpSE9WF8Tjg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+Would+I+Lie+to+You%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=wpSE9WF8Tjg"
   },
   {
     "artist": "Kate Bush",
@@ -5295,9 +5295,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ns7EW5G9ses",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kate+Bush+Cloudbusting"
+    "fallback_url": "https://music.youtube.com/watch?v=ns7EW5G9ses"
   },
   {
     "artist": "The Cure",
@@ -5307,9 +5307,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Ax0iFtiiGng",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Cure+In+Between+Days"
+    "fallback_url": "https://music.youtube.com/watch?v=Ax0iFtiiGng"
   },
   {
     "artist": "Dionne Warwick & Friends",
@@ -5319,9 +5319,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "tgNBusag3qA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Dionne+Warwick+%26+Friends+That%27s+What+Friends+Are+For"
+    "fallback_url": "https://music.youtube.com/watch?v=tgNBusag3qA"
   },
   {
     "artist": "Sandra",
@@ -5331,9 +5331,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "lSwKt93fSlA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sandra+%28I%27ll+Never+Be%29+Maria+Magdalena"
+    "fallback_url": "https://music.youtube.com/watch?v=lSwKt93fSlA"
   },
   {
     "artist": "Bryan Adams",
@@ -5344,9 +5344,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "chIHDs6hZaE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bryan+Adams+Christmas+Time"
+    "fallback_url": "https://music.youtube.com/watch?v=chIHDs6hZaE"
   },
   {
     "artist": "Bruce Springsteen",
@@ -5357,9 +5357,9 @@
       "christmas"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "qrNMYDPYY0E",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+Santa+Claus+Is+Comin%27+to+Town"
+    "fallback_url": "https://music.youtube.com/watch?v=qrNMYDPYY0E"
   },
   {
     "artist": "Whitney Houston",
@@ -5369,9 +5369,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "KLT_5y6Has0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitney+Houston+Greatest+Love+of+All"
+    "fallback_url": "https://music.youtube.com/watch?v=KLT_5y6Has0"
   },
   {
     "artist": "Billy Ocean",
@@ -5381,9 +5381,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "sMu00SLqeHA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Ocean+There%27ll+Be+Sad+Songs+%28To+Make+You+Cry%29"
+    "fallback_url": "https://music.youtube.com/watch?v=sMu00SLqeHA"
   },
   {
     "artist": "Janet Jackson",
@@ -5393,9 +5393,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "gIgeh8PEQXI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Janet+Jackson+When+I+Think+of+You"
+    "fallback_url": "https://music.youtube.com/watch?v=gIgeh8PEQXI"
   },
   {
     "artist": "Janet Jackson",
@@ -5405,9 +5405,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "FMuoowyCkUU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Janet+Jackson+Control"
+    "fallback_url": "https://music.youtube.com/watch?v=FMuoowyCkUU"
   },
   {
     "artist": "Janet Jackson",
@@ -5417,9 +5417,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "nkTBzFUToLY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Janet+Jackson+Nasty"
+    "fallback_url": "https://music.youtube.com/watch?v=nkTBzFUToLY"
   },
   {
     "artist": "Madonna",
@@ -5429,9 +5429,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "lWA2Lt4Se40",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Live+to+Tell"
+    "fallback_url": "https://music.youtube.com/watch?v=lWA2Lt4Se40"
   },
   {
     "artist": "Madonna",
@@ -5441,9 +5441,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "CgiXvxyArw8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Open+Your+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=CgiXvxyArw8"
   },
   {
     "artist": "Madonna",
@@ -5453,9 +5453,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "xulYPHvxp2E",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+True+Blue"
+    "fallback_url": "https://music.youtube.com/watch?v=xulYPHvxp2E"
   },
   {
     "artist": "Peter Gabriel & Kate Bush",
@@ -5465,9 +5465,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "oxIJZvHcknE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Peter+Gabriel+%26+Kate+Bush+Don%27t+Give+Up"
+    "fallback_url": "https://music.youtube.com/watch?v=oxIJZvHcknE"
   },
   {
     "artist": "Pet Shop Boys",
@@ -5477,9 +5477,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "mlLwFwZ2X4A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pet+Shop+Boys+Opportunities+%28Let%27s+Make+Lots+of+Money%29"
+    "fallback_url": "https://music.youtube.com/watch?v=mlLwFwZ2X4A"
   },
   {
     "artist": "Huey Lewis and the News",
@@ -5489,9 +5489,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "mZj85Qe0pzc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Huey+Lewis+and+the+News+Hip+to+Be+Square"
+    "fallback_url": "https://music.youtube.com/watch?v=mZj85Qe0pzc"
   },
   {
     "artist": "Patti LaBelle & Michael McDonald",
@@ -5501,9 +5501,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "hf6mxXVpmDo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Patti+LaBelle+%26+Michael+McDonald+On+My+Own"
+    "fallback_url": "https://music.youtube.com/watch?v=hf6mxXVpmDo"
   },
   {
     "artist": "Genesis",
@@ -5513,9 +5513,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "spnumcvpyoU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Genesis+Land+of+Confusion"
+    "fallback_url": "https://music.youtube.com/watch?v=spnumcvpyoU"
   },
   {
     "artist": "Nu Shooz",
@@ -5526,9 +5526,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "iNngC1Ea2rA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Nu+Shooz+I+Can%27t+Wait"
+    "fallback_url": "https://music.youtube.com/watch?v=iNngC1Ea2rA"
   },
   {
     "artist": "Bruce Hornsby and the Range",
@@ -5538,9 +5538,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "gthpodDZJeQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Hornsby+and+the+Range+The+Way+It+Is"
+    "fallback_url": "https://music.youtube.com/watch?v=gthpodDZJeQ"
   },
   {
     "artist": "Wang Chung",
@@ -5550,9 +5550,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "5c3g7a85400",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wang+Chung+Everybody+Have+Fun+Tonight"
+    "fallback_url": "https://music.youtube.com/watch?v=5c3g7a85400"
   },
   {
     "artist": "Peter Cetera",
@@ -5562,9 +5562,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "1eQWdpWjXlk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Peter+Cetera+Glory+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=1eQWdpWjXlk"
   },
   {
     "artist": "Beastie Boys",
@@ -5574,9 +5574,9 @@
       "mid"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "pYoN9OraOWM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Beastie+Boys+%28You+Gotta%29+Fight+for+Your+Right+%28To+Party%21%29"
+    "fallback_url": "https://music.youtube.com/watch?v=pYoN9OraOWM"
   },
   {
     "artist": "Belinda Carlisle",
@@ -5586,9 +5586,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "wN_-vCq8d6w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Belinda+Carlisle+Mad+About+You"
+    "fallback_url": "https://music.youtube.com/watch?v=wN_-vCq8d6w"
   },
   {
     "artist": "Cameo",
@@ -5598,9 +5598,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "vtCEvxYXpxU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cameo+Word+Up%21"
+    "fallback_url": "https://music.youtube.com/watch?v=vtCEvxYXpxU"
   },
   {
     "artist": "Status Quo",
@@ -5610,9 +5610,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "pV_w4pZbvKs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Status+Quo+In+the+Army+Now"
+    "fallback_url": "https://music.youtube.com/watch?v=pV_w4pZbvKs"
   },
   {
     "artist": "The Housemartins",
@@ -5622,9 +5622,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "At_ykyi1ad8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Housemartins+Caravan+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=At_ykyi1ad8"
   },
   {
     "artist": "The Human League",
@@ -5634,9 +5634,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "HK_ON1UuqvI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Human+League+Human"
+    "fallback_url": "https://music.youtube.com/watch?v=HK_ON1UuqvI"
   },
   {
     "artist": "Spandau Ballet",
@@ -5646,9 +5646,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "u0KSlttyB8Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Spandau+Ballet+Through+the+Barricades"
+    "fallback_url": "https://music.youtube.com/watch?v=u0KSlttyB8Q"
   },
   {
     "artist": "Samantha Fox",
@@ -5658,9 +5658,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "G3ZETmgzFAs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Samantha+Fox+Touch+Me+%28I+Want+Your+Body%29"
+    "fallback_url": "https://music.youtube.com/watch?v=G3ZETmgzFAs"
   },
   {
     "artist": "Mel & Kim",
@@ -5670,9 +5670,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "NCwmCXv6MYo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Mel+%26+Kim+Showing+Out+%28Get+Fresh+at+the+Weekend%29"
+    "fallback_url": "https://music.youtube.com/watch?v=NCwmCXv6MYo"
   },
   {
     "artist": "Five Star",
@@ -5682,9 +5682,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Kb0YHInjyh4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Five+Star+System+Addict"
+    "fallback_url": "https://music.youtube.com/watch?v=Kb0YHInjyh4"
   },
   {
     "artist": "Billy Joel",
@@ -5694,9 +5694,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "NtbYmdZz-1A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Billy+Joel+A+Matter+of+Trust"
+    "fallback_url": "https://music.youtube.com/watch?v=NtbYmdZz-1A"
   },
   {
     "artist": "Erasure",
@@ -5706,9 +5706,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "EMqKUrWGEk0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Erasure+Sometimes"
+    "fallback_url": "https://music.youtube.com/watch?v=EMqKUrWGEk0"
   },
   {
     "artist": "Swing Out Sister",
@@ -5718,9 +5718,9 @@
       "mid"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "sPp9lQyEdNk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Swing+Out+Sister+Breakout"
+    "fallback_url": "https://music.youtube.com/watch?v=sPp9lQyEdNk"
   },
   {
     "artist": "Crowded House",
@@ -5730,9 +5730,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "H7UMRkp7m80",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Crowded+House+Don%27t+Dream+It%27s+Over"
+    "fallback_url": "https://music.youtube.com/watch?v=H7UMRkp7m80"
   },
   {
     "artist": "Bon Jovi",
@@ -5742,9 +5742,9 @@
       "mid"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "xNRaDavYo1M",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+Wanted+Dead+or+Alive"
+    "fallback_url": "https://music.youtube.com/watch?v=xNRaDavYo1M"
   },
   {
     "artist": "U2",
@@ -5754,9 +5754,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "WfunypXsBO4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=U2+Where+the+Streets+Have+No+Name"
+    "fallback_url": "https://music.youtube.com/watch?v=WfunypXsBO4"
   },
   {
     "artist": "Madonna",
@@ -5766,9 +5766,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "C8aU3UCI1co",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Who%27s+That+Girl"
+    "fallback_url": "https://music.youtube.com/watch?v=C8aU3UCI1co"
   },
   {
     "artist": "Michael Jackson",
@@ -5778,9 +5778,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "bOvXv4E5qLw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+I+Just+Can%27t+Stop+Loving+You"
+    "fallback_url": "https://music.youtube.com/watch?v=bOvXv4E5qLw"
   },
   {
     "artist": "Rick Astley",
@@ -5790,9 +5790,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "raBobo3GZYA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Rick+Astley+Whenever+You+Need+Somebody"
+    "fallback_url": "https://music.youtube.com/watch?v=raBobo3GZYA"
   },
   {
     "artist": "Debbie Gibson",
@@ -5802,9 +5802,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "f2986F5yMMk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Debbie+Gibson+Shake+Your+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=f2986F5yMMk"
   },
   {
     "artist": "Belinda Carlisle",
@@ -5814,9 +5814,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "9YpXHZY1AjA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Belinda+Carlisle+I+Get+Weak"
+    "fallback_url": "https://music.youtube.com/watch?v=9YpXHZY1AjA"
   },
   {
     "artist": "Def Leppard",
@@ -5826,9 +5826,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Tn1VN-dcvqI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Def+Leppard+Animal"
+    "fallback_url": "https://music.youtube.com/watch?v=Tn1VN-dcvqI"
   },
   {
     "artist": "Def Leppard",
@@ -5838,9 +5838,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "FXjyoArp3ZE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Def+Leppard+Hysteria"
+    "fallback_url": "https://music.youtube.com/watch?v=FXjyoArp3ZE"
   },
   {
     "artist": "Whitesnake",
@@ -5850,9 +5850,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "T4gplNA3ewQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitesnake+Is+This+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=T4gplNA3ewQ"
   },
   {
     "artist": "Prince",
@@ -5862,9 +5862,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ON8l6l1Es2I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Prince+Sign+o%27+the+Times"
+    "fallback_url": "https://music.youtube.com/watch?v=ON8l6l1Es2I"
   },
   {
     "artist": "Bananarama",
@@ -5874,9 +5874,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "YUIDBVwA0Bw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bananarama+I+Heard+a+Rumour"
+    "fallback_url": "https://music.youtube.com/watch?v=YUIDBVwA0Bw"
   },
   {
     "artist": "Bananarama",
@@ -5886,9 +5886,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "8IqThWK6cKQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bananarama+Love+in+the+First+Degree"
+    "fallback_url": "https://music.youtube.com/watch?v=8IqThWK6cKQ"
   },
   {
     "artist": "Pet Shop Boys & Dusty Springfield",
@@ -5898,9 +5898,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "KI3k9C6wD2A",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pet+Shop+Boys+%26+Dusty+Springfield+What+Have+I+Done+to+Deserve+This%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=KI3k9C6wD2A"
   },
   {
     "artist": "Black",
@@ -5911,9 +5911,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3IX1dQkUh20",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Black+Wonderful+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=3IX1dQkUh20"
   },
   {
     "artist": "T'Pau",
@@ -5923,9 +5923,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "oR1lCBnA6l8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=T%27Pau+China+in+Your+Hand"
+    "fallback_url": "https://music.youtube.com/watch?v=oR1lCBnA6l8"
   },
   {
     "artist": "Wet Wet Wet",
@@ -5935,9 +5935,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "iy-8dZvprjI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Wet+Wet+Wet+Wishing+I+Was+Lucky"
+    "fallback_url": "https://music.youtube.com/watch?v=iy-8dZvprjI"
   },
   {
     "artist": "Johnny Hates Jazz",
@@ -5947,9 +5947,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Kz5scjSQ_WE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Johnny+Hates+Jazz+Shattered+Dreams"
+    "fallback_url": "https://music.youtube.com/watch?v=Kz5scjSQ_WE"
   },
   {
     "artist": "The Proclaimers",
@@ -5959,9 +5959,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "5hNGAcCtEao",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Proclaimers+Letter+from+America"
+    "fallback_url": "https://music.youtube.com/watch?v=5hNGAcCtEao"
   },
   {
     "artist": "Gloria Estefan & Miami Sound Machine",
@@ -5971,9 +5971,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "kst1q-NJKTo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Gloria+Estefan+%26+Miami+Sound+Machine+Rhythm+Is+Gonna+Get+You"
+    "fallback_url": "https://music.youtube.com/watch?v=kst1q-NJKTo"
   },
   {
     "artist": "Bruce Springsteen",
@@ -5983,9 +5983,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "vQVs36wfyaY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bruce+Springsteen+Brilliant+Disguise"
+    "fallback_url": "https://music.youtube.com/watch?v=vQVs36wfyaY"
   },
   {
     "artist": "Taylor Dayne",
@@ -5995,9 +5995,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "OtXIsUjDOk8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Taylor+Dayne+Tell+It+to+My+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=OtXIsUjDOk8"
   },
   {
     "artist": "Simply Red",
@@ -6007,9 +6007,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "POywHJbFKdg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Simply+Red+The+Right+Thing"
+    "fallback_url": "https://music.youtube.com/watch?v=POywHJbFKdg"
   },
   {
     "artist": "Boy George",
@@ -6019,9 +6019,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ldUJ_IZOIdI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Boy+George+Everything+I+Own"
+    "fallback_url": "https://music.youtube.com/watch?v=ldUJ_IZOIdI"
   },
   {
     "artist": "The Firm",
@@ -6032,9 +6032,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "FG1Nr8lOHU4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Firm+Star+Trekkin%27"
+    "fallback_url": "https://music.youtube.com/watch?v=FG1Nr8lOHU4"
   },
   {
     "artist": "George Harrison",
@@ -6044,9 +6044,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "lQuln0tbgDA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=George+Harrison+Got+My+Mind+Set+on+You"
+    "fallback_url": "https://music.youtube.com/watch?v=lQuln0tbgDA"
   },
   {
     "artist": "Breathe",
@@ -6056,9 +6056,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "G-LdkDrckEQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Breathe+Hands+to+Heaven"
+    "fallback_url": "https://music.youtube.com/watch?v=G-LdkDrckEQ"
   },
   {
     "artist": "Danny Wilson",
@@ -6069,9 +6069,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "LKDOMRwmW1s",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Danny+Wilson+Mary%27s+Prayer"
+    "fallback_url": "https://music.youtube.com/watch?v=LKDOMRwmW1s"
   },
   {
     "artist": "Madonna",
@@ -6082,9 +6082,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "6tCfIfoPf7Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Santa+Baby"
+    "fallback_url": "https://music.youtube.com/watch?v=6tCfIfoPf7Q"
   },
   {
     "artist": "Bon Jovi",
@@ -6095,9 +6095,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "UUR-yeNCRec",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+Back+Door+Santa"
+    "fallback_url": "https://music.youtube.com/watch?v=UUR-yeNCRec"
   },
   {
     "artist": "Eurythmics",
@@ -6108,9 +6108,9 @@
       "christmas"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "It2mIY24cKg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Eurythmics+Winter+Wonderland"
+    "fallback_url": "https://music.youtube.com/watch?v=It2mIY24cKg"
   },
   {
     "artist": "Michael Jackson",
@@ -6120,9 +6120,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "aUD0juRwb3I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Michael+Jackson+Dirty+Diana"
+    "fallback_url": "https://music.youtube.com/watch?v=aUD0juRwb3I"
   },
   {
     "artist": "The Proclaimers",
@@ -6132,9 +6132,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "aJ9usrpAPao",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Proclaimers+I%27m+Gonna+Be+%28500+Miles%29"
+    "fallback_url": "https://music.youtube.com/watch?v=aJ9usrpAPao"
   },
   {
     "artist": "Kylie Minogue",
@@ -6144,9 +6144,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "ensGrUs4xrg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kylie+Minogue+The+Loco-Motion"
+    "fallback_url": "https://music.youtube.com/watch?v=ensGrUs4xrg"
   },
   {
     "artist": "Kylie Minogue",
@@ -6156,9 +6156,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Opso7QyGISA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kylie+Minogue+Got+to+Be+Certain"
+    "fallback_url": "https://music.youtube.com/watch?v=Opso7QyGISA"
   },
   {
     "artist": "Kylie Minogue & Jason Donovan",
@@ -6168,9 +6168,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "9QcHiWwBbac",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kylie+Minogue+%26+Jason+Donovan+Especially+for+You"
+    "fallback_url": "https://music.youtube.com/watch?v=9QcHiWwBbac"
   },
   {
     "artist": "George Michael",
@@ -6180,9 +6180,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "nHw7ON1CAnY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=George+Michael+Father+Figure"
+    "fallback_url": "https://music.youtube.com/watch?v=nHw7ON1CAnY"
   },
   {
     "artist": "George Michael",
@@ -6192,9 +6192,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "mTdmIVNObBQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=George+Michael+One+More+Try"
+    "fallback_url": "https://music.youtube.com/watch?v=mTdmIVNObBQ"
   },
   {
     "artist": "Whitney Houston",
@@ -6204,9 +6204,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "XxfYsZksPyw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Whitney+Houston+Where+Do+Broken+Hearts+Go"
+    "fallback_url": "https://music.youtube.com/watch?v=XxfYsZksPyw"
   },
   {
     "artist": "INXS",
@@ -6216,9 +6216,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "MS3uiQ1-Nq4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=INXS+Never+Tear+Us+Apart"
+    "fallback_url": "https://music.youtube.com/watch?v=MS3uiQ1-Nq4"
   },
   {
     "artist": "U2",
@@ -6228,9 +6228,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "K1vFRn10Kt8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=U2+Desire"
+    "fallback_url": "https://music.youtube.com/watch?v=K1vFRn10Kt8"
   },
   {
     "artist": "Belinda Carlisle",
@@ -6240,9 +6240,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "7FiN-__hGIo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Belinda+Carlisle+Circle+in+the+Sand"
+    "fallback_url": "https://music.youtube.com/watch?v=7FiN-__hGIo"
   },
   {
     "artist": "Terence Trent D'Arby",
@@ -6252,9 +6252,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "BpliP69uSXw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Terence+Trent+D%27Arby+Sign+Your+Name"
+    "fallback_url": "https://music.youtube.com/watch?v=BpliP69uSXw"
   },
   {
     "artist": "Bros",
@@ -6264,9 +6264,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "YIcVysgDQo0",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bros+When+Will+I+Be+Famous%3F"
+    "fallback_url": "https://music.youtube.com/watch?v=YIcVysgDQo0"
   },
   {
     "artist": "Bros",
@@ -6276,9 +6276,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "OhJVR4Esjzc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bros+I+Owe+You+Nothing"
+    "fallback_url": "https://music.youtube.com/watch?v=OhJVR4Esjzc"
   },
   {
     "artist": "S'Express",
@@ -6288,9 +6288,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "xszfX8D9Ssk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=S%27Express+Theme+from+S-Express"
+    "fallback_url": "https://music.youtube.com/watch?v=xszfX8D9Ssk"
   },
   {
     "artist": "Climie Fisher",
@@ -6300,9 +6300,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "qNIh_S-xJ6c",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Climie+Fisher+Love+Changes+%28Everything%29"
+    "fallback_url": "https://music.youtube.com/watch?v=qNIh_S-xJ6c"
   },
   {
     "artist": "Pet Shop Boys",
@@ -6312,9 +6312,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "uduy2mebnOk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Pet+Shop+Boys+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=uduy2mebnOk"
   },
   {
     "artist": "Erasure",
@@ -6324,9 +6324,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "eDdQYGCBj_I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Erasure+Chains+of+Love"
+    "fallback_url": "https://music.youtube.com/watch?v=eDdQYGCBj_I"
   },
   {
     "artist": "Enya",
@@ -6336,9 +6336,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "YPS-WpeVLyk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Enya+Orinoco+Flow"
+    "fallback_url": "https://music.youtube.com/watch?v=YPS-WpeVLyk"
   },
   {
     "artist": "Phil Collins",
@@ -6348,9 +6348,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "WTAmHkhg_1Y",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Phil+Collins+Two+Hearts"
+    "fallback_url": "https://music.youtube.com/watch?v=WTAmHkhg_1Y"
   },
   {
     "artist": "UB40 & Chrissie Hynde",
@@ -6360,9 +6360,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "_wfrit5gzjQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=UB40+%26+Chrissie+Hynde+Breakfast+in+Bed"
+    "fallback_url": "https://music.youtube.com/watch?v=_wfrit5gzjQ"
   },
   {
     "artist": "Natalie Cole",
@@ -6372,9 +6372,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "Z-MWNv7S6_w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Natalie+Cole+Pink+Cadillac"
+    "fallback_url": "https://music.youtube.com/watch?v=Z-MWNv7S6_w"
   },
   {
     "artist": "Bobby Brown",
@@ -6384,9 +6384,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "wSUn5HD098I",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bobby+Brown+My+Prerogative"
+    "fallback_url": "https://music.youtube.com/watch?v=wSUn5HD098I"
   },
   {
     "artist": "Cheap Trick",
@@ -6396,9 +6396,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "km0uoY9u5yk",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Cheap+Trick+The+Flame"
+    "fallback_url": "https://music.youtube.com/watch?v=km0uoY9u5yk"
   },
   {
     "artist": "The Escape Club",
@@ -6409,9 +6409,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "wqrSYOVdPek",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Escape+Club+Wild%2C+Wild+West"
+    "fallback_url": "https://music.youtube.com/watch?v=wqrSYOVdPek"
   },
   {
     "artist": "The Timelords",
@@ -6422,9 +6422,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "fd7IRVFu_zc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Timelords+Doctorin%27+the+Tardis"
+    "fallback_url": "https://music.youtube.com/watch?v=fd7IRVFu_zc"
   },
   {
     "artist": "Tanita Tikaram",
@@ -6434,9 +6434,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "u8PFVDn7tDg",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tanita+Tikaram+Twist+in+My+Sobriety"
+    "fallback_url": "https://music.youtube.com/watch?v=u8PFVDn7tDg"
   },
   {
     "artist": "Womack & Womack",
@@ -6446,9 +6446,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "N0SNdndn_ts",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Womack+%26+Womack+Teardrops"
+    "fallback_url": "https://music.youtube.com/watch?v=N0SNdndn_ts"
   },
   {
     "artist": "Inner City",
@@ -6458,9 +6458,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "eA8gUN34nlw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Inner+City+Good+Life"
+    "fallback_url": "https://music.youtube.com/watch?v=eA8gUN34nlw"
   },
   {
     "artist": "Steve Winwood",
@@ -6470,9 +6470,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "BSrosM7JuHI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Steve+Winwood+Roll+with+It"
+    "fallback_url": "https://music.youtube.com/watch?v=BSrosM7JuHI"
   },
   {
     "artist": "Def Leppard",
@@ -6482,9 +6482,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "pxRHH5X0nIc",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Def+Leppard+Love+Bites"
+    "fallback_url": "https://music.youtube.com/watch?v=pxRHH5X0nIc"
   },
   {
     "artist": "New Kids on the Block",
@@ -6494,9 +6494,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "3uMGY4tDWaU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=New+Kids+on+the+Block+You+Got+It+%28The+Right+Stuff%29"
+    "fallback_url": "https://music.youtube.com/watch?v=3uMGY4tDWaU"
   },
   {
     "artist": "Edelweiss",
@@ -6507,9 +6507,9 @@
       "one-hit-wonder"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "RCfyklUJWhA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Edelweiss+Bring+Me+Edelweiss"
+    "fallback_url": "https://music.youtube.com/watch?v=RCfyklUJWhA"
   },
   {
     "artist": "Deacon Blue",
@@ -6519,9 +6519,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "jRO_E7SZHGE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Deacon+Blue+Real+Gone+Kid"
+    "fallback_url": "https://music.youtube.com/watch?v=jRO_E7SZHGE"
   },
   {
     "artist": "Madonna",
@@ -6531,9 +6531,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "7MnlGbOs-go",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Express+Yourself"
+    "fallback_url": "https://music.youtube.com/watch?v=7MnlGbOs-go"
   },
   {
     "artist": "Madonna",
@@ -6543,9 +6543,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "5debHn6fqo4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Madonna+Cherish"
+    "fallback_url": "https://music.youtube.com/watch?v=5debHn6fqo4"
   },
   {
     "artist": "Bon Jovi",
@@ -6555,9 +6555,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "fhnfcHSPrfw",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bon+Jovi+I%27ll+Be+There+for+You"
+    "fallback_url": "https://music.youtube.com/watch?v=fhnfcHSPrfw"
   },
   {
     "artist": "Guns N' Roses",
@@ -6567,9 +6567,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "MkoeqtKUUe4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Guns+N%27+Roses+Patience"
+    "fallback_url": "https://music.youtube.com/watch?v=MkoeqtKUUe4"
   },
   {
     "artist": "Fine Young Cannibals",
@@ -6579,9 +6579,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "_DDi3mTIOsE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Fine+Young+Cannibals+Good+Thing"
+    "fallback_url": "https://music.youtube.com/watch?v=_DDi3mTIOsE"
   },
   {
     "artist": "Jason Donovan",
@@ -6591,9 +6591,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "WcStL2TW1l8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Jason+Donovan+Too+Many+Broken+Hearts"
+    "fallback_url": "https://music.youtube.com/watch?v=WcStL2TW1l8"
   },
   {
     "artist": "Sonia",
@@ -6603,9 +6603,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "pjTXz4nhZvQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Sonia+You%27ll+Never+Stop+Me+Loving+You"
+    "fallback_url": "https://music.youtube.com/watch?v=pjTXz4nhZvQ"
   },
   {
     "artist": "Paula Abdul",
@@ -6615,9 +6615,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "NAAVdUlnshA",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paula+Abdul+Forever+Your+Girl"
+    "fallback_url": "https://music.youtube.com/watch?v=NAAVdUlnshA"
   },
   {
     "artist": "Paula Abdul",
@@ -6627,9 +6627,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "9K1dgNcLBYE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Paula+Abdul+Opposites+Attract"
+    "fallback_url": "https://music.youtube.com/watch?v=9K1dgNcLBYE"
   },
   {
     "artist": "Bobby Brown",
@@ -6639,9 +6639,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "muDCggSpqpE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Bobby+Brown+Every+Little+Step"
+    "fallback_url": "https://music.youtube.com/watch?v=muDCggSpqpE"
   },
   {
     "artist": "Milli Vanilli",
@@ -6651,9 +6651,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "vRg1nTUJFo8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Milli+Vanilli+Blame+It+on+the+Rain"
+    "fallback_url": "https://music.youtube.com/watch?v=vRg1nTUJFo8"
   },
   {
     "artist": "Lisa Stansfield",
@@ -6663,9 +6663,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3SxItW8M3UI",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Lisa+Stansfield+All+Around+the+World"
+    "fallback_url": "https://music.youtube.com/watch?v=3SxItW8M3UI"
   },
   {
     "artist": "Tina Turner",
@@ -6675,9 +6675,9 @@
       "late"
     ],
     "difficulty": 1,
-    "video_id": "",
+    "video_id": "IW-JlWCkc9k",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tina+Turner+The+Best"
+    "fallback_url": "https://music.youtube.com/watch?v=IW-JlWCkc9k"
   },
   {
     "artist": "Aerosmith",
@@ -6687,9 +6687,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "ie_642eeNEo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Aerosmith+Janie%27s+Got+a+Gun"
+    "fallback_url": "https://music.youtube.com/watch?v=ie_642eeNEo"
   },
   {
     "artist": "Mötley Crüe",
@@ -6699,9 +6699,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "y5Qkk42iYQE",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=M%C3%B6tley+Cr%C3%BCe+Kickstart+My+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=y5Qkk42iYQE"
   },
   {
     "artist": "Skid Row",
@@ -6711,9 +6711,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "w0sV8GDpJr8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Skid+Row+I+Remember+You"
+    "fallback_url": "https://music.youtube.com/watch?v=w0sV8GDpJr8"
   },
   {
     "artist": "Belinda Carlisle",
@@ -6723,9 +6723,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "h6Zkb8iookM",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Belinda+Carlisle+Leave+a+Light+On"
+    "fallback_url": "https://music.youtube.com/watch?v=h6Zkb8iookM"
   },
   {
     "artist": "The Cure",
@@ -6735,9 +6735,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "xG3suQDLVKs",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+Cure+Lullaby"
+    "fallback_url": "https://music.youtube.com/watch?v=xG3suQDLVKs"
   },
   {
     "artist": "The B-52's",
@@ -6747,9 +6747,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "FuJDNYT3n0w",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=The+B-52%27s+Roam"
+    "fallback_url": "https://music.youtube.com/watch?v=FuJDNYT3n0w"
   },
   {
     "artist": "Tom Petty",
@@ -6759,9 +6759,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "3efKaFVBcMU",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Tom+Petty+I+Won%27t+Back+Down"
+    "fallback_url": "https://music.youtube.com/watch?v=3efKaFVBcMU"
   },
   {
     "artist": "Don Henley",
@@ -6771,9 +6771,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "giZ2tSSojxo",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Don+Henley+The+End+of+the+Innocence"
+    "fallback_url": "https://music.youtube.com/watch?v=giZ2tSSojxo"
   },
   {
     "artist": "Roy Orbison",
@@ -6783,9 +6783,9 @@
       "late"
     ],
     "difficulty": 2,
-    "video_id": "",
+    "video_id": "rZHkeqj-QB8",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Roy+Orbison+You+Got+It"
+    "fallback_url": "https://music.youtube.com/watch?v=rZHkeqj-QB8"
   },
   {
     "artist": "Living in a Box",
@@ -6795,9 +6795,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "IbPzPD1sWn4",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Living+in+a+Box+Room+in+Your+Heart"
+    "fallback_url": "https://music.youtube.com/watch?v=IbPzPD1sWn4"
   },
   {
     "artist": "Neneh Cherry",
@@ -6807,9 +6807,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "jMK1fO6X64Q",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Neneh+Cherry+Manchild"
+    "fallback_url": "https://music.youtube.com/watch?v=jMK1fO6X64Q"
   },
   {
     "artist": "Kate Bush",
@@ -6819,9 +6819,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "YXzLVYMv8fQ",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Kate+Bush+This+Woman%27s+Work"
+    "fallback_url": "https://music.youtube.com/watch?v=YXzLVYMv8fQ"
   },
   {
     "artist": "Queen",
@@ -6831,9 +6831,9 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "UZ2KBZ3LT8o",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Queen+Breakthru"
+    "fallback_url": "https://music.youtube.com/watch?v=UZ2KBZ3LT8o"
   },
   {
     "artist": "Big Fun",
@@ -6843,8 +6843,8 @@
       "late"
     ],
     "difficulty": 3,
-    "video_id": "",
+    "video_id": "1TnvB0adrwY",
     "start_seconds": 45,
-    "fallback_url": "https://music.youtube.com/search?q=Big+Fun+Blame+It+on+the+Boogie"
+    "fallback_url": "https://music.youtube.com/watch?v=1TnvB0adrwY"
   }
 ]
