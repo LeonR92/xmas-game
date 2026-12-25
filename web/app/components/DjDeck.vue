@@ -126,6 +126,7 @@ function play() {
       <p class="flex items-start gap-2 text-danger">
         <UIcon name="i-heroicons-exclamation-triangle" class="mt-0.5 size-5 shrink-0" aria-hidden="true" />
         {{ $t('deck.playerError') }}
+        <span v-if="player.errorCode.value !== null">({{ player.errorCode.value }})</span>
       </p>
       <UButton
         v-if="song?.fallback_url"

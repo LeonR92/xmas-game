@@ -1,0 +1,1220 @@
+[
+  {
+    "artist": "MC Hammer",
+    "title": "U Can't Touch This",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "gDCRrvtY78g",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gDCRrvtY78g"
+  },
+  {
+    "artist": "Vanilla Ice",
+    "title": "Ice Ice Baby",
+    "year": 1990,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "jewmMjnbfzE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=jewmMjnbfzE"
+  },
+  {
+    "artist": "Sinéad O'Connor",
+    "title": "Nothing Compares 2 U",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Ouf9-bOqJVk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ouf9-bOqJVk"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Vogue",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "LaPW_jbwJNA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LaPW_jbwJNA"
+  },
+  {
+    "artist": "Roxette",
+    "title": "It Must Have Been Love",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "dsMZtkmGHaM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=dsMZtkmGHaM"
+  },
+  {
+    "artist": "Deee-Lite",
+    "title": "Groove Is in the Heart",
+    "year": 1990,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "-XlhF7tftP8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-XlhF7tftP8"
+  },
+  {
+    "artist": "Snap!",
+    "title": "The Power",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "fUwf21uaVvw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=fUwf21uaVvw"
+  },
+  {
+    "artist": "Depeche Mode",
+    "title": "Enjoy the Silence",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "ojvldIzbaMo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ojvldIzbaMo"
+  },
+  {
+    "artist": "George Michael",
+    "title": "Freedom! '90",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "ZEULmgsz7-8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ZEULmgsz7-8"
+  },
+  {
+    "artist": "Nirvana",
+    "title": "Smells Like Teen Spirit",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "ljUtuoFt-8c",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ljUtuoFt-8c"
+  },
+  {
+    "artist": "R.E.M.",
+    "title": "Losing My Religion",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Efa6BAWPm9o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Efa6BAWPm9o"
+  },
+  {
+    "artist": "Bryan Adams",
+    "title": "(Everything I Do) I Do It for You",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "qTT1wlXOIiA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=qTT1wlXOIiA"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Black or White",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "oBFSc75QNxo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=oBFSc75QNxo"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Enter Sandman",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "CHIWNDAwTqQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=CHIWNDAwTqQ"
+  },
+  {
+    "artist": "Right Said Fred",
+    "title": "I'm Too Sexy",
+    "year": 1991,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "NzPyTrvrtD4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=NzPyTrvrtD4"
+  },
+  {
+    "artist": "Scorpions",
+    "title": "Wind of Change",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "Ukh1zoiV304",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ukh1zoiV304"
+  },
+  {
+    "artist": "EMF",
+    "title": "Unbelievable",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "XQxSM5AVO9o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=XQxSM5AVO9o"
+  },
+  {
+    "artist": "Red Hot Chili Peppers",
+    "title": "Under the Bridge",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "4UnU3r0M3zg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=4UnU3r0M3zg"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "I Will Always Love You",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "m4QZL7whs10",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=m4QZL7whs10"
+  },
+  {
+    "artist": "Snow",
+    "title": "Informer",
+    "year": 1992,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "2uds84hLuAk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=2uds84hLuAk"
+  },
+  {
+    "artist": "House of Pain",
+    "title": "Jump Around",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "G8hrXmfzhBo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=G8hrXmfzhBo"
+  },
+  {
+    "artist": "Billy Ray Cyrus",
+    "title": "Achy Breaky Heart",
+    "year": 1992,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "tgbYAdmb8WM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=tgbYAdmb8WM"
+  },
+  {
+    "artist": "Guns N' Roses",
+    "title": "November Rain",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "y6lfK3bH4z8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=y6lfK3bH4z8"
+  },
+  {
+    "artist": "Sir Mix-a-Lot",
+    "title": "Baby Got Back",
+    "year": 1992,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "-TsEFYY95mE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-TsEFYY95mE"
+  },
+  {
+    "artist": "Kris Kross",
+    "title": "Jump",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "MS9qGfK3Z30",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=MS9qGfK3Z30"
+  },
+  {
+    "artist": "The Cure",
+    "title": "Friday I'm in Love",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "_1RYVmLFaK8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=_1RYVmLFaK8"
+  },
+  {
+    "artist": "Dr. Alban",
+    "title": "It's My Life",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "aBJZsHDJvf0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=aBJZsHDJvf0"
+  },
+  {
+    "artist": "2 Unlimited",
+    "title": "No Limit",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "HMTCw8CtX0E",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=HMTCw8CtX0E"
+  },
+  {
+    "artist": "Haddaway",
+    "title": "What Is Love",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "dEOmR6b0IqM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=dEOmR6b0IqM"
+  },
+  {
+    "artist": "4 Non Blondes",
+    "title": "What's Up?",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "B6GdsRIbTSk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=B6GdsRIbTSk"
+  },
+  {
+    "artist": "Radiohead",
+    "title": "Creep",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "9RfVp-GhKfs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9RfVp-GhKfs"
+  },
+  {
+    "artist": "Ace of Base",
+    "title": "All That She Wants",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "FpkawF5GWMI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=FpkawF5GWMI"
+  },
+  {
+    "artist": "UB40",
+    "title": "Can't Help Falling in Love",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "2mDZNAIVKns",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=2mDZNAIVKns"
+  },
+  {
+    "artist": "Culture Beat",
+    "title": "Mr. Vain",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "V3qUoiwr5kQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=V3qUoiwr5kQ"
+  },
+  {
+    "artist": "Spin Doctors",
+    "title": "Two Princes",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 3,
+    "video_id": "rGBEiPsPiHw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=rGBEiPsPiHw"
+  },
+  {
+    "artist": "Oasis",
+    "title": "Live Forever",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "1HqpFoHv6qg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=1HqpFoHv6qg"
+  },
+  {
+    "artist": "Coolio",
+    "title": "Fantastic Voyage",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "2tuDuxIYeTc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=2tuDuxIYeTc"
+  },
+  {
+    "artist": "Ace of Base",
+    "title": "The Sign",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Cmzbffrk65U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Cmzbffrk65U"
+  },
+  {
+    "artist": "The Cranberries",
+    "title": "Zombie",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "R5SwRvAbpe8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=R5SwRvAbpe8"
+  },
+  {
+    "artist": "Rednex",
+    "title": "Cotton Eye Joe",
+    "year": 1994,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "mOYZaiDZ7BM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=mOYZaiDZ7BM"
+  },
+  {
+    "artist": "All-4-One",
+    "title": "I Swear",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "CA-aneBpSEQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=CA-aneBpSEQ"
+  },
+  {
+    "artist": "Green Day",
+    "title": "Basket Case",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "gS86jipcKzw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gS86jipcKzw"
+  },
+  {
+    "artist": "Sheryl Crow",
+    "title": "All I Wanna Do",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "7OwfGDbJ7wQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=7OwfGDbJ7wQ"
+  },
+  {
+    "artist": "TLC",
+    "title": "Creep",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "-jv1YB1iNnQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-jv1YB1iNnQ"
+  },
+  {
+    "artist": "Corona",
+    "title": "The Rhythm of the Night",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "LL8zTK1Ffu0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LL8zTK1Ffu0"
+  },
+  {
+    "artist": "Coolio",
+    "title": "Gangsta's Paradise",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "-5qqrMu_AZc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-5qqrMu_AZc"
+  },
+  {
+    "artist": "Oasis",
+    "title": "Wonderwall",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "hpSrLjc5SMs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=hpSrLjc5SMs"
+  },
+  {
+    "artist": "Alanis Morissette",
+    "title": "Ironic",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "Adu-EfJbuBs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Adu-EfJbuBs"
+  },
+  {
+    "artist": "Los del Río",
+    "title": "Macarena",
+    "year": 1993,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "Z7EsuR5I8SE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Z7EsuR5I8SE"
+  },
+  {
+    "artist": "Scatman John",
+    "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+    "year": 1994,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "VnULE-d14TA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=VnULE-d14TA"
+  },
+  {
+    "artist": "Pulp",
+    "title": "Common People",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "lkpLbEM06qE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lkpLbEM06qE"
+  },
+  {
+    "artist": "TLC",
+    "title": "Waterfalls",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "A_iTphwVNYs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=A_iTphwVNYs"
+  },
+  {
+    "artist": "Seal",
+    "title": "Kiss from a Rose",
+    "year": 1994,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "vx-Lzo9NxAQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=vx-Lzo9NxAQ"
+  },
+  {
+    "artist": "Take That",
+    "title": "Back for Good",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "kOrZNbYhtiI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=kOrZNbYhtiI"
+  },
+  {
+    "artist": "Joan Osborne",
+    "title": "One of Us",
+    "year": 1995,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "gbuq-vzrMTY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gbuq-vzrMTY"
+  },
+  {
+    "artist": "La Bouche",
+    "title": "Be My Lover",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "P3MtiifXp9k",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=P3MtiifXp9k"
+  },
+  {
+    "artist": "Spice Girls",
+    "title": "Wannabe",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "tscL_I2v7pU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=tscL_I2v7pU"
+  },
+  {
+    "artist": "Fugees",
+    "title": "Killing Me Softly with His Song",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "H-RBJNqdnoM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=H-RBJNqdnoM"
+  },
+  {
+    "artist": "Backstreet Boys",
+    "title": "Quit Playing Games (With My Heart)",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "KJzeFRAbcy8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=KJzeFRAbcy8"
+  },
+  {
+    "artist": "No Doubt",
+    "title": "Don't Speak",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "Q7uiJcxIsK4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Q7uiJcxIsK4"
+  },
+  {
+    "artist": "Robert Miles",
+    "title": "Children",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "DMJgiky90pE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=DMJgiky90pE"
+  },
+  {
+    "artist": "The Prodigy",
+    "title": "Firestarter",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "Hb9hvRSEel8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Hb9hvRSEel8"
+  },
+  {
+    "artist": "Toni Braxton",
+    "title": "Un-Break My Heart",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "O596XpES1rI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=O596XpES1rI"
+  },
+  {
+    "artist": "The Cardigans",
+    "title": "Lovefool",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "c0fHs7THj4k",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=c0fHs7THj4k"
+  },
+  {
+    "artist": "2Pac",
+    "title": "California Love",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "LRt6TdSvHag",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LRt6TdSvHag"
+  },
+  {
+    "artist": "Aqua",
+    "title": "Barbie Girl",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "za3gK5IqW1w",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=za3gK5IqW1w"
+  },
+  {
+    "artist": "Hanson",
+    "title": "MMMBop",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "S3Oyipl36YQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=S3Oyipl36YQ"
+  },
+  {
+    "artist": "Chumbawamba",
+    "title": "Tubthumping",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "yW5oTzftgjY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=yW5oTzftgjY"
+  },
+  {
+    "artist": "The Verve",
+    "title": "Bitter Sweet Symphony",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "_UWOHofs0kA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=_UWOHofs0kA"
+  },
+  {
+    "artist": "Will Smith",
+    "title": "Men in Black",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "fzMXRGroHGk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=fzMXRGroHGk"
+  },
+  {
+    "artist": "Natalie Imbruglia",
+    "title": "Torn",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "dGJfoztZhuQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=dGJfoztZhuQ"
+  },
+  {
+    "artist": "Celine Dion",
+    "title": "My Heart Will Go On",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "Siz-xBfIqpg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Siz-xBfIqpg"
+  },
+  {
+    "artist": "Blur",
+    "title": "Song 2",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "SQrKCytWbj8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=SQrKCytWbj8"
+  },
+  {
+    "artist": "Third Eye Blind",
+    "title": "Semi-Charmed Life",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "gjdLAsnR_Ws",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gjdLAsnR_Ws"
+  },
+  {
+    "artist": "Daft Punk",
+    "title": "Around the World",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "Jb6gcoR266U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Jb6gcoR266U"
+  },
+  {
+    "artist": "Robbie Williams",
+    "title": "Angels",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "ezvBR_jakk0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ezvBR_jakk0"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "...Baby One More Time",
+    "year": 1998,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "91Niv2q4gvc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=91Niv2q4gvc"
+  },
+  {
+    "artist": "Cher",
+    "title": "Believe",
+    "year": 1998,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "oOGxKLUMbbc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=oOGxKLUMbbc"
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "I Don't Want to Miss a Thing",
+    "year": 1998,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "GLFp_C0Zi3M",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=GLFp_C0Zi3M"
+  },
+  {
+    "artist": "Goo Goo Dolls",
+    "title": "Iris",
+    "year": 1998,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "Dy_eP-mqWow",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Dy_eP-mqWow"
+  },
+  {
+    "artist": "Lou Bega",
+    "title": "Mambo No. 5",
+    "year": 1999,
+    "tags": [
+      "late",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "RUBvqz3ozv8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=RUBvqz3ozv8"
+  },
+  {
+    "artist": "The Offspring",
+    "title": "Pretty Fly (for a White Guy)",
+    "year": 1998,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "BepGmpLT9HA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=BepGmpLT9HA"
+  },
+  {
+    "artist": "New Radicals",
+    "title": "You Get What You Give",
+    "year": 1998,
+    "tags": [
+      "late",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "j91RZ01PZwA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=j91RZ01PZwA"
+  },
+  {
+    "artist": "Lauryn Hill",
+    "title": "Doo Wop (That Thing)",
+    "year": 1998,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "2yu0O7_PPpM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=2yu0O7_PPpM"
+  },
+  {
+    "artist": "Eiffel 65",
+    "title": "Blue (Da Ba Dee)",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "kyzIQKuSqBs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=kyzIQKuSqBs"
+  },
+  {
+    "artist": "Backstreet Boys",
+    "title": "I Want It That Way",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "LwkrXybZ1uo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LwkrXybZ1uo"
+  },
+  {
+    "artist": "Smash Mouth",
+    "title": "All Star",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "8ay_BkRuv-o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=8ay_BkRuv-o"
+  },
+  {
+    "artist": "Santana",
+    "title": "Smooth",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "mom2TLs3Fi0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=mom2TLs3Fi0"
+  },
+  {
+    "artist": "TLC",
+    "title": "No Scrubs",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "q3MkrF5fPew",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=q3MkrF5fPew"
+  },
+  {
+    "artist": "Ricky Martin",
+    "title": "Livin' la Vida Loca",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "98B9ZHOlk2E",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=98B9ZHOlk2E"
+  },
+  {
+    "artist": "Christina Aguilera",
+    "title": "Genie in a Bottle",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "yz4me7Vwr1w",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=yz4me7Vwr1w"
+  },
+  {
+    "artist": "Vengaboys",
+    "title": "Boom, Boom, Boom, Boom!!",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "gM65SDMiXBE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gM65SDMiXBE"
+  },
+  {
+    "artist": "Destiny's Child",
+    "title": "Say My Name",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "KzMw3Pp0aqg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=KzMw3Pp0aqg"
+  },
+  {
+    "artist": "Blink-182",
+    "title": "All the Small Things",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "5_PBNZXlzp0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=5_PBNZXlzp0"
+  },
+  {
+    "artist": "Mariah Carey",
+    "title": "All I Want for Christmas Is You",
+    "year": 1994,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "fRyhqobl0sk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=fRyhqobl0sk"
+  },
+  {
+    "artist": "East 17",
+    "title": "Stay Another Day",
+    "year": 1994,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "1r747dvWc0o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=1r747dvWc0o"
+  },
+  {
+    "artist": "NSYNC",
+    "title": "Merry Christmas, Happy Holidays",
+    "year": 1998,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "lH-N1ZauGHc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lH-N1ZauGHc"
+  },
+  {
+    "artist": "Boyz II Men",
+    "title": "Let It Snow",
+    "year": 1993,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "diwjhMcazoE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=diwjhMcazoE"
+  },
+  {
+    "artist": "Spice Girls",
+    "title": "Christmas Wrapping",
+    "year": 1998,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "lmI7hPBfm30",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lmI7hPBfm30"
+  },
+  {
+    "artist": "Cliff Richard",
+    "title": "Saviour's Day",
+    "year": 1990,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "12XodDfsXxw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=12XodDfsXxw"
+  }
+]

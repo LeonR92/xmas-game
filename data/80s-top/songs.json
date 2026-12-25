@@ -1,0 +1,1215 @@
+[
+  {
+    "artist": "Blondie",
+    "title": "Call Me",
+    "year": 1980,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "tykf2xYPNdc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=tykf2xYPNdc"
+  },
+  {
+    "artist": "AC/DC",
+    "title": "Back in Black",
+    "year": 1980,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "9vWNauaZAgg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9vWNauaZAgg"
+  },
+  {
+    "artist": "Jona Lewie",
+    "title": "Stop the Cavalry",
+    "year": 1980,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 3,
+    "video_id": "jnc8166dPeY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=jnc8166dPeY"
+  },
+  {
+    "artist": "Soft Cell",
+    "title": "Tainted Love",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "l9AfVtrPnuw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=l9AfVtrPnuw"
+  },
+  {
+    "artist": "The Human League",
+    "title": "Don't You Want Me",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "6EhG9giKZvo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=6EhG9giKZvo"
+  },
+  {
+    "artist": "Journey",
+    "title": "Don't Stop Believin'",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "sXcyiA38z9I",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=sXcyiA38z9I"
+  },
+  {
+    "artist": "Queen & David Bowie",
+    "title": "Under Pressure",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "BaxnrepwXck",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=BaxnrepwXck"
+  },
+  {
+    "artist": "Joan Jett & the Blackhearts",
+    "title": "I Love Rock 'n' Roll",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "8-hM3bTmV48",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=8-hM3bTmV48"
+  },
+  {
+    "artist": "Kim Wilde",
+    "title": "Kids in America",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "TVY4-N1xZeA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=TVY4-N1xZeA"
+  },
+  {
+    "artist": "Men at Work",
+    "title": "Down Under",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "hfmxO-HQ5rU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=hfmxO-HQ5rU"
+  },
+  {
+    "artist": "The Waitresses",
+    "title": "Christmas Wrapping",
+    "year": 1981,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 3,
+    "video_id": "0BIBvul7_jg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=0BIBvul7_jg"
+  },
+  {
+    "artist": "Survivor",
+    "title": "Eye of the Tiger",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "S-LO6dctBms",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=S-LO6dctBms"
+  },
+  {
+    "artist": "The Clash",
+    "title": "Should I Stay or Should I Go",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "wjZMcWaniA4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=wjZMcWaniA4"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Billie Jean",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Kr4EQDVETuA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Kr4EQDVETuA"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Beat It",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "WlTlUseVt7E",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=WlTlUseVt7E"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Thriller",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Z85lxckrtzg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Z85lxckrtzg"
+  },
+  {
+    "artist": "The Police",
+    "title": "Every Breath You Take",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "-SaUrDhp034",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-SaUrDhp034"
+  },
+  {
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made of This)",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "ozSe_W2C86g",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ozSe_W2C86g"
+  },
+  {
+    "artist": "Irene Cara",
+    "title": "Flashdance... What a Feeling",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "nWJr-AIV9YE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=nWJr-AIV9YE"
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Let's Dance",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "gHlwJvPv9C0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gHlwJvPv9C0"
+  },
+  {
+    "artist": "Cyndi Lauper",
+    "title": "Girls Just Want to Have Fun",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "gvLMhpzYic0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gvLMhpzYic0"
+  },
+  {
+    "artist": "Culture Club",
+    "title": "Karma Chameleon",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "h5WA79F4UCs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=h5WA79F4UCs"
+  },
+  {
+    "artist": "Spandau Ballet",
+    "title": "True",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "Fvqe9_v2WC0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Fvqe9_v2WC0"
+  },
+  {
+    "artist": "Spandau Ballet",
+    "title": "Gold",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "3VYgLmHIbls",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=3VYgLmHIbls"
+  },
+  {
+    "artist": "Lionel Richie",
+    "title": "All Night Long (All Night)",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "5sBGUyUnqwM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=5sBGUyUnqwM"
+  },
+  {
+    "artist": "Billy Joel",
+    "title": "Uptown Girl",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "H6M0EulApMM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=H6M0EulApMM"
+  },
+  {
+    "artist": "Elton John",
+    "title": "I'm Still Standing",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Ye9hGotPPVk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ye9hGotPPVk"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Holiday",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "uGdMBRZDEAY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=uGdMBRZDEAY"
+  },
+  {
+    "artist": "Frankie Goes to Hollywood",
+    "title": "Relax",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "AKBbMlp0nEA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=AKBbMlp0nEA"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Wake Me Up Before You Go-Go",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "R14lGgHgVJM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=R14lGgHgVJM"
+  },
+  {
+    "artist": "Wham!",
+    "title": "Last Christmas",
+    "year": 1984,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "cNag6odKosY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=cNag6odKosY"
+  },
+  {
+    "artist": "Band Aid",
+    "title": "Do They Know It's Christmas?",
+    "year": 1984,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "DM4pJh9ECuU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=DM4pJh9ECuU"
+  },
+  {
+    "artist": "Prince",
+    "title": "Purple Rain",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "d0lLDyknUjw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=d0lLDyknUjw"
+  },
+  {
+    "artist": "Van Halen",
+    "title": "Jump",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "bX9RMdcFQAw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=bX9RMdcFQAw"
+  },
+  {
+    "artist": "Kenny Loggins",
+    "title": "Footloose",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "cZci6M4e0WE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=cZci6M4e0WE"
+  },
+  {
+    "artist": "Ray Parker Jr.",
+    "title": "Ghostbusters",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "TaV1r341wYk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=TaV1r341wYk"
+  },
+  {
+    "artist": "Cyndi Lauper",
+    "title": "Time After Time",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "7wBgcalM4c4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=7wBgcalM4c4"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Like a Virgin",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "j5Y3u2D8kxg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=j5Y3u2D8kxg"
+  },
+  {
+    "artist": "Tina Turner",
+    "title": "What's Love Got to Do with It",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "qsfeg7k34c0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=qsfeg7k34c0"
+  },
+  {
+    "artist": "Stevie Wonder",
+    "title": "I Just Called to Say I Love You",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "djHiBp5oRnY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=djHiBp5oRnY"
+  },
+  {
+    "artist": "Lionel Richie",
+    "title": "Hello",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "zjbrkbgKH58",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=zjbrkbgKH58"
+  },
+  {
+    "artist": "Alphaville",
+    "title": "Forever Young",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "9OUurVdRGsc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9OUurVdRGsc"
+  },
+  {
+    "artist": "Queen",
+    "title": "Radio Ga Ga",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "g9L-hOwKcHQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=g9L-hOwKcHQ"
+  },
+  {
+    "artist": "Queen",
+    "title": "I Want to Break Free",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "jAJOtR8IJZs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=jAJOtR8IJZs"
+  },
+  {
+    "artist": "Foreigner",
+    "title": "I Want to Know What Love Is",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "ODEqJPipw6U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ODEqJPipw6U"
+  },
+  {
+    "artist": "George Michael",
+    "title": "Careless Whisper",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "_u0zg4p9cV4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=_u0zg4p9cV4"
+  },
+  {
+    "artist": "Tears for Fears",
+    "title": "Shout",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "hMSnIFbglNY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=hMSnIFbglNY"
+  },
+  {
+    "artist": "Bonnie Tyler",
+    "title": "Holding Out for a Hero",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "lLFL4hyXV4U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lLFL4hyXV4U"
+  },
+  {
+    "artist": "Dead or Alive",
+    "title": "You Spin Me Round (Like a Record)",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "BUYLdVeny5g",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=BUYLdVeny5g"
+  },
+  {
+    "artist": "Tears for Fears",
+    "title": "Everybody Wants to Rule the World",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "U4zA0xnBEJU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=U4zA0xnBEJU"
+  },
+  {
+    "artist": "Simple Minds",
+    "title": "Don't You (Forget About Me)",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "IL5TvxJqRBU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=IL5TvxJqRBU"
+  },
+  {
+    "artist": "Dire Straits",
+    "title": "Walk of Life",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "21bm9uJYuRo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=21bm9uJYuRo"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Material Girl",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "IlPCW6nLheM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=IlPCW6nLheM"
+  },
+  {
+    "artist": "Kate Bush",
+    "title": "Running Up That Hill",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "D1Fw6CbGAX4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=D1Fw6CbGAX4"
+  },
+  {
+    "artist": "Pet Shop Boys",
+    "title": "West End Girls",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "RVz4MMxq7Es",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=RVz4MMxq7Es"
+  },
+  {
+    "artist": "Shakin' Stevens",
+    "title": "Merry Christmas Everyone",
+    "year": 1985,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "ectgjkpq6As",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ectgjkpq6As"
+  },
+  {
+    "artist": "Berlin",
+    "title": "Take My Breath Away",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "_T7Mb3hj1Ls",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=_T7Mb3hj1Ls"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "Livin' on a Prayer",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "YBdyc1WDlBQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=YBdyc1WDlBQ"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "You Give Love a Bad Name",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "Aqc3VTpz9HQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Aqc3VTpz9HQ"
+  },
+  {
+    "artist": "Peter Gabriel",
+    "title": "Sledgehammer",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "TsfbVuCEd4E",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=TsfbVuCEd4E"
+  },
+  {
+    "artist": "The Bangles",
+    "title": "Manic Monday",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "rHQrSx9LRN8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=rHQrSx9LRN8"
+  },
+  {
+    "artist": "Chris de Burgh",
+    "title": "The Lady in Red",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "9HMDUtirtJM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9HMDUtirtJM"
+  },
+  {
+    "artist": "Robert Palmer",
+    "title": "Addicted to Love",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "1-BBI9cZw_U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=1-BBI9cZw_U"
+  },
+  {
+    "artist": "Kenny Loggins",
+    "title": "Danger Zone",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "7PWsIld-QoU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=7PWsIld-QoU"
+  },
+  {
+    "artist": "Paul Simon",
+    "title": "You Can Call Me Al",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "eoNy9UM0leU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=eoNy9UM0leU"
+  },
+  {
+    "artist": "Chris Rea",
+    "title": "Driving Home for Christmas",
+    "year": 1986,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "LVKB5Q8UAUk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LVKB5Q8UAUk"
+  },
+  {
+    "artist": "Rick Astley",
+    "title": "Never Gonna Give You Up",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "lYBUbBu4W08",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lYBUbBu4W08"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody (Who Loves Me)",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "6xzN8Nt0Pok",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=6xzN8Nt0Pok"
+  },
+  {
+    "artist": "Bill Medley & Jennifer Warnes",
+    "title": "(I've Had) The Time of My Life",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "6eyCDj1s4NI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=6eyCDj1s4NI"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Bad",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "-DlMoJ2V6uk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-DlMoJ2V6uk"
+  },
+  {
+    "artist": "Guns N' Roses",
+    "title": "Sweet Child o' Mine",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "oMfMUfgjiLg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=oMfMUfgjiLg"
+  },
+  {
+    "artist": "Def Leppard",
+    "title": "Pour Some Sugar on Me",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "Rqs4cMyMLnY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Rqs4cMyMLnY"
+  },
+  {
+    "artist": "Starship",
+    "title": "Nothing's Gonna Stop Us Now",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "SZ_I0KZvezw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=SZ_I0KZvezw"
+  },
+  {
+    "artist": "George Michael",
+    "title": "Faith",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "N61LHFFfiik",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=N61LHFFfiik"
+  },
+  {
+    "artist": "Belinda Carlisle",
+    "title": "Heaven Is a Place on Earth",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "8Va1IendJsA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=8Va1IendJsA"
+  },
+  {
+    "artist": "The Pogues",
+    "title": "Fairytale of New York",
+    "year": 1987,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "YBM156DuxvA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=YBM156DuxvA"
+  },
+  {
+    "artist": "Mel & Kim",
+    "title": "Rockin' Around the Christmas Tree",
+    "year": 1987,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 3,
+    "video_id": "Ec3WbRP_ysQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ec3WbRP_ysQ"
+  },
+  {
+    "artist": "Tracy Chapman",
+    "title": "Fast Car",
+    "year": 1988,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "IJ8i49EqgYI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=IJ8i49EqgYI"
+  },
+  {
+    "artist": "Roxette",
+    "title": "Listen to Your Heart",
+    "year": 1988,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "0j0H482NPJI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=0j0H482NPJI"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Man in the Mirror",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "Z9NYDgbKsBE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Z9NYDgbKsBE"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Smooth Criminal",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "XzNWRmqibNE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=XzNWRmqibNE"
+  },
+  {
+    "artist": "Cliff Richard",
+    "title": "Mistletoe and Wine",
+    "year": 1988,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "L9HtT-jShi0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=L9HtT-jShi0"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Like a Prayer",
+    "year": 1989,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "ilottRbDnGY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ilottRbDnGY"
+  },
+  {
+    "artist": "Roxette",
+    "title": "The Look",
+    "year": 1988,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "SV_AFU9SADI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=SV_AFU9SADI"
+  },
+  {
+    "artist": "Billy Joel",
+    "title": "We Didn't Start the Fire",
+    "year": 1989,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "55q6jrfBDdk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=55q6jrfBDdk"
+  },
+  {
+    "artist": "Tom Petty",
+    "title": "Free Fallin'",
+    "year": 1989,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "PIuAFrLeXfY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=PIuAFrLeXfY"
+  },
+  {
+    "artist": "ABBA",
+    "title": "The Winner Takes It All",
+    "year": 1980,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "WbnG3eAGb6Y",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=WbnG3eAGb6Y"
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Start Me Up",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "QShYXdiZ75A",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=QShYXdiZ75A"
+  },
+  {
+    "artist": "Rick James",
+    "title": "Super Freak",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "wnKc4zi0MLA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=wnKc4zi0MLA"
+  },
+  {
+    "artist": "Paul McCartney & Stevie Wonder",
+    "title": "Ebony and Ivory",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "r4mlhcFKzXQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=r4mlhcFKzXQ"
+  },
+  {
+    "artist": "Prince",
+    "title": "1999",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "weUhBGA8mxo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=weUhBGA8mxo"
+  },
+  {
+    "artist": "Michael Sembello",
+    "title": "Maniac",
+    "year": 1983,
+    "tags": [
+      "early",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "mSxLn4ZI-1o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=mSxLn4ZI-1o"
+  },
+  {
+    "artist": "Frankie Goes to Hollywood",
+    "title": "The Power of Love",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "3-APuH5b46M",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=3-APuH5b46M"
+  },
+  {
+    "artist": "Queen",
+    "title": "Thank God It's Christmas",
+    "year": 1984,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 3,
+    "video_id": "EmKFK4xCxiU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=EmKFK4xCxiU"
+  },
+  {
+    "artist": "Harold Faltermeyer",
+    "title": "Axel F",
+    "year": 1984,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "o_Z1y4a353Y",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=o_Z1y4a353Y"
+  },
+  {
+    "artist": "Katrina and the Waves",
+    "title": "Walking on Sunshine",
+    "year": 1985,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "hcCNcxx8N1w",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=hcCNcxx8N1w"
+  },
+  {
+    "artist": "Beastie Boys",
+    "title": "(You Gotta) Fight for Your Right (To Party!)",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "pYoN9OraOWM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=pYoN9OraOWM"
+  },
+  {
+    "artist": "The Proclaimers",
+    "title": "I'm Gonna Be (500 Miles)",
+    "year": 1988,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "aJ9usrpAPao",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=aJ9usrpAPao"
+  },
+  {
+    "artist": "INXS",
+    "title": "Never Tear Us Apart",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 2,
+    "video_id": "MS3uiQ1-Nq4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=MS3uiQ1-Nq4"
+  },
+  {
+    "artist": "Tina Turner",
+    "title": "The Best",
+    "year": 1989,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "IW-JlWCkc9k",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=IW-JlWCkc9k"
+  }
+]
