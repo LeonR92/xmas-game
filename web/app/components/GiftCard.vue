@@ -8,26 +8,26 @@ const steps = RULES.sleighBoost
 </script>
 
 <template>
-  <section v-if="card" data-testid="gift-card" class="flex flex-col items-center gap-2 text-center [perspective:900px]">
+  <section v-if="card" data-testid="gift-card" class="flex flex-col items-center gap-3 text-center [perspective:900px]">
     <p class="text-sm text-ink-muted">{{ $t('gift.intro', { name: g.guesser.value?.name ?? '' }) }}</p>
     <div
-      class="card-face flex w-full items-center gap-3 rounded-2xl border-2 border-secondary bg-surface p-3 text-left"
+      class="card-face flex w-full items-center gap-4 rounded-2xl border-2 border-secondary bg-surface p-4 text-left"
       :class="reduced ? '' : 'animate-flip'"
     >
       <PresentArt class="size-14 shrink-0" />
       <div class="min-w-0">
         <h2 data-testid="gift-title" class="text-2xl text-secondary">{{ $t(`gift.cards.${card}.title`) }}</h2>
-        <p class="text-sm">{{ $t(`gift.cards.${card}.description`, { steps }) }}</p>
+        <p class="text-sm text-ink-muted">{{ $t(`gift.cards.${card}.description`, { steps }) }}</p>
       </div>
     </div>
     <UButton
       v-if="g.can('continue')"
       data-testid="continue-button"
-      size="lg"
+      size="xl"
       color="secondary"
       icon="i-heroicons-arrow-right"
       trailing
-      class="min-h-12"
+      class="min-h-12 w-full justify-center"
       :loading="g.pending.value"
       :disabled="g.pending.value"
       :label="$t('game.continue')"

@@ -29,7 +29,7 @@ function scoring() {
     <UButton
       data-testid="rules-button"
       color="neutral"
-      variant="outline"
+      variant="ghost"
       size="lg"
       icon="i-heroicons-book-open"
       class="min-h-11 min-w-11 justify-center"

@@ -14,12 +14,12 @@ const help = computed(() => (category.value === 'christmas_bonus' ? 'christmas_b
   <div v-if="category && style" class="flex flex-wrap items-center gap-3">
     <div class="min-w-0 flex-1 basis-32">
       <p class="flex flex-wrap items-baseline gap-x-2">
-        <span data-testid="category-badge" class="inline-flex items-center gap-1 text-xl font-bold" :class="style.text">
-          <UIcon :name="style.icon" class="size-6 shrink-0" aria-hidden="true" />
+        <span data-testid="category-badge" class="inline-flex items-center gap-1.5 text-base font-bold" :class="style.text">
+          <UIcon :name="style.icon" class="size-5 shrink-0" aria-hidden="true" />
           <span>{{ $t(`categories.${category}`) }}</span>
         </span>
       </p>
-      <p class="text-sm text-ink">{{ $t(`categoryHelp.${help}`, { steps: formatNumber(RULES.christmasExtra) }) }}</p>
+      <p class="text-sm text-ink-muted">{{ $t(`categoryHelp.${help}`, { steps: formatNumber(RULES.christmasExtra) }) }}</p>
     </div>
   </div>
 </template>

@@ -110,7 +110,7 @@ async def test_pick_chooses_only_unused_good_or_unreviewed_songs(
     picked: list[str] = []
     async with sessions() as session:
         while True:
-            song = await songs_service.pick_song(session, rng, used, christmas=False)
+            song = await songs_service.pick_song(session, rng, used, now=0.0, christmas=False)
             if song is None:
                 break
             used.add(song.id)
@@ -127,7 +127,7 @@ async def test_pick_christmas_prefers_christmas_songs(
         await songs_service.load_seed(session, songs_file)
         for seed in range(10):
             song = await songs_service.pick_song(
-                session, random.Random(seed), set(), christmas=True
+                session, random.Random(seed), set(), now=0.0, christmas=True
             )
             assert song is not None
             assert "christmas" in song.tags

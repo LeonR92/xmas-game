@@ -13,16 +13,16 @@ function close() {
 </script>
 
 <template>
-  <header class="relative z-10 px-4 pt-3" @keydown.esc="open && close()">
-    <div class="mx-auto flex w-full max-w-xl items-center justify-between gap-3">
-      <p data-testid="app-title" class="font-display text-2xl text-secondary">{{ $t('app.title') }}</p>
-      <div class="flex shrink-0 items-center gap-2">
+  <header class="relative z-10 pt-3" @keydown.esc="open && close()">
+    <div class="mx-auto flex w-full max-w-xl items-center justify-between gap-3 px-4">
+      <p data-testid="app-title" class="font-display text-lg text-ink-muted">{{ $t('app.title') }}</p>
+      <div class="-me-2.5 flex shrink-0 items-center">
         <RulesDialog />
         <UButton
           ref="button"
           data-testid="settings-button"
           color="neutral"
-          variant="outline"
+          variant="ghost"
           size="lg"
           icon="i-heroicons-cog-6-tooth"
           class="min-h-11 min-w-11 justify-center"
@@ -35,7 +35,7 @@ function close() {
         </UButton>
       </div>
     </div>
-    <div v-if="open" class="mx-auto mt-3 max-w-xl">
+    <div v-if="open" class="mx-auto mt-3 max-w-xl px-4">
       <SettingsPanel />
     </div>
   </header>

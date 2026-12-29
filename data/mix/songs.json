@@ -6058,5 +6058,1580 @@
     "video_id": "O565VNcMCg8",
     "start_seconds": 45,
     "fallback_url": "https://music.youtube.com/watch?v=O565VNcMCg8"
+  },
+  {
+    "artist": "Toto",
+    "title": "Africa",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "QAo_Ycocl1E",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=QAo_Ycocl1E"
+  },
+  {
+    "artist": "a-ha",
+    "title": "Take On Me",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "HzdD8kbDzZA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=HzdD8kbDzZA"
+  },
+  {
+    "artist": "Europe",
+    "title": "The Final Countdown",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "NNiTxUEnmKI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=NNiTxUEnmKI"
+  },
+  {
+    "artist": "Modern Talking",
+    "title": "You're My Heart, You're My Soul",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "VR0_hgiDCk0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=VR0_hgiDCk0"
+  },
+  {
+    "artist": "Opus",
+    "title": "Live Is Life",
+    "year": 1985,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "HJs7vyuXlu4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=HJs7vyuXlu4"
+  },
+  {
+    "artist": "Bonnie Tyler",
+    "title": "Total Eclipse of the Heart",
+    "year": 1983,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "fSeFxzeo5Ts",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=fSeFxzeo5Ts"
+  },
+  {
+    "artist": "Alphaville",
+    "title": "Big in Japan",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "WlKhxulA4O8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=WlKhxulA4O8"
+  },
+  {
+    "artist": "Baltimora",
+    "title": "Tarzan Boy",
+    "year": 1984,
+    "tags": [
+      "mid",
+      "one-hit-wonder"
+    ],
+    "difficulty": 2,
+    "video_id": "2-vdCfNr9Ks",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=2-vdCfNr9Ks"
+  },
+  {
+    "artist": "Laura Branigan",
+    "title": "Self Control",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 2,
+    "video_id": "Ucmo6hDZRSY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ucmo6hDZRSY"
+  },
+  {
+    "artist": "Limahl",
+    "title": "The NeverEnding Story",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "ga3UApsOjZk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ga3UApsOjZk"
+  },
+  {
+    "artist": "Sandra",
+    "title": "(I'll Never Be) Maria Magdalena",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 3,
+    "video_id": "lSwKt93fSlA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lSwKt93fSlA"
+  },
+  {
+    "artist": "Duran Duran",
+    "title": "Hungry Like the Wolf",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "DjcCQsRCHUs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=DjcCQsRCHUs"
+  },
+  {
+    "artist": "Depeche Mode",
+    "title": "Just Can't Get Enough",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 2,
+    "video_id": "kcaEdOBAQXU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=kcaEdOBAQXU"
+  },
+  {
+    "artist": "Phil Collins",
+    "title": "In the Air Tonight",
+    "year": 1981,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "NX39p_UMJ_0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=NX39p_UMJ_0"
+  },
+  {
+    "artist": "U2",
+    "title": "With or Without You",
+    "year": 1987,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "6Q2mFw4VYBo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=6Q2mFw4VYBo"
+  },
+  {
+    "artist": "Bruce Springsteen",
+    "title": "Dancing in the Dark",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "nCFTL4IO6t4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=nCFTL4IO6t4"
+  },
+  {
+    "artist": "Bryan Adams",
+    "title": "Summer of '69",
+    "year": 1984,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "9f06QZCVUHg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9f06QZCVUHg"
+  },
+  {
+    "artist": "Dire Straits",
+    "title": "Money for Nothing",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "FwADBQ3FXlw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=FwADBQ3FXlw"
+  },
+  {
+    "artist": "Queen",
+    "title": "Another One Bites the Dust",
+    "year": 1980,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "b72gdhV_rXM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=b72gdhV_rXM"
+  },
+  {
+    "artist": "Kool & the Gang",
+    "title": "Celebration",
+    "year": 1980,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "TBS6gAtj8gE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=TBS6gAtj8gE"
+  },
+  {
+    "artist": "The Weather Girls",
+    "title": "It's Raining Men",
+    "year": 1982,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "4x6leDGV7gs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=4x6leDGV7gs"
+  },
+  {
+    "artist": "Bobby McFerrin",
+    "title": "Don't Worry, Be Happy",
+    "year": 1988,
+    "tags": [
+      "late",
+      "one-hit-wonder"
+    ],
+    "difficulty": 1,
+    "video_id": "qTuntvl6oLQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=qTuntvl6oLQ"
+  },
+  {
+    "artist": "Backstreet Boys",
+    "title": "Everybody (Backstreet's Back)",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "J47YIH1XCGE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=J47YIH1XCGE"
+  },
+  {
+    "artist": "Spice Girls",
+    "title": "2 Become 1",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "RFU4YEAHpoo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=RFU4YEAHpoo"
+  },
+  {
+    "artist": "Aqua",
+    "title": "Doctor Jones",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "Hlgj1jfjqhc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Hlgj1jfjqhc"
+  },
+  {
+    "artist": "Vengaboys",
+    "title": "We're Going to Ibiza!",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "g4BGP7Hei_c",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=g4BGP7Hei_c"
+  },
+  {
+    "artist": "Nirvana",
+    "title": "Come as You Are",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "ZEMBDKMtHqM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ZEMBDKMtHqM"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Nothing Else Matters",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "pTYIf2pkxzQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=pTYIf2pkxzQ"
+  },
+  {
+    "artist": "Oasis",
+    "title": "Don't Look Back in Anger",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "aW_8kbyOKeQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=aW_8kbyOKeQ"
+  },
+  {
+    "artist": "Fool's Garden",
+    "title": "Lemon Tree",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "4ig41FsiuZI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=4ig41FsiuZI"
+  },
+  {
+    "artist": "Mr. President",
+    "title": "Coco Jamboo",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "2U6qXzmjkWQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=2U6qXzmjkWQ"
+  },
+  {
+    "artist": "Alice Deejay",
+    "title": "Better Off Alone",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "Ck0LO6b6OQc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ck0LO6b6OQc"
+  },
+  {
+    "artist": "Gala",
+    "title": "Freed from Desire",
+    "year": 1996,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "Qvu033SBMYU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Qvu033SBMYU"
+  },
+  {
+    "artist": "Eagle-Eye Cherry",
+    "title": "Save Tonight",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "5b05xJ9LO64",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=5b05xJ9LO64"
+  },
+  {
+    "artist": "Shania Twain",
+    "title": "Man! I Feel Like a Woman!",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "YGJBMFS02oY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=YGJBMFS02oY"
+  },
+  {
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "A__cH65WRvE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=A__cH65WRvE"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "(You Drive Me) Crazy",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "3OMaHIZlP0Y",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=3OMaHIZlP0Y"
+  },
+  {
+    "artist": "Savage Garden",
+    "title": "Truly Madly Deeply",
+    "year": 1997,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "5lGqXIiDxFM",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=5lGqXIiDxFM"
+  },
+  {
+    "artist": "Shaggy",
+    "title": "Boombastic",
+    "year": 1995,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "TeNjhglXm6w",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=TeNjhglXm6w"
+  },
+  {
+    "artist": "Inner Circle",
+    "title": "Sweat (A La La La La Long)",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "AdIer7rKyq0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=AdIer7rKyq0"
+  },
+  {
+    "artist": "Whigfield",
+    "title": "Saturday Night",
+    "year": 1993,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "9BmbNQW0oPA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9BmbNQW0oPA"
+  },
+  {
+    "artist": "R.E.M.",
+    "title": "Everybody Hurts",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "tKRznjaIIyw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=tKRznjaIIyw"
+  },
+  {
+    "artist": "Queen",
+    "title": "The Show Must Go On",
+    "year": 1991,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "ShdqMj7dKr8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ShdqMj7dKr8"
+  },
+  {
+    "artist": "Snap!",
+    "title": "Rhythm Is a Dancer",
+    "year": 1992,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "yYfzC8cY4j8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=yYfzC8cY4j8"
+  },
+  {
+    "artist": "Darude",
+    "title": "Sandstorm",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "XjvkxXblpz8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=XjvkxXblpz8"
+  },
+  {
+    "artist": "ATC",
+    "title": "Around the World (La La La La La)",
+    "year": 2000,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "pSVbF6DGH9U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=pSVbF6DGH9U"
+  },
+  {
+    "artist": "Anastacia",
+    "title": "I'm Outta Love",
+    "year": 2000,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "vp17rgWeJtQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=vp17rgWeJtQ"
+  },
+  {
+    "artist": "U2",
+    "title": "Beautiful Day",
+    "year": 2000,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "QrqPjFyM0wg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=QrqPjFyM0wg"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "Numb",
+    "year": 2003,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "5qZQEq_C3vc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=5qZQEq_C3vc"
+  },
+  {
+    "artist": "Coldplay",
+    "title": "Clocks",
+    "year": 2002,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "8Xv_Hg8o1fw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=8Xv_Hg8o1fw"
+  },
+  {
+    "artist": "Crazy Frog",
+    "title": "Axel F",
+    "year": 2005,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "_M1iPYsHZvU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=_M1iPYsHZvU"
+  },
+  {
+    "artist": "Enrique Iglesias",
+    "title": "Hero",
+    "year": 2001,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "CwTM0JfUsGs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=CwTM0JfUsGs"
+  },
+  {
+    "artist": "P!nk",
+    "title": "Get the Party Started",
+    "year": 2001,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "1bfLou9Y2BU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=1bfLou9Y2BU"
+  },
+  {
+    "artist": "P!nk",
+    "title": "So What",
+    "year": 2008,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "BQ2P1K7Yl00",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=BQ2P1K7Yl00"
+  },
+  {
+    "artist": "Robbie Williams",
+    "title": "Feel",
+    "year": 2002,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "B8IuVzHy19o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=B8IuVzHy19o"
+  },
+  {
+    "artist": "Dido",
+    "title": "White Flag",
+    "year": 2003,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "jRqhGC5vgC0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=jRqhGC5vgC0"
+  },
+  {
+    "artist": "Avril Lavigne",
+    "title": "Sk8er Boi",
+    "year": 2002,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "UYocLBXr7hQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=UYocLBXr7hQ"
+  },
+  {
+    "artist": "Lady Gaga",
+    "title": "Just Dance",
+    "year": 2008,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "ACNwMzZejQQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ACNwMzZejQQ"
+  },
+  {
+    "artist": "Flo Rida",
+    "title": "Low",
+    "year": 2007,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "uUL8a7eJCk8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=uUL8a7eJCk8"
+  },
+  {
+    "artist": "Rihanna",
+    "title": "Disturbia",
+    "year": 2008,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "wmGjajXDHKo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=wmGjajXDHKo"
+  },
+  {
+    "artist": "Katy Perry",
+    "title": "Hot n Cold",
+    "year": 2008,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "C-jAPrdc3PI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=C-jAPrdc3PI"
+  },
+  {
+    "artist": "Beyoncé",
+    "title": "Halo",
+    "year": 2008,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "VqQeT7wKqvs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=VqQeT7wKqvs"
+  },
+  {
+    "artist": "Nelly Furtado",
+    "title": "Promiscuous",
+    "year": 2006,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "BO7FQnegW1o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=BO7FQnegW1o"
+  },
+  {
+    "artist": "The Pussycat Dolls",
+    "title": "Don't Cha",
+    "year": 2005,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "zYqPmnK_NWc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=zYqPmnK_NWc"
+  },
+  {
+    "artist": "Eric Prydz",
+    "title": "Call on Me",
+    "year": 2004,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "lw3iCVeTe30",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=lw3iCVeTe30"
+  },
+  {
+    "artist": "Sophie Ellis-Bextor",
+    "title": "Murder on the Dancefloor",
+    "year": 2001,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "RCtTDJgxPDA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=RCtTDJgxPDA"
+  },
+  {
+    "artist": "Akon",
+    "title": "Lonely",
+    "year": 2004,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "sek92Vt_Awc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=sek92Vt_Awc"
+  },
+  {
+    "artist": "Sunrise Avenue",
+    "title": "Fairytale Gone Bad",
+    "year": 2006,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "jimdirwhpXs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=jimdirwhpXs"
+  },
+  {
+    "artist": "Shakira",
+    "title": "Waka Waka (This Time for Africa)",
+    "year": 2010,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Z_slTWayFK0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Z_slTWayFK0"
+  },
+  {
+    "artist": "Justin Bieber",
+    "title": "Baby",
+    "year": 2010,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "GqWYJT-iMTw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=GqWYJT-iMTw"
+  },
+  {
+    "artist": "Jennifer Lopez",
+    "title": "On the Floor",
+    "year": 2011,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "gDRL47NzG5o",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=gDRL47NzG5o"
+  },
+  {
+    "artist": "Pitbull",
+    "title": "Give Me Everything",
+    "year": 2011,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "E2lX1ZovtcA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=E2lX1ZovtcA"
+  },
+  {
+    "artist": "David Guetta",
+    "title": "Titanium",
+    "year": 2011,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "LRPGqNeav_M",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LRPGqNeav_M"
+  },
+  {
+    "artist": "Lykke Li",
+    "title": "I Follow Rivers",
+    "year": 2011,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Y6vU461d1E0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Y6vU461d1E0"
+  },
+  {
+    "artist": "Adele",
+    "title": "Skyfall",
+    "year": 2012,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "LJzp_mDxaT0",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=LJzp_mDxaT0"
+  },
+  {
+    "artist": "Swedish House Mafia",
+    "title": "Don't You Worry Child",
+    "year": 2012,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "vRqbSgp8w38",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=vRqbSgp8w38"
+  },
+  {
+    "artist": "Icona Pop",
+    "title": "I Love It",
+    "year": 2012,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "JeSkFRTj7kU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=JeSkFRTj7kU"
+  },
+  {
+    "artist": "Pitbull",
+    "title": "Timber",
+    "year": 2013,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "GcYF1xnmZTI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=GcYF1xnmZTI"
+  },
+  {
+    "artist": "Ylvis",
+    "title": "The Fox (What Does the Fox Say?)",
+    "year": 2013,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "W20gcM6_UtQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=W20gcM6_UtQ"
+  },
+  {
+    "artist": "Idina Menzel",
+    "title": "Let It Go",
+    "year": 2013,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "qSU560anReg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=qSU560anReg"
+  },
+  {
+    "artist": "Avicii",
+    "title": "Hey Brother",
+    "year": 2013,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "OjpX8ILe2N4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=OjpX8ILe2N4"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Blank Space",
+    "year": 2014,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "dC9QIUKviJU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=dC9QIUKviJU"
+  },
+  {
+    "artist": "Coldplay",
+    "title": "A Sky Full of Stars",
+    "year": 2014,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "KWuyx6yZ21U",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=KWuyx6yZ21U"
+  },
+  {
+    "artist": "Justin Bieber",
+    "title": "Love Yourself",
+    "year": 2015,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "p-IXgwqhfmg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=p-IXgwqhfmg"
+  },
+  {
+    "artist": "Ed Sheeran",
+    "title": "Perfect",
+    "year": 2017,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "ORrFJ63nlcA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ORrFJ63nlcA"
+  },
+  {
+    "artist": "Dua Lipa",
+    "title": "Levitating",
+    "year": 2020,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "MDHiw7OpFSg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=MDHiw7OpFSg"
+  },
+  {
+    "artist": "The Weeknd",
+    "title": "Save Your Tears",
+    "year": 2020,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "RmYCOm4ehKs",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=RmYCOm4ehKs"
+  },
+  {
+    "artist": "Rema",
+    "title": "Calm Down",
+    "year": 2022,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "DKrelwjugQA",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=DKrelwjugQA"
+  },
+  {
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "year": 2024,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "DiTd771WumE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=DiTd771WumE"
+  },
+  {
+    "artist": "HUNTR/X",
+    "title": "Golden",
+    "year": 2025,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "9_bTl2vvYQg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9_bTl2vvYQg"
+  },
+  {
+    "artist": "Bing Crosby",
+    "title": "White Christmas",
+    "year": 1942,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "w7mz91nTF40",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=w7mz91nTF40"
+  },
+  {
+    "artist": "Nat King Cole",
+    "title": "The Christmas Song",
+    "year": 1946,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "1Jp3XIqTR2w",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=1Jp3XIqTR2w"
+  },
+  {
+    "artist": "Eartha Kitt",
+    "title": "Santa Baby",
+    "year": 1953,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "QFx3MWkn3Zo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=QFx3MWkn3Zo"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "Blue Christmas",
+    "year": 1957,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "NqwENLwSTWQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=NqwENLwSTWQ"
+  },
+  {
+    "artist": "Bobby Helms",
+    "title": "Jingle Bell Rock",
+    "year": 1957,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "RNfL8JSw-1A",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=RNfL8JSw-1A"
+  },
+  {
+    "artist": "Brenda Lee",
+    "title": "Rockin' Around the Christmas Tree",
+    "year": 1958,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "O1x-hOOrl5E",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=O1x-hOOrl5E"
+  },
+  {
+    "artist": "Chuck Berry",
+    "title": "Run Rudolph Run",
+    "year": 1958,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "dOLozHKy_oU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=dOLozHKy_oU"
+  },
+  {
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "year": 1959,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "tZmY4L4cfus",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=tZmY4L4cfus"
+  },
+  {
+    "artist": "Andy Williams",
+    "title": "It's the Most Wonderful Time of the Year",
+    "year": 1963,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "9JQU_3Mx6xY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9JQU_3Mx6xY"
+  },
+  {
+    "artist": "Darlene Love",
+    "title": "Christmas (Baby Please Come Home)",
+    "year": 1963,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "by-6gww-DHE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=by-6gww-DHE"
+  },
+  {
+    "artist": "José Feliciano",
+    "title": "Feliz Navidad",
+    "year": 1970,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "jj-oTtHTwVY",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=jj-oTtHTwVY"
+  },
+  {
+    "artist": "The Jackson 5",
+    "title": "Santa Claus Is Coming to Town",
+    "year": 1970,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "nYmPZrvThW8",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=nYmPZrvThW8"
+  },
+  {
+    "artist": "John Lennon & Yoko Ono",
+    "title": "Happy Xmas (War Is Over)",
+    "year": 1971,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "s8jtfgvSCJ4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=s8jtfgvSCJ4"
+  },
+  {
+    "artist": "Slade",
+    "title": "Merry Xmas Everybody",
+    "year": 1973,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "4TP7X5nDBPI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=4TP7X5nDBPI"
+  },
+  {
+    "artist": "Wizzard",
+    "title": "I Wish It Could Be Christmas Everyday",
+    "year": 1973,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "eXj6Z8jmxFI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=eXj6Z8jmxFI"
+  },
+  {
+    "artist": "Elton John",
+    "title": "Step into Christmas",
+    "year": 1973,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "755eNcwjpMU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=755eNcwjpMU"
+  },
+  {
+    "artist": "Boney M.",
+    "title": "Mary's Boy Child / Oh My Lord",
+    "year": 1978,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "wGEV1yz7NDE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=wGEV1yz7NDE"
+  },
+  {
+    "artist": "Paul McCartney",
+    "title": "Wonderful Christmastime",
+    "year": 1979,
+    "tags": [
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "-IHP9Acxa54",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-IHP9Acxa54"
+  },
+  {
+    "artist": "The Pretenders",
+    "title": "2000 Miles",
+    "year": 1983,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 3,
+    "video_id": "sLvBbrWV7ZQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=sLvBbrWV7ZQ"
+  },
+  {
+    "artist": "Run-DMC",
+    "title": "Christmas in Hollis",
+    "year": 1987,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 2,
+    "video_id": "hm1DnMXHcrk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=hm1DnMXHcrk"
+  },
+  {
+    "artist": "Mariah Carey",
+    "title": "Christmas (Baby Please Come Home)",
+    "year": 1994,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "9hCj-3aIoMI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9hCj-3aIoMI"
+  },
+  {
+    "artist": "Celine Dion",
+    "title": "Happy Xmas (War Is Over)",
+    "year": 1998,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "KtOqEzMUa4I",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=KtOqEzMUa4I"
+  },
+  {
+    "artist": "Kylie Minogue",
+    "title": "Santa Baby",
+    "year": 2000,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "3WY5dwSEcZo",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=3WY5dwSEcZo"
+  },
+  {
+    "artist": "Melanie Thornton",
+    "title": "Wonderful Dream (Holidays Are Coming)",
+    "year": 2001,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "ck1SRjsMHDc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ck1SRjsMHDc"
+  },
+  {
+    "artist": "Destiny's Child",
+    "title": "8 Days of Christmas",
+    "year": 2001,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "pOxWaK45JHc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=pOxWaK45JHc"
+  },
+  {
+    "artist": "Coldplay",
+    "title": "Christmas Lights",
+    "year": 2010,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "ptfBPEQZQAg",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=ptfBPEQZQAg"
+  },
+  {
+    "artist": "Katy Perry",
+    "title": "Cozy Little Christmas",
+    "year": 2018,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "oPZR8OcKKrc",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=oPZR8OcKKrc"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Christmas Tree Farm",
+    "year": 2019,
+    "tags": [
+      "mid",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "Ag_WfoNgwac",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Ag_WfoNgwac"
+  },
+  {
+    "artist": "Ed Sheeran & Elton John",
+    "title": "Merry Christmas",
+    "year": 2021,
+    "tags": [
+      "late",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "cjqrX3Ibbpk",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=cjqrX3Ibbpk"
+  },
+  {
+    "artist": "Bananarama",
+    "title": "Venus",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "T6DK_rJ7Kyw",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=T6DK_rJ7Kyw"
+  },
+  {
+    "artist": "The Bangles",
+    "title": "Walk Like an Egyptian",
+    "year": 1986,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "UJEAwZRTUXU",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=UJEAwZRTUXU"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "How Will I Know",
+    "year": 1985,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "d9sf4SE4wJE",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=d9sf4SE4wJE"
+  },
+  {
+    "artist": "C+C Music Factory",
+    "title": "Gonna Make You Sweat (Everybody Dance Now)",
+    "year": 1990,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "b2d4-595r30",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=b2d4-595r30"
+  },
+  {
+    "artist": "Nelly Furtado",
+    "title": "Say It Right",
+    "year": 2006,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "7JFtfM9rVvQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=7JFtfM9rVvQ"
+  },
+  {
+    "artist": "Sugababes",
+    "title": "Push the Button",
+    "year": 2005,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "0MDaU_g_R-c",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=0MDaU_g_R-c"
+  },
+  {
+    "artist": "Clean Bandit",
+    "title": "Symphony",
+    "year": 2017,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "-SttFgyRNCI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=-SttFgyRNCI"
+  },
+  {
+    "artist": "Imagine Dragons",
+    "title": "Thunder",
+    "year": 2017,
+    "tags": [
+      "mid"
+    ],
+    "difficulty": 1,
+    "video_id": "9ssQKlLxBdQ",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=9ssQKlLxBdQ"
+  },
+  {
+    "artist": "Ellie Goulding",
+    "title": "Burn",
+    "year": 2013,
+    "tags": [
+      "early"
+    ],
+    "difficulty": 1,
+    "video_id": "Yw-vvxnG9Y4",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=Yw-vvxnG9Y4"
+  },
+  {
+    "artist": "Michael Bublé",
+    "title": "Holly Jolly Christmas",
+    "year": 2011,
+    "tags": [
+      "early",
+      "christmas"
+    ],
+    "difficulty": 1,
+    "video_id": "NOBmGcepcTI",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=NOBmGcepcTI"
+  },
+  {
+    "artist": "Bloodhound Gang",
+    "title": "The Bad Touch",
+    "year": 1999,
+    "tags": [
+      "late"
+    ],
+    "difficulty": 1,
+    "video_id": "xat1GVnl8-k",
+    "start_seconds": 45,
+    "fallback_url": "https://music.youtube.com/watch?v=xat1GVnl8-k"
   }
 ]

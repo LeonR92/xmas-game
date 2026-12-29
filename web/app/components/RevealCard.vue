@@ -8,10 +8,10 @@ const mover = computed(() => g.guesser.value?.name ?? '')
 </script>
 
 <template>
-  <section v-if="song || g.game.value?.notice" data-testid="reveal-card" class="flex flex-col gap-2 text-center">
+  <section v-if="song || g.game.value?.notice" data-testid="reveal-card" class="flex flex-col gap-3 text-center">
     <div v-if="song">
       <p class="text-sm text-ink-muted">{{ $t('reveal.title') }}</p>
-      <h2 data-testid="reveal-title" class="text-2xl text-secondary [overflow-wrap:anywhere]">{{ song.title }}</h2>
+      <h2 data-testid="reveal-title" class="text-3xl leading-tight text-secondary [overflow-wrap:anywhere]">{{ song.title }}</h2>
       <p>
         {{ $t('reveal.by') }}
         <span data-testid="reveal-artist" class="font-bold">{{ song.artist }}</span>
@@ -19,7 +19,7 @@ const mover = computed(() => g.guesser.value?.name ?? '')
         <span data-testid="reveal-year" class="retro text-sm text-secondary">{{ song.year }}</span>
       </p>
     </div>
-    <div v-if="result" data-testid="reveal-result" class="text-sm">
+    <div v-if="result" data-testid="reveal-result" class="text-sm text-ink-muted">
       <p class="text-lg font-bold" :class="result.result === 'none' ? 'text-danger' : 'text-success'">
         {{ $t(`reveal.results.${result.result}`) }}
       </p>
@@ -34,11 +34,11 @@ const mover = computed(() => g.guesser.value?.name ?? '')
     <UButton
       v-if="!final && g.can('continue')"
       data-testid="continue-button"
-      size="lg"
+      size="xl"
       color="secondary"
       icon="i-heroicons-arrow-right"
       trailing
-      class="min-h-12 self-center"
+      class="min-h-12 w-full justify-center"
       :loading="g.pending.value"
       :disabled="g.pending.value"
       :label="$t('game.continue')"

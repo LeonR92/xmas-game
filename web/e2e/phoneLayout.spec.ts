@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { THEMES, control, newPlayer, setTheme, settleTransitions, tid, type Player } from './helpers'
+import { THEMES, control, newPlayer, setLanguage, setTheme, settleTransitions, tid, type Player } from './helpers'
 
 /** T67 (Amendment A1, A3): on a phone the main control of every action phase is on screen without scrolling. */
 const VIEWPORTS = [
@@ -126,3 +126,126 @@ for (const viewport of VIEWPORTS) {
     }
   })
 }
+
+/** R5: long names and the Double dip pill stay inside their cards, and nothing widens the page. */
+async function overflowing(page: Page): Promise<string[]> {
+  await settleTransitions(page)
+  return page.evaluate(() => {
+    const out: string[] = []
+    const width = document.documentElement.clientWidth
+    if (document.documentElement.scrollWidth > width) out.push(`page is ${document.documentElement.scrollWidth} wide on a ${width} screen`)
+    for (const el of document.querySelectorAll<HTMLElement>('header *, #main *, [data-testid="action-dock"] *')) {
+      if (!el.offsetParent || el.closest('.sr-only, svg, [data-testid="board-visual"]')) continue
+      const r = el.getBoundingClientRect()
+      const parent = el.parentElement!.getBoundingClientRect()
+      if (r.width > 0 && (r.right > parent.right + 1 || r.left < parent.left - 1)) {
+        out.push(`${el.dataset.testid ?? el.tagName} "${el.textContent?.trim().slice(0, 24)}" leaves its parent`)
+      }
+    }
+    return out
+  })
+}
+
+for (const language of ['de', 'en', 'hu']) {
+  test(`R5: long names and Double dip fit on a 320 px phone (${language})`, async ({ browser }) => {
+    const a = await newPlayer(browser, 'A', { width: 320, height: 568 })
+    const b = await newPlayer(browser, 'B', { width: 320, height: 568 })
+    try {
+      const problems: string[] = []
+      const check = async (page: Page, screen: string) => problems.push(...(await overflowing(page)).map((p) => `${screen}: ${p}`))
+      await a.page.goto('/')
+      await setLanguage(a.page, language)
+      await check(a.page, 'start')
+      await tid(a.page, 'name-input').fill('Maximiliana-Sophia')
+      await tid(a.page, 'new-room-button').click()
+      await expect(tid(a.page, 'room-code')).toBeVisible()
+      await check(a.page, 'lobby')
+      const code = (await tid(a.page, 'room-code').innerText()).trim()
+      await control(a.page, 'first', { seat: 0 })
+      await b.page.goto('/')
+      await setLanguage(b.page, language)
+      await tid(b.page, 'name-input').fill('Bartholomäus Kiss')
+      await tid(b.page, 'code-input').fill(code)
+      await tid(b.page, 'join-button').click()
+      await expect(tid(b.page, 'judge-both')).toBeVisible()
+      await check(a.page, 'listening')
+      await check(b.page, 'dj')
+      await control(a.page, 'position', { code, seat: 0, position: 3 })
+      await control(a.page, 'card', { code, card: 'double_dip' })
+      await tid(b.page, 'judge-none').click()
+      await check(a.page, 'reveal')
+      await tid(a.page, 'continue-button').click()
+      await expect(tid(a.page, 'gift-card')).toBeVisible()
+      await check(a.page, 'gift')
+      const pill = await tid(a.page, 'double-dip-0').evaluate((el) => {
+        const card = el.closest('li')!
+        return { inside: el.getBoundingClientRect().right <= card.getBoundingClientRect().right, height: card.getBoundingClientRect().height }
+      })
+      expect(pill.inside).toBe(true)
+      expect(pill.height, 'the name is not squeezed into a column of letters').toBeLessThan(150)
+      await tid(a.page, 'continue-button').click()
+      await expect(tid(b.page, 'listening')).toBeVisible()
+      await check(a.page, 'dj with double dip')
+      expect(problems).toEqual([])
+    } finally {
+      await a.context.close()
+      await b.context.close()
+    }
+  })
+}
+
+for (const [first, second, boards] of [['Anna', 'Ben', 2], ['Maximiliana-Sophia', 'Bartholomäus Kiss', 1]] as const) {
+  test(`R6: the board of ${first} and ${second} is not cut off by the dock`, async ({ browser }) => {
+    const a = await newPlayer(browser, 'A', { width: 390, height: 844 })
+    const b = await newPlayer(browser, 'B', { width: 390, height: 844 })
+    try {
+      await a.page.goto('/')
+      await tid(a.page, 'name-input').fill(first)
+      await tid(a.page, 'new-room-button').click()
+      const code = (await tid(a.page, 'room-code').innerText()).trim()
+      await control(a.page, 'first', { seat: 0 })
+      await b.page.goto('/')
+      await tid(b.page, 'name-input').fill(second)
+      await tid(b.page, 'code-input').fill(code)
+      await tid(b.page, 'join-button').click()
+      await expect(tid(b.page, 'judge-both')).toBeVisible()
+      for (const page of [a.page, b.page]) {
+        // The board, or its summary when the names leave too little room for a readable board.
+        await expect
+          .poll(() =>
+            page.evaluate(() => {
+              const dock = document.querySelector('[data-testid="action-dock"]')!.getBoundingClientRect()
+              const board = document.querySelector('[data-testid="board-visual"], [data-testid="board-summary"]')!
+              return Math.round(board.getBoundingClientRect().bottom - dock.top)
+            }),
+          )
+          .toBeLessThanOrEqual(0)
+      }
+      const shown = (await tid(a.page, 'board-visual').count()) + (await tid(b.page, 'board-visual').count())
+      expect(shown).toBeGreaterThanOrEqual(boards)
+    } finally {
+      await a.context.close()
+      await b.context.close()
+    }
+  })
+}
+
+test('R8: in landscape the DJ plays and judges without scrolling the dock', async ({ browser }) => {
+  const a = await newPlayer(browser, 'A', { width: 844, height: 390 })
+  const b = await newPlayer(browser, 'B', { width: 844, height: 390 })
+  try {
+    await a.page.goto('/')
+    await tid(a.page, 'name-input').fill('Anna')
+    await tid(a.page, 'new-room-button').click()
+    const code = (await tid(a.page, 'room-code').innerText()).trim()
+    await control(a.page, 'first', { seat: 0 })
+    await b.page.goto('/')
+    await tid(b.page, 'name-input').fill('Ben')
+    await tid(b.page, 'code-input').fill(code)
+    await tid(b.page, 'join-button').click()
+    for (const id of ['play-button', 'judge-both', 'judge-one', 'judge-none']) await assertReachable(b.page, id, '844x390 clip')
+  } finally {
+    await a.context.close()
+    await b.context.close()
+  }
+})

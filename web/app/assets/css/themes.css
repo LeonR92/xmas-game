@@ -205,5 +205,5 @@
   --ui-error: var(--danger);
   --ui-info: var(--accent);
   --ui-warning: var(--ui-secondary);
-  --ui-radius: 0.75rem;
+  --ui-radius: 0.375rem;
 }

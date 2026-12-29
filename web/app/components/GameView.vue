@@ -40,13 +40,13 @@ watch(
             {{ $t(g.isGuesser.value ? 'roles.guesser' : 'roles.dj') }}
           </span>
         </div>
-        <h1 class="text-2xl text-secondary">{{ $t('game.guessing', { name: g.guesser.value?.name ?? '' }) }}</h1>
+        <h1 class="text-2xl text-secondary sm:text-3xl">{{ $t('game.guessing', { name: g.guesser.value?.name ?? '' }) }}</h1>
         <p class="sr-only">{{ $t(g.isGuesser.value ? 'roles.guesserHint' : 'roles.djHint') }}</p>
       </header>
 
       <ScoreStrip />
 
-      <p v-if="g.other.value && !g.other.value.connected" data-testid="peer-offline" role="status" class="flex items-center gap-2 rounded-xl border border-danger bg-surface-raised p-3 text-danger">
+      <p v-if="g.other.value && !g.other.value.connected" data-testid="peer-offline" role="status" class="flex items-center gap-2 rounded-xl border border-danger bg-surface-raised px-4 py-3 text-danger">
         <UIcon name="i-heroicons-signal-slash" class="size-5 shrink-0" aria-hidden="true" />
         {{ $t('connection.peerOffline', { name: g.other.value.name }) }}
       </p>
@@ -58,13 +58,13 @@ watch(
       </div>
       <USkeleton v-else class="aspect-[100/130] w-full" />
 
-      <p v-if="game.notice" data-testid="notice" role="status" class="rounded-xl border border-secondary bg-surface-raised p-3">
+      <p v-if="game.notice" data-testid="notice" role="status" class="rounded-xl border border-secondary bg-surface-raised px-4 py-3">
         {{ $t(`notices.${game.notice}`) }}
       </p>
-      <p v-if="g.actionError.value" data-testid="action-error" role="alert" class="rounded-xl border border-danger bg-surface-raised p-3 text-danger">
+      <p v-if="g.actionError.value" data-testid="action-error" role="alert" class="rounded-xl border border-danger bg-surface-raised px-4 py-3 text-danger">
         {{ $t(`errors.${['wrong_phase', 'wrong_role', 'stale_turn', 'network'].includes(g.actionError.value) ? g.actionError.value : 'generic'}`) }}
       </p>
-      <div v-if="game.phase === 'game_over'" class="rounded-2xl border border-default bg-surface-raised p-3">
+      <div v-if="game.phase === 'game_over'" class="rounded-2xl border border-default bg-surface-raised p-4">
         <RevealCard final />
       </div>
     </div>

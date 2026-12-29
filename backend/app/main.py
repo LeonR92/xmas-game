@@ -41,7 +41,7 @@ def create_app(
         PipelineStateReader(settings.pipeline_state_path),
     )
     rooms = RoomService(rng, clock, settings.room_ttl_seconds)
-    games = GameService(rooms, hub, sessionmaker, rng)
+    games = GameService(rooms, hub, sessionmaker, rng, clock)
     rooms.listeners.append(games)
 
     @asynccontextmanager

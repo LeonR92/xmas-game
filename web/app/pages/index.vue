@@ -43,9 +43,9 @@ onMounted(() => clearError())
 <template>
   <div class="flex flex-col gap-6">
     <section class="text-center">
-      <TreeArt class="mx-auto mb-2 h-24 w-20" />
+      <TreeArt class="mx-auto mb-2 h-20 w-16 sm:h-24 sm:w-20" />
       <h1 class="text-4xl text-secondary">{{ $t('start.title') }}</h1>
-      <p class="mt-2 text-lg text-ink-muted">{{ $t('start.subtitle') }}</p>
+      <p class="mt-2 text-balance text-ink-muted sm:text-lg">{{ $t('start.subtitle') }}</p>
     </section>
 
     <form class="flex flex-col gap-5 rounded-2xl border border-default bg-surface-raised p-5" novalidate @submit.prevent>
@@ -65,13 +65,13 @@ onMounted(() => clearError())
         />
       </UFormField>
 
-      <fieldset>
-        <legend class="mb-2">{{ $t('start.eraLabel') }}</legend>
+      <fieldset class="min-w-0">
+        <legend class="mb-2 font-medium">{{ $t('start.eraLabel') }}</legend>
         <div class="flex flex-wrap gap-2">
           <label
             v-for="id in ERAS"
             :key="id"
-            class="flex min-h-11 flex-1 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-xl border-2 border-default px-3 has-[:checked]:border-secondary has-[:checked]:bg-elevated"
+            class="flex min-h-11 max-w-full flex-auto cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-default px-3 has-[:checked]:border-secondary has-[:checked]:font-bold has-[:checked]:bg-elevated"
           >
             <input v-model="era" type="radio" name="era" :value="id" :data-testid="`era-option-${id}`" class="size-4 accent-[var(--ui-secondary)]">
             {{ $t(`start.eras.${id}`) }}
@@ -102,7 +102,7 @@ onMounted(() => clearError())
         <span class="h-px flex-1 bg-ink-muted/40" aria-hidden="true" />
       </div>
 
-      <UFormField :label="$t('start.joinHeading')" :hint="$t('start.codeHint')" size="xl">
+      <UFormField :label="$t('start.joinHeading')" :description="$t('start.codeHint')" size="xl">
         <UInput
           v-model="code"
           data-testid="code-input"
@@ -133,7 +133,7 @@ onMounted(() => clearError())
         @click="onJoin"
       />
 
-      <p v-if="message" data-testid="form-error" role="alert" class="flex items-start gap-2 rounded-xl border border-danger p-3 text-danger">
+      <p v-if="message" data-testid="form-error" role="alert" class="flex items-start gap-2 rounded-xl border border-danger px-4 py-3 text-danger">
         <UIcon name="i-heroicons-exclamation-triangle" class="mt-0.5 size-5 shrink-0" aria-hidden="true" />
         <span>{{ $t(message) }}</span>
       </p>

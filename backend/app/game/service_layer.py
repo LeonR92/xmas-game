@@ -1,10 +1,5 @@
-"""The game engine: turns, roles, judging, gift cards, rematch.
-
-All rules live in rules.py. This module holds the state machine and talks to the song
-database and to the live connections. It has no HTTP or WebSocket types.
-"""
-
 import asyncio
+from collections.abc import Callable
 from random import Random
 
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
@@ -69,11 +64,13 @@ class GameService:
         hub: Hub,
         sessionmaker: async_sessionmaker[AsyncSession],
         rng: Random,
+        clock: Callable[[], float],
     ) -> None:
         self.rooms = rooms
         self.hub = hub
         self.sessionmaker = sessionmaker
         self.rng = rng
+        self.clock = clock
         self.games: dict[str, GameState] = {}
         self.locks: dict[str, asyncio.Lock] = {}
 
@@ -231,18 +228,29 @@ class GameService:
         game.turn = turn
 
     async def draw_song(self, game: GameState, *, christmas: bool) -> SongInfo | None:
-        """Pick an unused eligible song. Reset the used list once when none is left (G18)."""
+        """Pick an unused eligible song. Reset the used list once when none is left (G18).
+
+        The draw time is saved, so that all rooms draw this song less often for a while.
+        """
+        now = self.clock()
         async with self.sessionmaker() as session:
             song = await songs_service.pick_song(
-                session, self.rng, game.used_song_ids, christmas=christmas, era=game.era
+                session, self.rng, game.used_song_ids, now=now, christmas=christmas, era=game.era
             )
             if song is None and game.used_song_ids:
                 game.used_song_ids.clear()
                 song = await songs_service.pick_song(
-                    session, self.rng, game.used_song_ids, christmas=christmas, era=game.era
+                    session,
+                    self.rng,
+                    game.used_song_ids,
+                    now=now,
+                    christmas=christmas,
+                    era=game.era,
                 )
-        if song is None:
-            return None
+            if song is None:
+                return None
+            song.last_played_at = now
+            await session.commit()
         game.used_song_ids.add(song.id)
         return to_song_info(song)
 

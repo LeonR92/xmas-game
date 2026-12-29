@@ -39,7 +39,7 @@ onBeforeUnmount(() => {
   >
     <div
       ref="inner"
-      class="mx-auto flex max-h-[58dvh] max-w-xl flex-col gap-2 overflow-y-auto px-4 py-2"
+      class="mx-auto flex max-h-[58dvh] max-w-xl flex-col gap-2 overflow-y-auto px-4 py-3 short:max-h-[70dvh] short:max-w-3xl"
       :tabindex="scrollable ? 0 : undefined"
     >
       <slot />

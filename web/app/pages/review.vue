@@ -78,7 +78,7 @@ const currentTitle = computed(() => review.items.value.find((s) => s.id === play
     <template v-else>
       <header class="flex flex-wrap items-center justify-between gap-2">
         <h1 class="text-3xl text-secondary">{{ $t('review.title') }}</h1>
-        <UButton color="neutral" variant="outline" class="min-h-11" icon="i-heroicons-lock-closed" :label="$t('review.logout')" @click="review.logout()" />
+        <UButton color="neutral" variant="ghost" class="min-h-11" icon="i-heroicons-lock-closed" :label="$t('review.logout')" @click="review.logout()" />
       </header>
 
       <section v-if="review.summary.value" data-testid="review-summary" :aria-label="$t('review.summaryLabel')" class="grid grid-cols-2 gap-2">
@@ -121,7 +121,7 @@ const currentTitle = computed(() => review.items.value.find((s) => s.id === play
         <UInput id="song-search" v-model="search" data-testid="search-input" type="search" class="w-full" :ui="{ base: 'min-h-12' }" icon="i-heroicons-magnifying-glass" />
       </section>
 
-      <section v-show="player.currentId.value !== null" class="sticky top-0 z-20 rounded-xl border-2 border-secondary bg-surface-raised p-2">
+      <section v-show="player.currentId.value !== null" class="sticky top-0 z-20 rounded-xl border-2 border-secondary bg-surface-raised p-3">
         <p class="mb-1 truncate text-sm">{{ $t('review.nowPlaying', { title: currentTitle }) }}</p>
         <div ref="host" data-testid="review-player" class="aspect-video max-h-40 w-full overflow-hidden rounded-lg bg-surface [&_iframe]:size-full" />
         <p v-if="player.failed.value" class="text-danger" role="alert">{{ $t('deck.playerError') }}</p>

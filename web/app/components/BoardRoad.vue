@@ -21,15 +21,35 @@ function readChoice(): 'show' | 'hide' | null {
 const choice = ref<'show' | 'hide' | null>(readChoice())
 const dockHeight = useState<number>('dock-height', () => 0)
 const viewport = ref({ height: import.meta.client ? window.innerHeight : 800, rem: 16 })
+// What the page shows above the board: names, a Double dip pill or an open legend change its height.
+const panel = ref<HTMLElement | null>(null)
+const above = ref(0)
+let observer: ResizeObserver | undefined
 function measure() {
+  const rect = panel.value?.getBoundingClientRect()
+  above.value = Math.round((rect?.top ?? 0) - (document.getElementById('main')?.getBoundingClientRect().top ?? 0))
   viewport.value = { height: window.innerHeight, rem: Number.parseFloat(getComputedStyle(document.documentElement).fontSize) || 16 }
 }
 onMounted(() => {
   measure()
   window.addEventListener('resize', measure)
+  if (typeof ResizeObserver === 'undefined' || !panel.value?.closest('#main')) return
+  observer = new ResizeObserver(measure)
+  observer.observe(panel.value.closest('#main')!)
 })
-onBeforeUnmount(() => window.removeEventListener('resize', measure))
-const tooSmall = computed(() => viewport.value.height - dockHeight.value < 32.5 * viewport.value.rem)
+onBeforeUnmount(() => {
+  window.removeEventListener('resize', measure)
+  observer?.disconnect()
+})
+// The header and the gaps around the board take 4.5rem. A board narrower than 14rem is not readable.
+const AROUND_BOARD = 4.5
+const MIN_BOARD_WIDTH = 14
+const DEFAULT_ABOVE = 10.5
+const tooSmall = computed(() => {
+  const { height, rem } = viewport.value
+  const space = height - dockHeight.value - (above.value || DEFAULT_ABOVE * rem) - AROUND_BOARD * rem
+  return space < (MIN_BOARD_WIDTH * rem * BOARD_HEIGHT) / 100
+})
 const compact = computed(() => (choice.value ? choice.value === 'hide' : tooSmall.value))
 const legendOpen = ref(false)
 
@@ -98,9 +118,9 @@ function piecePlace(player: PlayerView) {
         v-if="!compact"
         data-testid="legend-toggle"
         color="neutral"
-        variant="link"
+        variant="ghost"
         size="md"
-        class="min-h-11"
+        class="min-h-11 px-0 text-ink-muted"
         aria-controls="board-legend"
         :aria-expanded="legendOpen"
         :label="$t('board.legend')"
@@ -111,9 +131,9 @@ function piecePlace(player: PlayerView) {
       <UButton
         data-testid="board-toggle"
         color="neutral"
-        variant="outline"
+        variant="ghost"
         size="md"
-        class="min-h-11"
+        class="min-h-11 px-0 text-ink-muted"
         aria-controls="board-panel"
         :aria-expanded="!compact"
         :label="compact ? $t('board.show') : $t('board.hide')"
@@ -127,10 +147,10 @@ function piecePlace(player: PlayerView) {
         <span class="text-ink">{{ $t(`categories.${category}`) }}</span>
       </li>
     </ul>
-    <div id="board-panel">
-    <p v-if="compact" data-testid="board-summary" aria-hidden="true" class="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border border-default bg-surface-raised px-3 py-2 text-lg">
+    <div id="board-panel" ref="panel">
+    <p v-if="compact" data-testid="board-summary" aria-hidden="true" class="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-xl border border-default bg-surface-raised px-4 py-3">
       <template v-for="(player, i) in players" :key="player.seat">
-        <span v-if="i > 0">{{ ' · ' }}</span>
+        <span v-if="i > 0" class="hidden sm:inline">{{ ' · ' }}</span>
         <span class="inline-flex items-center gap-2">
           <SleighArt v-if="player.seat === 0" class="h-5 w-8 shrink-0" />
           <ReindeerArt v-else class="h-5 w-6 shrink-0" />
@@ -138,7 +158,7 @@ function piecePlace(player: PlayerView) {
         </span>
       </template>
     </p>
-    <div v-else data-testid="board-visual" aria-hidden="true" class="@container relative w-full overflow-hidden rounded-xl border border-default bg-(--ground)" :style="{ aspectRatio: `100 / ${BOARD_HEIGHT}`, width: `min(100%, max(15rem, calc((100dvh - var(--dock-h, 0px) - 15rem) * ${100 / BOARD_HEIGHT})))`, marginInline: 'auto' }">
+    <div v-else data-testid="board-visual" aria-hidden="true" class="@container relative w-full overflow-hidden rounded-xl border border-default bg-(--ground)" :style="{ aspectRatio: `100 / ${BOARD_HEIGHT}`, width: `min(100%, max(${MIN_BOARD_WIDTH}rem, calc((100dvh - var(--dock-h, 0px) - ${above}px - ${AROUND_BOARD}rem) * ${100 / BOARD_HEIGHT})))`, marginInline: 'auto' }">
       <VillageArt />
       <svg class="absolute inset-0 size-full" :viewBox="`0 0 100 ${BOARD_HEIGHT}`" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <path :d="road" fill="none" class="stroke-(--road-edge)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
@@ -149,7 +169,7 @@ function piecePlace(player: PlayerView) {
         <div
           v-if="square.index < TREE_SQUARE"
           :data-testid="`square-${square.index}`"
-          class="absolute flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-lg border-2 bg-surface"
+          class="absolute flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border-2 bg-surface"
           :class="square.index === 0 ? 'border-ink' : CATEGORY_STYLE[square.kind].border"
           :style="{ ...pct(square.x, square.y), width: '11.6%', aspectRatio: '1' }"
         >

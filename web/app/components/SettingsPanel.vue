@@ -12,7 +12,7 @@ const LANGUAGE_NAMES: Record<string, string> = { de: 'Deutsch', en: 'English', h
   <section
     id="settings-panel"
     data-testid="settings-panel"
-    class="mx-auto w-full max-w-xl rounded-2xl border border-default bg-surface-raised p-4"
+    class="mx-auto w-full max-w-xl rounded-2xl border border-default bg-surface-raised p-5"
     :aria-label="$t('settings.title')"
   >
     <fieldset class="mb-4">
@@ -21,7 +21,7 @@ const LANGUAGE_NAMES: Record<string, string> = { de: 'Deutsch', en: 'English', h
         <label
           v-for="id in THEMES"
           :key="id"
-          class="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border-2 border-default px-3 py-2 has-[:checked]:border-secondary has-[:checked]:bg-elevated"
+          class="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border-2 border-default px-3 py-2 has-[:checked]:border-secondary has-[:checked]:bg-elevated"
         >
           <input
             type="radio"
@@ -46,7 +46,7 @@ const LANGUAGE_NAMES: Record<string, string> = { de: 'Deutsch', en: 'English', h
         <label
           v-for="code in LANGUAGES"
           :key="code"
-          class="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border-2 border-default px-3 py-2 has-[:checked]:border-secondary has-[:checked]:bg-elevated"
+          class="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border-2 border-default px-3 py-2 has-[:checked]:border-secondary has-[:checked]:bg-elevated"
         >
           <input
             type="radio"

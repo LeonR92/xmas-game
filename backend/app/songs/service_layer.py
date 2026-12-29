@@ -2,6 +2,7 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 from random import Random
+from statistics import fmean
 
 from pydantic import TypeAdapter, ValidationError
 from sqlalchemy import func, select
@@ -21,6 +22,10 @@ ERA_YEARS = {
     Era.NOUGHTIES: range(2000, 2010),
     Era.MODERN: range(2010, 2100),
 }
+CLASSIC_YEARS = range(1980)  # before the first decade: only Mix, only Christmas draws
+NEVER_PLAYED_WEIGHT = 1.0
+JUST_PLAYED_WEIGHT = 0.1
+RECOVERY_SECONDS = 30 * 24 * 60 * 60
 
 
 def parse_seed_file(path: Path) -> list[SongSeed]:
@@ -126,17 +131,27 @@ async def build_stats(session: AsyncSession) -> SongStats:
     return SongStats(total=sum(by_status.values()), by_status=by_status)
 
 
+def play_weight(last_played_at: float | None, now: float) -> float:
+    """The chance of a song: low right after it was played, back to normal after 30 days."""
+    if last_played_at is None:
+        return NEVER_PLAYED_WEIGHT
+    recovered = min(max((now - last_played_at) / RECOVERY_SECONDS, 0.0), 1.0)
+    return JUST_PLAYED_WEIGHT + (NEVER_PLAYED_WEIGHT - JUST_PLAYED_WEIGHT) * recovered
+
+
 async def pick_song(
     session: AsyncSession,
     rng: Random,
     exclude_ids: set[int],
     *,
+    now: float,
     christmas: bool,
     era: Era = Era.MIX,
 ) -> Song | None:
     """Pick an unused song that is good or unreviewed. Christmas songs only in the bonus.
 
-    Mix picks a decade first, so a large decade does not crowd out the others.
+    Recently played songs are less likely. Mix picks a decade first, so a large decade does
+    not crowd out the others. The decade chance follows the average weight of its songs.
     """
     query = select(Song).where(Song.review_status.in_(ELIGIBLE_STATUSES)).order_by(Song.id)
     pool = [song for song in (await session.scalars(query)) if song.id not in exclude_ids]
@@ -145,10 +160,19 @@ async def pick_song(
     if christmas:
         candidates = [song for song in pool if CHRISTMAS_TAG in song.tags] or pool
     else:
-        candidates = [song for song in pool if CHRISTMAS_TAG not in song.tags]
+        candidates = [
+            song
+            for song in pool
+            if CHRISTMAS_TAG not in song.tags and song.year not in CLASSIC_YEARS
+        ]
+    weights = {song.id: play_weight(song.last_played_at, now) for song in candidates}
     if era is Era.MIX:
-        groups = [[s for s in candidates if s.year in years] for years in ERA_YEARS.values()]
+        year_groups = (CLASSIC_YEARS, *ERA_YEARS.values())
+        groups = [[s for s in candidates if s.year in years] for years in year_groups]
         groups = [group for group in groups if group]
         if len(groups) > 1:
-            candidates = rng.choice(groups)
-    return rng.choice(candidates) if candidates else None
+            averages = [fmean(weights[s.id] for s in group) for group in groups]
+            candidates = rng.choices(groups, weights=averages)[0]
+    if not candidates:
+        return None
+    return rng.choices(candidates, weights=[weights[s.id] for s in candidates])[0]

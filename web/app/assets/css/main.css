@@ -52,6 +52,9 @@
   --font-retro: "Press Start 2P", ui-monospace, monospace;
 }
 
+/* A phone in landscape: wide enough for two columns, too low for a stack. */
+@custom-variant short (@media (max-height: 30rem) and (min-width: 40rem));
+
 @theme {
   --animate-snow: snow 12s linear infinite;
   --animate-reel: reel 2.4s linear infinite;

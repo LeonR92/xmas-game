@@ -18,7 +18,7 @@ const bars = [0.3, 0.8, 0.5, 1, 0.6, 0.9, 0.4]
         />
       </div>
       <h2 class="text-2xl text-secondary">{{ $t('listening.title') }}</h2>
-      <p class="text-sm">{{ $t('listening.hint', { name: g.dj.value?.name ?? '' }) }}</p>
+      <p class="text-sm text-ink-muted">{{ $t('listening.hint', { name: g.dj.value?.name ?? '' }) }}</p>
     </div>
   </section>
 </template>

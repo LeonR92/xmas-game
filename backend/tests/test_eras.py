@@ -32,7 +32,7 @@ def test_era_limits_years_and_mix_weighs_decades_equally(tmp_path):
 
             async def pick(era):
                 found = await songs_service.pick_song(
-                    session, rng, set(), christmas=False, era=era
+                    session, rng, set(), now=0.0, christmas=False, era=era
                 )
                 return found.year
 

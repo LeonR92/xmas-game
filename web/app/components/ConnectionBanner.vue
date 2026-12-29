@@ -11,7 +11,7 @@ const visible = computed(
     v-if="visible"
     data-testid="connection-banner"
     role="status"
-    class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border-2 border-danger bg-surface-raised p-3 text-ink"
+    class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border-2 border-danger bg-surface-raised px-4 py-3 text-ink"
   >
     <p class="flex items-center gap-2">
       <UIcon name="i-heroicons-signal-slash" class="size-5 shrink-0 text-danger" aria-hidden="true" />

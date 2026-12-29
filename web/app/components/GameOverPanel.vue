@@ -5,21 +5,21 @@ const waiting = computed(() => g.game.value?.rematch.includes(g.mySeat.value) ??
 </script>
 
 <template>
-  <section class="flex flex-col items-center gap-2 text-center">
+  <section class="flex flex-col items-center gap-3 text-center">
     <div class="flex items-center gap-3">
       <TreeArt class="h-14 w-11 shrink-0" :label="$t('board.treeLabel')" />
       <div class="text-left">
-        <h2 data-testid="winner" class="text-2xl text-secondary">{{ $t('over.winner', { name: winner?.name ?? '' }) }}</h2>
-        <p class="text-sm">{{ $t('over.reached', { name: winner?.name ?? '' }) }}</p>
+        <h2 data-testid="winner" class="text-3xl leading-tight text-secondary">{{ $t('over.winner', { name: winner?.name ?? '' }) }}</h2>
+        <p class="text-sm text-ink-muted">{{ $t('over.reached', { name: winner?.name ?? '' }) }}</p>
       </div>
     </div>
     <UButton
       v-if="g.can('rematch')"
       data-testid="rematch-button"
-      size="lg"
+      size="xl"
       color="secondary"
       icon="i-heroicons-arrow-path"
-      class="min-h-12"
+      class="min-h-12 w-full justify-center"
       :loading="g.pending.value"
       :disabled="g.pending.value"
       :label="$t('over.rematch')"

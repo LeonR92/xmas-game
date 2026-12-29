@@ -39,3 +39,4 @@ class Song(Base):
         ),
         default=ReviewStatus.UNREVIEWED,
     )
+    last_played_at: Mapped[float | None]  # epoch seconds of the app clock, None = never

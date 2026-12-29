@@ -157,7 +157,7 @@ const label = (action: string) => `${action}: ${props.song.artist} - ${props.son
       />
     </div>
 
-    <div v-if="editing" class="flex flex-col gap-2 rounded-xl border border-default p-2">
+    <div v-if="editing" class="flex flex-col gap-2 rounded-xl border border-default p-3">
       <label :for="`start-${song.id}`" class="text-sm font-bold">{{ $t('review.startLabel') }}</label>
       <div class="flex flex-wrap items-center gap-2">
         <UInput
@@ -193,7 +193,7 @@ const label = (action: string) => `${action}: ${props.song.artist} - ${props.son
       <p v-if="startError" :data-testid="`start-error-${song.id}`" role="alert" class="text-danger">{{ $t('review.errors.start_invalid') }}</p>
     </div>
 
-    <div v-if="error" :data-testid="`row-error-${song.id}`" role="alert" class="flex flex-wrap items-center gap-2 rounded-xl border border-danger p-2 text-danger">
+    <div v-if="error" :data-testid="`row-error-${song.id}`" role="alert" class="flex flex-wrap items-center gap-2 rounded-xl border border-danger px-4 py-3 text-danger">
       <span>{{ $t(error === 'network' ? 'errors.network' : 'errors.generic') }}</span>
       <UButton
         :data-testid="`row-retry-${song.id}`"

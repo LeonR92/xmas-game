@@ -283,10 +283,11 @@ def test_long_games_on_christmas_squares_never_pick_a_broken_song(table: Table) 
 
 def test_only_unused_good_or_unreviewed_songs_are_chosen(make_table: TableFactory) -> None:
     """T70, R12"""
-    table = make_table().start()
+    table = make_table()
     table.set_status("Ocelot Carnival", "broken")
     table.set_status("Narwhal Skyline", "needs_check")
     table.set_status("Walrus Moonlight", "good")
+    table.start()
     eligible = {
         "Zebra Dance Anthem",
         "Quokka Night Fever",
