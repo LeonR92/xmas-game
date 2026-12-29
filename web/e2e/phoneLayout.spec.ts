@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { THEMES, control, newPlayer, setLanguage, setTheme, settleTransitions, tid, type Player } from './helpers'
+import { THEMES, control, newPlayer, setLanguage, setTheme, startGame, settleTransitions, tid, type Player } from './helpers'
 
 /** T67 (Amendment A1, A3): on a phone the main control of every action phase is on screen without scrolling. */
 const VIEWPORTS = [
@@ -244,6 +244,56 @@ test('R8: in landscape the DJ plays and judges without scrolling the dock', asyn
     await tid(b.page, 'code-input').fill(code)
     await tid(b.page, 'join-button').click()
     for (const id of ['play-button', 'judge-both', 'judge-one', 'judge-none']) await assertReachable(b.page, id, '844x390 clip')
+  } finally {
+    await a.context.close()
+    await b.context.close()
+  }
+})
+
+test('R9: with the trouble panel open only "Next song" is a filled button', async ({ browser }) => {
+  const a = await newPlayer(browser, 'A')
+  const b = await newPlayer(browser, 'B')
+  try {
+    await startGame(a, b, { first: 0 })
+    const filled = () =>
+      b.page.evaluate(() =>
+        [...document.querySelectorAll<HTMLElement>('[data-testid="dj-panel"] button')]
+          .filter((el) => !/^(rgba\(0, 0, 0, 0\)|transparent)$/.test(getComputedStyle(el).backgroundColor))
+          .map((el) => el.dataset.testid),
+      )
+    await tid(b.page, 'play-button').click()
+    await expect(tid(b.page, 'replay-button')).toBeVisible()
+    await b.page.mouse.move(0, 0)
+    await expect.poll(filled).toEqual(['replay-button'])
+    await tid(b.page, 'trouble-toggle').click()
+    await expect(tid(b.page, 'trouble-panel')).toBeVisible()
+    await b.page.mouse.move(0, 0)
+    await expect.poll(filled).toEqual(['next-song-button'])
+  } finally {
+    await a.context.close()
+    await b.context.close()
+  }
+})
+
+test('R6: opening the legend does not make the board flicker', async ({ browser }) => {
+  const a = await newPlayer(browser, 'A', { width: 360, height: 740 })
+  const b = await newPlayer(browser, 'B', { width: 390, height: 844 })
+  try {
+    await startGame(a, b, { first: 0 })
+    for (const { page } of [a, b]) {
+      await tid(page, 'legend-toggle').click()
+      await settleTransitions(page)
+      const swaps = await page.evaluate(async () => {
+        let count = 0
+        const observer = new MutationObserver((records) => (count += records.length))
+        observer.observe(document.getElementById('board-panel')!, { childList: true })
+        await new Promise((resolve) => setTimeout(resolve, 1000))
+        observer.disconnect()
+        return count
+      })
+      expect(swaps).toBe(0)
+      await expect(page.locator('#board-legend')).toBeVisible()
+    }
   } finally {
     await a.context.close()
     await b.context.close()

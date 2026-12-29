@@ -50,8 +50,9 @@ const tooSmall = computed(() => {
   const space = height - dockHeight.value - (above.value || DEFAULT_ABOVE * rem) - AROUND_BOARD * rem
   return space < (MIN_BOARD_WIDTH * rem * BOARD_HEIGHT) / 100
 })
-const compact = computed(() => (choice.value ? choice.value === 'hide' : tooSmall.value))
 const legendOpen = ref(false)
+// An open legend keeps the board open. Folding would hide the legend, make room again and repeat without end.
+const compact = computed(() => (choice.value ? choice.value === 'hide' : tooSmall.value && !legendOpen.value))
 
 function toggleBoard() {
   choice.value = compact.value ? 'show' : 'hide'

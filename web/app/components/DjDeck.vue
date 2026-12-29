@@ -62,6 +62,7 @@ function play() {
               :data-testid="started ? 'replay-button' : 'play-button'"
               size="xl"
               color="secondary"
+              :variant="hasProblem ? 'outline' : 'solid'"
               :icon="started ? 'i-heroicons-arrow-path' : 'i-heroicons-play'"
               class="min-h-12 px-6"
               :disabled="!song"

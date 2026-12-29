@@ -87,10 +87,10 @@ const currentTitle = computed(() => review.items.value.find((s) => s.id === play
           v-for="s in REVIEW_STATUSES"
           :key="s"
           :data-testid="`count-${s}`"
-          class="flex items-center justify-between rounded-xl border border-default bg-surface-raised px-3 py-2"
+          class="flex items-center justify-between gap-2 rounded-xl border border-default bg-surface-raised px-3 py-2"
         >
-          <span>{{ $t(`review.statuses.${s}`) }}</span>
-          <span class="font-bold text-secondary">{{ review.summary.value.by_status[s] ?? 0 }}</span>
+          <span class="min-w-0">{{ $t(`review.statuses.${s}`) }}</span>
+          <span class="shrink-0 font-bold text-secondary">{{ review.summary.value.by_status[s] ?? 0 }}</span>
         </p>
       </section>
 
