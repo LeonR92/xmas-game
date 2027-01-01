@@ -70,6 +70,7 @@ function scoring() {
           <ul class="list-disc ps-6">
             <li v-for="line in scoring()" :key="line.id">{{ line.text }}</li>
           </ul>
+          <p data-testid="rules-give-up">{{ $t('rules.scoring.giveUp', { steps: formatNumber(RULES.scoring.none) }, RULES.scoring.none) }}</p>
         </section>
         <section data-testid="rules-gift" class="flex flex-col gap-1">
           <h3 class="text-xl text-secondary">{{ $t('rules.gift.title') }}</h3>

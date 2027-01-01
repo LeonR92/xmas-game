@@ -65,7 +65,8 @@
       "both": "Beide richtig: {steps} Feld | Beide richtig: {steps} Felder",
       "one": "Eines richtig: {steps} Feld | Eines richtig: {steps} Felder",
       "none": "Keines richtig: {steps} Feld | Keines richtig: {steps} Felder",
-      "christmas": "Weihnachtsbonus-Feld: {steps} Feld extra bei beide oder eines richtig | Weihnachtsbonus-Feld: {steps} Felder extra bei beide oder eines richtig"
+      "christmas": "Weihnachtsbonus-Feld: {steps} Feld extra bei beide oder eines richtig | Weihnachtsbonus-Feld: {steps} Felder extra bei beide oder eines richtig",
+      "giveUp": "Wer nicht weiterweiß, kann als Rater aufgeben und rückt {steps} Feld vor. | Wer nicht weiterweiß, kann als Rater aufgeben und rückt {steps} Felder vor."
     },
     "gift": {
       "title": "Geschenkbox und Geschenkkarten",
@@ -141,7 +142,8 @@
   },
   "listening": {
     "title": "Zuhören",
-    "hint": "Sag deine Antwort laut. {name} bewertet sie."
+    "hint": "Sag deine Antwort laut. {name} bewertet sie.",
+    "giveUp": "Aufgeben"
   },
   "deck": {
     "title": "Kassettendeck",
@@ -170,11 +172,13 @@
     "year": "Jahr",
     "moved": "{name} rückt 1 Feld vor: {start} auf {end}. | {name} rückt {steps} Felder vor: {start} auf {end}.",
     "stays": "{name} bleibt auf Feld {end}.",
+    "like": "Gefällt mir",
     "doubled": "Doppelt!",
     "results": {
       "both": "Beide richtig",
       "one": "Eines richtig",
-      "none": "Keines richtig"
+      "none": "Keines richtig",
+      "gave_up": "Aufgegeben"
     }
   },
   "gift": {
@@ -202,6 +206,12 @@
     "rematch": "Revanche",
     "rematchWaiting": "Wir warten, bis {name} der Revanche zustimmt.",
     "newRoom": "Raum verlassen"
+  },
+  "liked": {
+    "title": "Deine Lieblingssongs",
+    "description": "Songs, die du mit einem Herz markiert hast.",
+    "empty": "Du hast noch keine Lieblingssongs.",
+    "open": "{title} in YouTube Music öffnen"
   },
   "notices": {
     "no_songs": "Keine Songs mehr für diese Runde. Die Runde wird übersprungen."

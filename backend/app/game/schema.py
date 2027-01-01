@@ -38,12 +38,25 @@ class Continue(BaseModel):
     turn: int
 
 
+class GiveUp(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    type: Literal["give_up"]
+    turn: int
+
+
+class Like(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    type: Literal["like"]
+    turn: int
+    liked: bool
+
+
 class Rematch(BaseModel):
     model_config = ConfigDict(extra="forbid")
     type: Literal["rematch"]
 
 
-AnyClientMessage = Ping | Judge | NextSong | Continue | Rematch
+AnyClientMessage = Ping | Judge | GiveUp | NextSong | Continue | Like | Rematch
 ClientMessage = Annotated[AnyClientMessage, Field(discriminator="type")]
 CLIENT_MESSAGE_ADAPTER: TypeAdapter[ClientMessage] = TypeAdapter(ClientMessage)
 
@@ -93,6 +106,13 @@ class RevealSongView(BaseModel):
     year: int
 
 
+class LikedSongView(BaseModel):
+    title: str
+    artist: str
+    year: int
+    url: str
+
+
 class ResultView(BaseModel):
     result: str
     steps: int
@@ -118,6 +138,8 @@ class StateView(BaseModel):
     winner: int | None
     rematch: list[int]
     notice: str | None
+    liked: bool
+    liked_songs: list[LikedSongView]
 
 
 def error_payload(code: str, message: str) -> dict[str, str]:

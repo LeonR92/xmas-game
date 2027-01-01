@@ -115,7 +115,7 @@ def test_sleigh_boost_reaching_or_passing_30_wins(
     reply = table.finish_turn()
     assert reply["phase"] == "game_over"
     assert reply["winner"] == guesser
-    assert reply["allowed_actions"] == ["rematch"]
+    assert reply["allowed_actions"] == ["rematch", "like"]
     assert table.position(guesser) == 30
 
 

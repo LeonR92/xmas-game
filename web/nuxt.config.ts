@@ -24,6 +24,7 @@ export default defineNuxtConfig({
         'heroicons:play', 'heroicons:forward', 'heroicons:eye', 'heroicons:eye-slash', 'heroicons:link',
         'heroicons:user', 'heroicons:arrow-right', 'heroicons:arrow-right-end-on-rectangle',
         'heroicons:arrow-top-right-on-square', 'heroicons:speaker-wave', 'heroicons:question-mark-circle',
+        'heroicons:heart', 'heroicons:heart-solid',
       ],
       includeCustomCollections: false,
     },

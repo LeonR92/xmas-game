@@ -62,3 +62,5 @@ class GameState:
     winner: int | None = None
     rematch: set[int] = field(default_factory=set)
     used_song_ids: set[int] = field(default_factory=set)
+    # One dict per seat: song id to song, in the order of liking. Kept over rematches.
+    likes: list[dict[int, SongInfo]] = field(default_factory=lambda: [{}, {}])

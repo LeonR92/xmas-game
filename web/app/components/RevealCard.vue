@@ -20,7 +20,7 @@ const mover = computed(() => g.guesser.value?.name ?? '')
       </p>
     </div>
     <div v-if="result" data-testid="reveal-result" class="text-sm text-ink-muted">
-      <p class="text-lg font-bold" :class="result.result === 'none' ? 'text-danger' : 'text-success'">
+      <p class="text-lg font-bold" :class="['both', 'one'].includes(result.result) ? 'text-success' : 'text-danger'">
         {{ $t(`reveal.results.${result.result}`) }}
       </p>
       <p>
@@ -31,18 +31,32 @@ const mover = computed(() => g.guesser.value?.name ?? '')
         }}
       </p>
     </div>
-    <UButton
-      v-if="!final && g.can('continue')"
-      data-testid="continue-button"
-      size="xl"
-      color="secondary"
-      icon="i-heroicons-arrow-right"
-      trailing
-      class="min-h-12 w-full justify-center"
-      :loading="g.pending.value"
-      :disabled="g.pending.value"
-      :label="$t('game.continue')"
-      @click="g.continueTurn()"
-    />
+    <div class="flex justify-center gap-2">
+      <UButton
+        v-if="song && g.can('like')"
+        data-testid="like-button"
+        size="lg"
+        color="secondary"
+        variant="ghost"
+        class="min-h-12 min-w-11 justify-center"
+        :icon="g.game.value?.liked ? 'i-heroicons-heart-solid' : 'i-heroicons-heart'"
+        :aria-pressed="g.game.value?.liked ?? false"
+        :label="$t('reveal.like')"
+        @click="g.like(!g.game.value?.liked)"
+      />
+      <UButton
+        v-if="!final && g.can('continue')"
+        data-testid="continue-button"
+        size="xl"
+        color="secondary"
+        icon="i-heroicons-arrow-right"
+        trailing
+        class="min-h-12 flex-1 justify-center"
+        :loading="g.pending.value"
+        :disabled="g.pending.value"
+        :label="$t('game.continue')"
+        @click="g.continueTurn()"
+      />
+    </div>
   </section>
 </template>

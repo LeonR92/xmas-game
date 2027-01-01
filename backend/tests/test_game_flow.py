@@ -100,7 +100,7 @@ def test_a_turn_starts_with_the_clip_on_every_kind_of_square(
     assert reply["phase"] == "clip"
     assert reply["square_category"] == square
     assert table.views[dj]["allowed_actions"] == ["judge", "next_song"]
-    assert table.views[guesser]["allowed_actions"] == []
+    assert table.views[guesser]["allowed_actions"] == ["give_up"]
     for view in table.views.values():
         assert not REMOVED_VIEW_KEYS & set(view)
         assert all("cassettes" not in player for player in view["players"])
@@ -223,7 +223,7 @@ def test_a_move_to_or_past_30_stops_on_30_and_wins(
     assert reply["winner"] == guesser
     assert table.position(guesser) == 30
     for seat in (guesser, dj):
-        assert table.views[seat]["allowed_actions"] == ["rematch"]
+        assert table.views[seat]["allowed_actions"] == ["rematch", "like"]
         assert table.views[seat]["song"]["title"]
     table.assert_refused(dj, "judge", "wrong_phase", result="both")
     table.assert_refused(dj, "continue", "wrong_phase")

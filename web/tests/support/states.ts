@@ -35,6 +35,8 @@ export function makeState(over: Partial<StateView> = {}): StateView {
     winner: null,
     rematch: [],
     notice: null,
+    liked: false,
+    liked_songs: [],
   }
   return { ...base, ...over }
 }

@@ -54,6 +54,9 @@ const legendOpen = ref(false)
 // An open legend keeps the board open. Folding would hide the legend, make room again and repeat without end.
 const compact = computed(() => (choice.value ? choice.value === 'hide' : tooSmall.value && !legendOpen.value))
 
+// The player asked for the board on a small screen: show it at full width and let the page scroll.
+const fullWidth = computed(() => choice.value === 'show' && tooSmall.value)
+
 function toggleBoard() {
   choice.value = compact.value ? 'show' : 'hide'
   try {
@@ -104,7 +107,7 @@ function piecePlace(player: PlayerView) {
     const left = Math.max(base.x - half, PIECE_WIDTH / 2 + 0.5)
     x = player.seat === 0 ? left : left + PIECE_WIDTH + 1.6
   }
-  return { x, y: base.y - CELL * 0.62 }
+  return { x, y: base.y - CELL * 0.68 }
 }
 </script>
 
@@ -129,6 +132,7 @@ function piecePlace(player: PlayerView) {
         @click="legendOpen = !legendOpen"
       />
       <span v-else />
+      <slot name="actions" />
       <UButton
         data-testid="board-toggle"
         color="neutral"
@@ -159,7 +163,7 @@ function piecePlace(player: PlayerView) {
         </span>
       </template>
     </p>
-    <div v-else data-testid="board-visual" aria-hidden="true" class="@container relative w-full overflow-hidden rounded-xl border border-default bg-(--ground)" :style="{ aspectRatio: `100 / ${BOARD_HEIGHT}`, width: `min(100%, max(${MIN_BOARD_WIDTH}rem, calc((100dvh - var(--dock-h, 0px) - ${above}px - ${AROUND_BOARD}rem) * ${100 / BOARD_HEIGHT})))`, marginInline: 'auto' }">
+    <div v-else data-testid="board-visual" aria-hidden="true" class="@container relative w-full overflow-hidden rounded-xl border border-default bg-(--ground)" :style="{ aspectRatio: `100 / ${BOARD_HEIGHT}`, width: fullWidth ? '100%' : `min(100%, max(${MIN_BOARD_WIDTH}rem, calc((100dvh - var(--dock-h, 0px) - ${above}px - ${AROUND_BOARD}rem) * ${100 / BOARD_HEIGHT})))`, marginInline: 'auto' }">
       <VillageArt />
       <svg class="absolute inset-0 size-full" :viewBox="`0 0 100 ${BOARD_HEIGHT}`" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <path :d="road" fill="none" class="stroke-(--road-edge)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
@@ -172,11 +176,11 @@ function piecePlace(player: PlayerView) {
           :data-testid="`square-${square.index}`"
           class="absolute flex -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border-2 bg-surface"
           :class="square.index === 0 ? 'border-ink' : CATEGORY_STYLE[square.kind].border"
-          :style="{ ...pct(square.x, square.y), width: '11.6%', aspectRatio: '1' }"
+          :style="{ ...pct(square.x, square.y), width: '13.4%', aspectRatio: '1' }"
         >
-          <PresentArt v-if="square.kind === 'gift_box'" class="size-[56%]" />
+          <PresentArt v-if="square.kind === 'gift_box'" class="size-[50%]" />
           <UIcon v-else :name="square.index === 0 ? CATEGORY_STYLE.start.icon : CATEGORY_STYLE[square.kind].icon" class="size-[46%]" :class="CATEGORY_STYLE[square.kind].text" />
-          <span :data-testid="square.index === 0 ? 'start-label' : undefined" class="leading-none text-ink" style="font-size: 3cqw">{{ square.index === 0 ? $t('board.start') : formatNumber(square.index) }}</span>
+          <span :data-testid="square.index === 0 ? 'start-label' : undefined" class="leading-none text-ink" :style="{ fontSize: square.index === 0 ? '3.2cqw' : '4.2cqw' }">{{ square.index === 0 ? $t('board.start') : formatNumber(square.index) }}</span>
         </div>
         <div v-else :data-testid="`square-${square.index}`" class="absolute -translate-x-1/2 -translate-y-1/2" :style="{ ...pct(square.x, square.y + 8), width: '18%' }">
           <TreeArt class="w-full" />
@@ -191,7 +195,7 @@ function piecePlace(player: PlayerView) {
       >
         <SleighArt v-if="player.seat === 0" class="w-full drop-shadow" />
         <ReindeerArt v-else class="w-[75%] drop-shadow" />
-        <span class="max-w-full truncate rounded bg-ink px-1 font-bold leading-tight text-surface" style="font-size: 2.6cqw">{{ player.name }}</span>
+        <span class="max-w-full truncate rounded bg-ink px-1 font-bold leading-tight text-surface" style="font-size: 3.4cqw">{{ player.name }}</span>
       </div>
     </div>
     </div>

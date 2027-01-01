@@ -65,7 +65,8 @@
       "both": "Mindkettő jó: {steps} mező | Mindkettő jó: {steps} mező",
       "one": "Az egyik jó: {steps} mező | Az egyik jó: {steps} mező",
       "none": "Egyik sem jó: {steps} mező | Egyik sem jó: {steps} mező",
-      "christmas": "Karácsonyi bónusz mező: {steps} plusz mező, ha mindkettő vagy az egyik jó | Karácsonyi bónusz mező: {steps} plusz mező, ha mindkettő vagy az egyik jó"
+      "christmas": "Karácsonyi bónusz mező: {steps} plusz mező, ha mindkettő vagy az egyik jó | Karácsonyi bónusz mező: {steps} plusz mező, ha mindkettő vagy az egyik jó",
+      "giveUp": "Ha a tippelő elakad, feladhatja a dalt, és {steps} mezőt lép előre. | Ha a tippelő elakad, feladhatja a dalt, és {steps} mezőt lép előre."
     },
     "gift": {
       "title": "Ajándékdoboz és ajándékkártyák",
@@ -141,7 +142,8 @@
   },
   "listening": {
     "title": "Hallgatás",
-    "hint": "Mondd ki hangosan a válaszod. {name} értékeli."
+    "hint": "Mondd ki hangosan a válaszod. {name} értékeli.",
+    "giveUp": "Feladom"
   },
   "deck": {
     "title": "Kazettás magnó",
@@ -170,11 +172,13 @@
     "year": "Év",
     "moved": "{name} 1 mezőt lép: {start} → {end}. | {name} {steps} mezőt lép: {start} → {end}.",
     "stays": "{name} helyben marad ({end}. mező).",
+    "like": "Tetszik",
     "doubled": "Duplán!",
     "results": {
       "both": "Mindkettő jó",
       "one": "Az egyik jó",
-      "none": "Egyik sem jó"
+      "none": "Egyik sem jó",
+      "gave_up": "Feladta"
     }
   },
   "gift": {
@@ -202,6 +206,12 @@
     "rematch": "Visszavágó",
     "rematchWaiting": "Várunk, hogy {name} is beleegyezzen a visszavágóba.",
     "newRoom": "Kilépés a szobából"
+  },
+  "liked": {
+    "title": "Kedvenc dalaid",
+    "description": "A dalok, amelyeket szívvel jelöltél.",
+    "empty": "Még nincs kedvenc dalod.",
+    "open": "{title} megnyitása a YouTube Musicban"
   },
   "notices": {
     "no_songs": "Nincs több dal erre a körre. A kör kimarad."

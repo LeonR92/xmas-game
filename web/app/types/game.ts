@@ -8,7 +8,7 @@ export type Phase = 'waiting' | 'clip' | 'reveal' | 'gift' | 'game_over'
 
 export type GiftCard = 'sleigh_boost' | 'double_dip' | 'encore'
 
-export type ActionName = 'judge' | 'next_song' | 'continue' | 'rematch'
+export type ActionName = 'judge' | 'give_up' | 'next_song' | 'continue' | 'like' | 'rematch'
 
 export type JudgeResult = 'both' | 'one' | 'none'
 
@@ -38,8 +38,15 @@ export interface RevealSong {
   year: number
 }
 
+export interface LikedSong {
+  title: string
+  artist: string
+  year: number
+  url: string
+}
+
 export interface MoveResult {
-  result: JudgeResult
+  result: JudgeResult | 'gave_up'
   steps: number
   start: number
   end: number
@@ -63,6 +70,10 @@ export interface StateView {
   winner: number | null
   rematch: number[]
   notice: 'no_songs' | null
+  /** The revealed song is in the own list. */
+  liked: boolean
+  /** The own list. It holds only songs that were revealed before. */
+  liked_songs: LikedSong[]
 }
 
 export interface Seat {
@@ -74,7 +85,9 @@ export interface Seat {
 
 export type ClientAction =
   | { type: 'judge'; turn: number; result: JudgeResult }
+  | { type: 'give_up'; turn: number }
   | { type: 'next_song'; turn: number }
+  | { type: 'like'; turn: number; liked: boolean }
   | { type: 'continue'; turn: number }
   | { type: 'rematch' }
 

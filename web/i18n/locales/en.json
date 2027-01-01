@@ -65,7 +65,8 @@
       "both": "Both correct: {steps} square | Both correct: {steps} squares",
       "one": "One correct: {steps} square | One correct: {steps} squares",
       "none": "None correct: {steps} square | None correct: {steps} squares",
-      "christmas": "Christmas bonus square: {steps} extra square for both or one correct | Christmas bonus square: {steps} extra squares for both or one correct"
+      "christmas": "Christmas bonus square: {steps} extra square for both or one correct | Christmas bonus square: {steps} extra squares for both or one correct",
+      "giveUp": "A guesser who is stuck can give up the song and moves {steps} square. | A guesser who is stuck can give up the song and moves {steps} squares."
     },
     "gift": {
       "title": "Gift box and gift cards",
@@ -141,7 +142,8 @@
   },
   "listening": {
     "title": "Listening",
-    "hint": "Say your answer out loud. {name} judges it."
+    "hint": "Say your answer out loud. {name} judges it.",
+    "giveUp": "Give up"
   },
   "deck": {
     "title": "Cassette deck",
@@ -170,11 +172,13 @@
     "year": "Year",
     "moved": "{name} moves 1 square: {start} to {end}. | {name} moves {steps} squares: {start} to {end}.",
     "stays": "{name} stays on square {end}.",
+    "like": "Like this song",
     "doubled": "Doubled!",
     "results": {
       "both": "Both correct",
       "one": "One correct",
-      "none": "None correct"
+      "none": "None correct",
+      "gave_up": "Gave up"
     }
   },
   "gift": {
@@ -202,6 +206,12 @@
     "rematch": "Rematch",
     "rematchWaiting": "Waiting for {name} to join the rematch.",
     "newRoom": "Leave the room"
+  },
+  "liked": {
+    "title": "Your liked songs",
+    "description": "Songs you marked with a heart.",
+    "empty": "No liked songs yet.",
+    "open": "Open {title} in YouTube Music"
   },
   "notices": {
     "no_songs": "No songs left for this turn. The turn passes."

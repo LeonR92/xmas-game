@@ -34,6 +34,13 @@ export function useGame() {
     pending.value = false
   }
 
+  // A like sets the wanted state, so a repeat is harmless. It does not block the other buttons.
+  function like(liked: boolean) {
+    const state = game.value
+    if (!state) return
+    actionError.value = socket.send({ type: 'like', turn: state.turn, liked }) ? null : 'network'
+  }
+
   // ---- announcements for the live region (R20). Song data only after the reveal. --------------
   function describe(previous: StateView | null, next: StateView): string | null {
     const turnChanged = previous === null || previous.turn !== next.turn
@@ -112,7 +119,9 @@ export function useGame() {
     applyState,
     applyError,
     judge: (result: JudgeResult) => act({ type: 'judge', result }),
+    giveUp: () => act({ type: 'give_up' }),
     nextSong: () => act({ type: 'next_song' }),
+    like,
     continueTurn: () => act({ type: 'continue' }),
     rematch: () => act({ type: 'rematch' }),
   }

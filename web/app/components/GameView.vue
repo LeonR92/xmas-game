@@ -31,7 +31,8 @@ watch(
 <template>
   <div v-if="game">
     <div class="flex flex-col gap-3" :style="{ paddingBottom: 'calc(var(--dock-h, 0px) + 0.75rem)' }">
-      <header data-testid="turn-banner" class="flex flex-col gap-1">
+      <header data-testid="turn-banner" class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+        <h1 class="text-2xl text-secondary sm:text-3xl">{{ $t('game.guessing', { name: g.guesser.value?.name ?? '' }) }}</h1>
         <div class="flex flex-wrap items-center gap-2">
           <p class="text-sm text-ink-muted">{{ $t('game.turn', { turn: game.turn }) }}</p>
           <span class="sr-only">{{ $t('game.role') }}</span>
@@ -40,7 +41,6 @@ watch(
             {{ $t(g.isGuesser.value ? 'roles.guesser' : 'roles.dj') }}
           </span>
         </div>
-        <h1 class="text-2xl text-secondary sm:text-3xl">{{ $t('game.guessing', { name: g.guesser.value?.name ?? '' }) }}</h1>
         <p class="sr-only">{{ $t(g.isGuesser.value ? 'roles.guesserHint' : 'roles.djHint') }}</p>
       </header>
 
@@ -51,7 +51,9 @@ watch(
         {{ $t('connection.peerOffline', { name: g.other.value.name }) }}
       </p>
 
-      <BoardRoad v-if="board.squares.value" :squares="board.squares.value" :players="game.players" />
+      <BoardRoad v-if="board.squares.value" :squares="board.squares.value" :players="game.players">
+        <template #actions><LikedDialog /></template>
+      </BoardRoad>
       <div v-else-if="board.status.value === 'error'" class="flex items-center justify-between gap-3 rounded-2xl border border-danger p-4">
         <p class="text-danger">{{ $t('errors.network') }}</p>
         <UButton color="secondary" variant="outline" class="min-h-11" :label="$t('connection.retry')" @click="board.load(true)" />
@@ -67,6 +69,7 @@ watch(
       <div v-if="game.phase === 'game_over'" class="rounded-2xl border border-default bg-surface-raised p-4">
         <RevealCard final />
       </div>
+      <LikedSongs v-if="game.phase === 'game_over'" />
     </div>
 
     <ActionDock>

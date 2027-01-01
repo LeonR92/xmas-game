@@ -17,7 +17,9 @@ from app.game.rules import Card, Category
 from app.game.schema import (
     AnyClientMessage,
     Continue,
+    GiveUp,
     Judge,
+    Like,
     NextSong,
     Rematch,
     StateView,
@@ -113,8 +115,11 @@ class GameService:
 
     async def broadcast(self, room: Room) -> None:
         for seat in room.seats:
-            payload = self.view_for(room, seat.index).model_dump(mode="json")
-            await self.hub.send(room.code, seat.index, payload)
+            await self.send_view(room, seat.index)
+
+    async def send_view(self, room: Room, seat: int) -> None:
+        payload = self.view_for(room, seat).model_dump(mode="json")
+        await self.hub.send(room.code, seat, payload)
 
     async def connect(self, room: Room, seat: int, connection: Connection) -> None:
         self.rooms.touch(room)
@@ -133,7 +138,10 @@ class GameService:
                 raise GameNotStarted
             self.rooms.touch(room)
             await self.dispatch(room, game, seat, message)
-            await self.broadcast(room)
+            if isinstance(message, Like):
+                await self.send_view(room, seat)  # the other player learns nothing about a like
+            else:
+                await self.broadcast(room)
 
     async def dispatch(
         self, room: Room, game: GameState, seat: int, message: AnyClientMessage
@@ -141,6 +149,10 @@ class GameService:
         match message:
             case Judge():
                 self.judge(game, seat, message)
+            case GiveUp():
+                self.give_up(game, seat, message)
+            case Like():
+                self.like(game, seat, message)
             case NextSong():
                 await self.next_song(game, seat, message)
             case Continue():
@@ -152,17 +164,34 @@ class GameService:
         authorize(game, seat, message.turn, "dj", {Phase.CLIP})
         if message.result not in rules.JUDGE_OPTIONS:
             raise InvalidResult
+        self.apply_result(game, message.result)
+
+    def give_up(self, game: GameState, seat: int, message: GiveUp) -> None:
+        authorize(game, seat, message.turn, "guesser", {Phase.CLIP})
+        self.apply_result(game, rules.GAVE_UP)
+
+    def like(self, game: GameState, seat: int, message: Like) -> None:
+        """Set the wanted state, so a repeat is harmless."""
+        authorize(game, seat, message.turn, "any", {Phase.REVEAL, Phase.GAME_OVER})
+        song = game.turn.song
+        if song is None:
+            raise WrongPhase
+        if message.liked:
+            game.likes[seat][song.id] = song
+        else:
+            game.likes[seat].pop(song.id, None)
+
+    def apply_result(self, game: GameState, result: str) -> None:
+        """Move the guesser for the result of this song and end the clip."""
         turn = game.turn
         player = game.players[turn.guesser]
-        outcome = rules.compute_move(
-            turn.square_category, message.result, double_dip=player.double_dip
-        )
+        outcome = rules.compute_move(turn.square_category, result, double_dip=player.double_dip)
         start = player.position
         if outcome.doubled:
             player.double_dip = False
         player.position = rules.move_position(start, outcome.steps)
         turn.result = MoveResult(
-            result=message.result, steps=outcome.steps, start=start, end=player.position
+            result=result, steps=outcome.steps, start=start, end=player.position
         )
         if player.position == rules.TREE_SQUARE:
             self.win(game, turn.guesser)
@@ -194,7 +223,9 @@ class GameService:
         authorize(game, seat, None, "any", {Phase.GAME_OVER})
         game.rematch.add(seat)
         if len(game.rematch) == len(room.seats):
-            self.games[room.code] = await self.new_game(set(game.used_song_ids), game.era)
+            rematch = await self.new_game(set(game.used_song_ids), game.era)
+            rematch.likes = game.likes
+            self.games[room.code] = rematch
 
     # ---- helpers of the state machine -----------------------------------------------------
     def win(self, game: GameState, seat: int) -> None:

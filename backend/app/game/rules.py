@@ -24,6 +24,7 @@ CHRISTMAS_SQUARES = (7, 14, 21, 27)
 
 BASE_STEPS = {"both": 3, "one": 2, "none": 1}
 JUDGE_OPTIONS = tuple(BASE_STEPS)
+GAVE_UP = "gave_up"  # sent by the guesser, so it is not a judge option; it moves like "none"
 CHRISTMAS_EXTRA_STEPS = 1
 
 
@@ -51,8 +52,8 @@ def compute_move(square_category: str, result: str, *, double_dip: bool) -> Move
 
     Double dip doubles the whole move and is used up only by "both" and "one".
     """
-    steps = BASE_STEPS[result]
-    scored = result != "none"
+    steps = BASE_STEPS["none" if result == GAVE_UP else result]
+    scored = result in {"both", "one"}
     if scored and square_category == Category.CHRISTMAS_BONUS:
         steps += CHRISTMAS_EXTRA_STEPS
     doubled = scored and double_dip

@@ -40,7 +40,7 @@ const REQUIRED_RULES_KEYS = [
   'button', 'title', 'description', 'close',
   'goal.title', 'goal.text',
   'roles.title', 'roles.guesser', 'roles.dj',
-  'scoring.title', 'scoring.intro', 'scoring.both', 'scoring.one', 'scoring.none', 'scoring.christmas',
+  'scoring.title', 'scoring.intro', 'scoring.both', 'scoring.one', 'scoring.none', 'scoring.christmas', 'scoring.giveUp',
   'gift.title', 'gift.intro',
   'win.title', 'win.text',
 ]
@@ -89,7 +89,7 @@ describe('gift card texts (T90, A3)', () => {
   it.each(['de', 'en', 'hu'])('%s names the three results and has no old judge text', (code) => {
     const messages = load(code)
     expect(Object.keys(messages.judge).sort()).toEqual(['both', 'none', 'one'])
-    expect(Object.keys(messages.reveal.results).sort()).toEqual(['both', 'none', 'one'])
+    expect(Object.keys(messages.reveal.results).sort()).toEqual(['both', 'gave_up', 'none', 'one'])
     expect(Object.keys(messages.categories).sort()).toEqual(['christmas_bonus', 'gift_box', 'song', 'start', 'tree'])
   })
 })

@@ -11,7 +11,7 @@ const help = computed(() => (category.value === 'christmas_bonus' ? 'christmas_b
 </script>
 
 <template>
-  <div v-if="category && style" class="flex flex-wrap items-center gap-3">
+  <div v-if="category && style" class="flex flex-wrap items-center gap-2">
     <div class="min-w-0 flex-1 basis-32">
       <p class="flex flex-wrap items-baseline gap-x-2">
         <span data-testid="category-badge" class="inline-flex items-center gap-1.5 text-base font-bold" :class="style.text">
@@ -21,5 +21,6 @@ const help = computed(() => (category.value === 'christmas_bonus' ? 'christmas_b
       </p>
       <p class="text-sm text-ink-muted">{{ $t(`categoryHelp.${help}`, { steps: formatNumber(RULES.christmasExtra) }) }}</p>
     </div>
+    <slot />
   </div>
 </template>

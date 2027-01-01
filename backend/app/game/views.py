@@ -5,6 +5,7 @@ from collections.abc import Callable
 from app.game import rules
 from app.game.schema import (
     DjSongView,
+    LikedSongView,
     PlayerView,
     ResultView,
     RevealSongView,
@@ -22,13 +23,16 @@ REVEAL_PHASES = {Phase.REVEAL, Phase.GAME_OVER}
 def allowed_actions(game: GameState, seat: int) -> list[str]:
     turn = game.turn
     is_guesser = seat == turn.guesser
+    like = ["like"] if turn.song else []
     match turn.phase:
         case Phase.CLIP:
-            return [] if is_guesser else ["judge", "next_song"]
-        case Phase.REVEAL | Phase.GIFT:
+            return ["give_up"] if is_guesser else ["judge", "next_song"]
+        case Phase.REVEAL:
+            return ["continue", *like]
+        case Phase.GIFT:
             return ["continue"]
         case Phase.GAME_OVER:
-            return [] if seat in game.rematch else ["rematch"]
+            return [*([] if seat in game.rematch else ["rematch"]), *like]
         case _:
             return []
 
@@ -56,6 +60,20 @@ def song_view(game: GameState, seat: int) -> DjSongView | RevealSongView | None:
     if turn.phase in REVEAL_PHASES:
         return RevealSongView(title=song.title, artist=song.artist, year=song.year)
     return None
+
+
+def is_liked(game: GameState, seat: int) -> bool:
+    """Only for a revealed song, so the state says nothing about a song that is hidden."""
+    song = game.turn.song
+    return song is not None and game.turn.phase in REVEAL_PHASES and song.id in game.likes[seat]
+
+
+def liked_song_views(game: GameState, seat: int) -> list[LikedSongView]:
+    """The own list of this seat. It holds only songs that were revealed before."""
+    return [
+        LikedSongView(title=s.title, artist=s.artist, year=s.year, url=s.fallback_url)
+        for s in game.likes[seat].values()
+    ]
 
 
 def build_view(
@@ -93,6 +111,8 @@ def build_view(
             winner=None,
             rematch=[],
             notice=None,
+            liked=False,
+            liked_songs=[],
         )
     turn = game.turn
     is_guesser = seat == turn.guesser
@@ -124,4 +144,6 @@ def build_view(
         winner=game.winner,
         rematch=sorted(game.rematch),
         notice=turn.notice,
+        liked=is_liked(game, seat),
+        liked_songs=liked_song_views(game, seat),
     )
